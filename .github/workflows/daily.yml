@@ -26,7 +26,7 @@ jobs:
       - run: pip install -r agent/requirements.txt
       - name: Build today's digest
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python agent/digest.py
       - name: Commit

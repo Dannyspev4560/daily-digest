@@ -6,7 +6,7 @@ Every morning a GitHub Action collects items from the sources in `interests.yaml
 
 ## Setup (once)
 
-1. **API key**: Settings → Secrets and variables → Actions → New repository secret: `ANTHROPIC_API_KEY`.
+1. **API key**: Settings → Secrets and variables → Actions → New repository secret: `OPENROUTER_API_KEY` (your OpenRouter key). Both the daily agent and `@claude` use it.
 2. **Pages**: Settings → Pages → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
    The site will be at `https://dannyspev4560.github.io/daily-digest/`.
 3. **First run**: Actions → *Daily digest* → *Run workflow*. Check the log: each source prints how many items it returned, and broken feeds show `FAILED` (they're skipped, not fatal).
@@ -23,17 +23,17 @@ Edit `interests.yaml` (or ask `@claude` to):
 - `feeds` accept RSS/Atom URLs or shortcuts:
   `gnews:<query>`, `gnews-he:<Hebrew query>`, `reddit:<sub>`, `hn`, `arxiv:<term|term>`, `hf_papers`, `github_trending:<term|term>`.
 - `tickers` under `stocks` is the watchlist (placeholder for now).
-- `model`, `max_items_per_section`, `dedupe_days`.
+- `openrouter_model` (any OpenRouter model id), `max_items_per_section`, `dedupe_days`.
 
 ## Running locally
 
 ```bash
 pip install -r agent/requirements.txt
 python agent/digest.py --dry-run         # no model call, just the newest items
-ANTHROPIC_API_KEY=... python agent/digest.py
+OPENROUTER_API_KEY=... python agent/digest.py
 python -m http.server                    # then open http://localhost:8000
 ```
 
 ## Cost
 
-One model call a day with roughly 10–30k input tokens. Expect a few dollars a month; set a spend limit in the Anthropic console.
+One model call a day with roughly 10–30k input tokens. Expect a few dollars a month; set a credit limit on the key in OpenRouter.

@@ -8,7 +8,8 @@ about_me: |
   Background: backend engineering (Python/Go, Kafka, Kubernetes, microservices).
   Reads on his phone most mornings; wants signal, not hype.
 
-model: claude-sonnet-5-5        # Anthropic model used to pick and summarize
+openrouter_model: anthropic/claude-sonnet-5.5   # used when OPENROUTER_API_KEY is set
+model: claude-sonnet-5-5                       # used with a direct ANTHROPIC_API_KEY
 max_items_per_section: 5
 dedupe_days: 3                  # skip links already shown in the last N days
 

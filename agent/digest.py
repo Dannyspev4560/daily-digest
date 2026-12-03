@@ -1,7 +1,7 @@
 """Build today's digest: fetch sources -> let Claude pick and summarize -> write data/<date>.json.
 
 Usage:
-  python agent/digest.py            # normal run (needs ANTHROPIC_API_KEY)
+  python agent/digest.py            # normal run (needs OPENROUTER_API_KEY or ANTHROPIC_API_KEY)
   python agent/digest.py --dry-run  # no model call; takes the newest items per section (for testing)
 """
 from __future__ import annotations
@@ -137,9 +137,16 @@ TOOL = {
 def ask_model(cfg, candidates):
     import anthropic
 
-    client = anthropic.Anthropic()
+    if os.getenv("OPENROUTER_API_KEY"):
+        # OpenRouter speaks the Anthropic Messages API at this base URL
+        client = anthropic.Anthropic(base_url="https://openrouter.ai/api",
+                                     auth_token=os.environ["OPENROUTER_API_KEY"], api_key=None)
+        model = cfg.get("openrouter_model", "anthropic/claude-sonnet-5.5")
+    else:
+        client = anthropic.Anthropic()
+        model = cfg.get("model", "claude-sonnet-5-5")
     msg = client.messages.create(
-        model=cfg.get("model", "claude-sonnet-5-5"),
+        model=model,
         max_tokens=6000,
         tools=[TOOL],
         tool_choice={"type": "tool", "name": "publish_digest"},
@@ -222,7 +229,7 @@ def main():
     day = {
         "date": today,
         "generated_at": now.isoformat(timespec="minutes"),
-        "model": "dry-run" if args.dry_run else cfg.get("model"),
+        "model": "dry-run" if args.dry_run else (cfg.get("openrouter_model") if os.getenv("OPENROUTER_API_KEY") else cfg.get("model")),
         "top_story": top,
         "sections": sections,
     }
