@@ -1,0 +1,85 @@
+# What the daily agent should care about.
+# Edit this file (or ask @claude in an issue) to change what shows up.
+
+about_me: |
+  Daniel, Israel-based Senior AI Engineer. Builds AI agents and the harness around them
+  for a company that helps businesses organize their data and build a context layer,
+  so AI can answer free-form questions over that data and produce tailored insights.
+  Background: backend engineering (Python/Go, Kafka, Kubernetes, microservices).
+  Reads on his phone most mornings; wants signal, not hype.
+
+model: claude-sonnet-5-5        # Anthropic model used to pick and summarize
+max_items_per_section: 5
+dedupe_days: 3                  # skip links already shown in the last N days
+
+# Sections appear on the page in this order. Remove a section to hide it.
+sections:
+  - key: israel_tech
+    title: Israeli tech
+    brief: >
+      Israeli startups and tech companies: acquisitions, funding rounds, IPOs,
+      notable launches and big hires/layoffs. Prefer concrete deals with numbers.
+    feeds:
+      - https://www.geektime.co.il/feed/
+      - https://nocamels.com/feed/
+      - "gnews:Israeli startup raises funding"
+      - "gnews:Israeli startup acquired"
+      - "gnews-he:סטארטאפ ישראלי גיוס"
+      - "gnews-he:חברת הייטק ישראלית נרכשה"
+
+  - key: frontier_ai
+    title: Frontier AI
+    brief: >
+      Real releases and shifts from the major labs: OpenAI, Anthropic, Google DeepMind,
+      Meta, xAI, Mistral, and Chinese labs (DeepSeek, Qwen/Alibaba, Moonshot Kimi,
+      Zhipu GLM, MiniMax). New models, major features, pricing changes, clear trends.
+      Skip rumors, benchmark hype and opinion pieces.
+    feeds:
+      - https://openai.com/news/rss.xml
+      - https://deepmind.google/blog/rss.xml
+      - https://huggingface.co/blog/feed.xml
+      - https://simonwillison.net/atom/everything/
+      - "gnews:Anthropic Claude launch"
+      - "gnews:OpenAI launches"
+      - "gnews:DeepSeek OR Qwen OR Kimi OR GLM new model"
+      - "reddit:LocalLLaMA"
+      - "hn"
+
+  - key: for_work
+    title: For your work
+    brief: >
+      Things useful for building data agents: agent frameworks and harness patterns,
+      context engineering and memory, MCP and tool use, text-to-SQL and semantic layers,
+      retrieval over structured data, evals for agents. For each item add one line on
+      how it could help Daniel's work.
+    why_line: true
+    feeds:
+      - "arxiv:text-to-SQL|LLM agent|context engineering|semantic layer|tool use|agent evaluation"
+      - "hf_papers"
+      - "github_trending:agent|mcp|text-to-sql|llm|rag"
+      - "gnews:context engineering AI agents"
+      - "gnews:text-to-SQL OR semantic layer LLM"
+      - "hn"
+
+  - key: nba
+    title: NBA
+    brief: >
+      Deni Avdija (Portland Trail Blazers) first: performance, role, injuries, trade talk.
+      Then Houston Rockets. Keep it short.
+    feeds:
+      - "gnews:Deni Avdija"
+      - "gnews-he:דני אבדיה"
+      - "gnews:Houston Rockets"
+    nba:
+      player: Avdija
+      teams: [POR, HOU]
+
+  - key: stocks
+    title: Stocks
+    brief: >
+      News that moves the watchlist below or the AI-infrastructure trade
+      (power generation, grid, electrical equipment, data centers). Also notable TASE moves.
+    feeds:
+      - "gnews:AI data center power stocks"
+      - "gnews-he:בורסת תל אביב"
+    tickers: [NEE, CEG, GEV, VST, VRT]   # placeholder watchlist; replace with your portfolio

@@ -1,0 +1,237 @@
+"""Build today's digest: fetch sources -> let Claude pick and summarize -> write data/<date>.json.
+
+Usage:
+  python agent/digest.py            # normal run (needs ANTHROPIC_API_KEY)
+  python agent/digest.py --dry-run  # no model call; takes the newest items per section (for testing)
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import logging
+import os
+import re
+import sys
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).parent))
+import sources  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+IL = ZoneInfo("Asia/Jerusalem")
+US_EAST = ZoneInfo("America/New_York")
+MAX_AGE_HOURS = 48
+HEBREW = re.compile(r"[֐-׿]")
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+log = logging.getLogger("digest")
+
+
+def recent_urls(days: int) -> set[str]:
+    urls = set()
+    for f in sorted(DATA.glob("20*.json"))[-days:]:
+        day = json.loads(f.read_text())
+        for item in [day.get("top_story") or {}] + [i for s in day.get("sections", []) for i in s["items"]]:
+            if item.get("url"):
+                urls.add(item["url"])
+    return urls
+
+
+def collect(cfg) -> dict[str, list[dict]]:
+    now = dt.datetime.now(dt.timezone.utc)
+    seen = recent_urls(cfg.get("dedupe_days", 3))
+    cache: dict[str, list] = {}
+    by_section = {}
+    for sec in cfg["sections"]:
+        items, urls = [], set()
+        for spec in sec.get("feeds", []):
+            if spec not in cache:
+                try:
+                    cache[spec] = sources.fetch_spec(spec)
+                    log.info("%-60s %3d items", spec[:60], len(cache[spec]))
+                except Exception as exc:  # noqa: BLE001
+                    log.warning("%-60s FAILED: %s", spec[:60], exc)
+                    cache[spec] = []
+            for it in cache[spec]:
+                pub = it.get("published")
+                if pub and (now - pub).total_seconds() > MAX_AGE_HOURS * 3600:
+                    continue
+                if it["url"] in seen or it["url"] in urls:
+                    continue
+                urls.add(it["url"])
+                items.append(it)
+        by_section[sec["key"]] = items[:60]
+    return by_section
+
+
+def build_prompt(cfg, candidates):
+    lines = []
+    for sec in cfg["sections"]:
+        lines.append(f"\n## Section `{sec['key']}` — {sec['title']}\nWhat belongs here: {sec['brief'].strip()}")
+        if sec.get("tickers"):
+            lines.append(f"Watchlist: {', '.join(sec['tickers'])}")
+        for it in candidates[sec["key"]]:
+            when = it["published"].strftime("%Y-%m-%d") if it.get("published") else "?"
+            snippet = f" — {it['snippet']}" if it.get("snippet") else ""
+            lines.append(f"[{it['id']}] {it['title']} ({it['source']}, {when}){snippet}")
+    return f"""You are editing a personal daily tech digest for one reader.
+
+About the reader:
+{cfg['about_me'].strip()}
+
+Below are today's candidate items, grouped by section. Each has an id in brackets.
+
+Your job:
+1. Pick the single most important item for this reader as the top story.
+2. For each section pick at most {cfg.get('max_items_per_section', 5)} items worth his time. Fewer is fine;
+   an empty section is fine. Merge duplicates (same story from several outlets) by choosing the best source.
+3. Write a summary for each pick: 1-2 plain, factual sentences in English. Concrete numbers and names.
+4. Headlines: keep Hebrew headlines in Hebrew exactly as given. Otherwise you may tighten the headline (max ~12 words).
+5. Where a section says so, add a `why` line: one short sentence on how it helps the reader's work.
+
+Style rules: no emojis, no exclamation marks, no hype words (game-changer, revolutionary, groundbreaking,
+huge, insane). Do not invent facts that are not in the item. Only use ids from the list.
+{''.join(lines)}
+"""
+
+
+TOOL = {
+    "name": "publish_digest",
+    "description": "Publish today's digest.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "top_story": {
+                "type": "object",
+                "properties": {"id": {"type": "string"}, "title": {"type": "string"},
+                               "summary": {"type": "string"}, "why": {"type": "string"}},
+                "required": ["id", "title", "summary"],
+            },
+            "sections": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "key": {"type": "string"},
+                        "items": {"type": "array", "items": {
+                            "type": "object",
+                            "properties": {"id": {"type": "string"}, "title": {"type": "string"},
+                                           "summary": {"type": "string"}, "why": {"type": "string"}},
+                            "required": ["id", "title", "summary"],
+                        }},
+                    },
+                    "required": ["key", "items"],
+                },
+            },
+        },
+        "required": ["top_story", "sections"],
+    },
+}
+
+
+def ask_model(cfg, candidates):
+    import anthropic
+
+    client = anthropic.Anthropic()
+    msg = client.messages.create(
+        model=cfg.get("model", "claude-sonnet-5-5"),
+        max_tokens=6000,
+        tools=[TOOL],
+        tool_choice={"type": "tool", "name": "publish_digest"},
+        messages=[{"role": "user", "content": build_prompt(cfg, candidates)}],
+    )
+    log.info("model usage: %s", msg.usage)
+    return next(b.input for b in msg.content if b.type == "tool_use")
+
+
+def fake_model(cfg, candidates):
+    secs, top = [], None
+    for sec in cfg["sections"]:
+        picks = candidates[sec["key"]][: cfg.get("max_items_per_section", 5)]
+        secs.append({"key": sec["key"], "items": [
+            {"id": it["id"], "title": it["title"], "summary": it.get("snippet") or it["title"]} for it in picks]})
+        if not top and picks:
+            top = dict(secs[-1]["items"][0])
+    return {"top_story": top or {}, "sections": secs}
+
+
+def resolve(pick, index):
+    src = index.get(pick.get("id"))
+    if not src:
+        return None
+    title = pick.get("title") or src["title"]
+    if HEBREW.search(src["title"]):
+        title = src["title"]  # never let the model rewrite Hebrew headlines
+    out = {"title": title, "summary": pick.get("summary", ""), "url": src["url"], "source": src["source"],
+           "lang": "he" if HEBREW.search(title) else "en"}
+    if pick.get("why"):
+        out["why"] = pick["why"]
+    if src.get("discussion"):
+        out["discussion"] = src["discussion"]
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    cfg = yaml.safe_load((ROOT / "interests.yaml").read_text())
+    DATA.mkdir(exist_ok=True)
+    now = dt.datetime.now(IL)
+    today = now.date().isoformat()
+
+    candidates = collect(cfg)
+    index, n = {}, 0
+    for key, items in candidates.items():
+        for it in items:
+            n += 1
+            it["id"] = f"c{n}"
+            index[it["id"]] = it
+    log.info("%d candidates total", n)
+
+    result = fake_model(cfg, candidates) if args.dry_run else ask_model(cfg, candidates)
+
+    top = resolve(result.get("top_story") or {}, index)
+    used = {top["url"]} if top else set()
+    sections = []
+    for sec in cfg["sections"]:
+        picked = next((s for s in result["sections"] if s["key"] == sec["key"]), {"items": []})
+        items = []
+        for p in picked["items"]:
+            r = resolve(p, index)
+            if r and r["url"] not in used:
+                used.add(r["url"])
+                items.append(r)
+        entry = {"key": sec["key"], "title": sec["title"], "items": items}
+        if sec.get("nba"):
+            us_date = (dt.datetime.now(US_EAST) - dt.timedelta(hours=8)).date()  # last night's games
+            try:
+                entry["games"] = sources.nba_games(sec["nba"]["teams"], sec["nba"]["player"], us_date)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("nba games failed: %s", exc)
+        if sec.get("tickers"):
+            entry["quotes"] = sources.quotes(sec["tickers"])
+        sections.append(entry)
+
+    day = {
+        "date": today,
+        "generated_at": now.isoformat(timespec="minutes"),
+        "model": "dry-run" if args.dry_run else cfg.get("model"),
+        "top_story": top,
+        "sections": sections,
+    }
+    (DATA / f"{today}.json").write_text(json.dumps(day, ensure_ascii=False, indent=1))
+
+    dates = sorted({f.stem for f in DATA.glob("20*.json")}, reverse=True)
+    (DATA / "index.json").write_text(json.dumps({"dates": dates}, indent=1))
+    log.info("wrote data/%s.json", today)
+
+
+if __name__ == "__main__":
+    main()

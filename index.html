@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14181f" media="(prefers-color-scheme: dark)">
+  <title>Daily digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <button class="nav" id="prev" aria-label="Previous day">&#8249;</button>
+      <div class="dateline">
+        <h1 id="date">Daily digest</h1>
+        <p id="meta" class="muted"></p>
+      </div>
+      <button class="nav" id="next" aria-label="Next day">&#8250;</button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+
+  <main class="wrap" id="main">
+    <p class="empty muted" id="status">Loading…</p>
+  </main>
+
+  <footer class="wrap muted footer">
+    <a href="https://github.com/Dannyspev4560/daily-digest">Source and settings</a>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
