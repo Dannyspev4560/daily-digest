@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T21:05+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic delays its next Claude model, citing safety concerns",
+  "summary": "Mashable reports that Anthropic is delaying its next Claude model and cites safety concerns as the reason. The report does not give a new date in the item provided.",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+  "source": "Mashable",
+  "lang": "en",
+  "image": null,
+  "why": "If you plan around the next Claude release, assume a later date and keep your harness model-agnostic."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Chainalysis buys Gen Labs, AI-agent payments startup, in about $100M deal",
+     "summary": "Chainalysis acquired Israeli stealth startup Gen Labs, which built blockchain infrastructure for AI-agent payments. The price was not officially disclosed; market estimates put the stock deal at about $100 million.",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanVFbFp3U3hHY1pZb05FdXdmZk4xcm8zay0yVFQ0b3M0T3JtbGJYRVM4bFlxZ2RGZnFuQnlrWldaUlNOVGN3aG9aMWdRMHI2YktCU291VjdELUlXUWxvV09TWlRybGx1NXlEQWRVa2Vkb19IYV9kTWR2bTNqN1QtWkF0bW53WXlISHdBNE5mNVEtYXpVYk5HMVoyZkxiS0JqcWdCbEZqLTNCd0Q2dVZ6bmFBYm5TWVBsRHZUZlFfQnJnV0loMmxtT2tn?oc=5",
+     "source": "CoinDesk",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Israeli cyber startup Kora raises $20M Seed four months after founding",
+     "summary": "Kora Security emerged with a $20 million Seed round. It targets the gap between a quick AI security-agent demo and running one in production inside a large organization.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZS1jaXI5dDQ3dEFHTHRfbHBCU1pIMWRZWmtzT01hRWZDWDV0dTlOUkpXTzRWQzF2R0dFQWNaWmZmRlpJSm04T19sNUpVUWRTYXhieG9JbWxKQ1UtQ01tUVI3VWpNMEdZ?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "QIZ raises $19M Series A as AI speeds the race to replace vulnerable encryption",
+     "summary": "Israeli post-quantum security startup QIZ raised a $19 million Series A. The round comes as organizations look for ways to update encryption methods.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNE1lRkFYMS1UWFd1VTZkcTl2ZGl5RmJFRlVXNDVIS3JxT3llSFo1aldqZ04zNmZpdWhuWThIdkFxZ2hJb1dIbF9iRmZrelpXRlFwMWNLUy1kQ19PUXlqSm9wWndqZER0?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Ofer Ben-Noon returns with record $150M Seed round",
+     "summary": "Ofer Ben-Noon, who has $1 billion in exits behind him, raised a $150 million Seed round, described as a record.",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44Z2t1UkJsZTVKcjRRcTlzU1hTY3ZaNWl2WXZNR0NRNWQzNHRycm1SM3JfbHhhOUNaeXg1enYxTWNkUHR0bTl0aVlqVDdPUGY5ajZuXzFoQ0hJMTdNdGdiSDZXSkw3Qm8?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Spanish MatHolding buys Netafim at $1.2B valuation",
+     "summary": "Spain's MatHolding is buying Israeli irrigation company Netafim at a valuation of $1.2 billion, according to Globes.",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE50MjdqUnVHNU5qNzB1QjBKZzFJTEhqSFhib2N3emN1Vk9EcktHUmNITmJqYzZVWVJJckZwZjlOVUptb2tJbmxxNkxCNWJRYVRzRU1ESVhXUUJia2JrSTZTcm1Ib044c3psWE5EVEZNWVhPenIwc3c3d0ZpWGtiQnJtemJmXzZ5b1JDQ0M0b1ZNcU1JRXdNYm9Uallwdw?oc=5",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "DeepSeek may stop releasing its most powerful models as open weights",
+     "summary": "The Next Web reports DeepSeek may withhold its top models from open-weight release under a new safety policy. Details beyond the headline were not provided.",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
+     "source": "The Next Web",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Anthropic tests Auto model router for Claude Enterprise in private beta",
+     "summary": "TestingCatalog reports Anthropic is testing an Auto router for Claude Enterprise, currently in private beta.",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RMMjYyYzZDb0ZQRklRczRyOWVvMTJ1ellwUGphUGlGaTBnS2tjc0pseENPNXJsSTgxbk5WdHhsLV82bEN4SVozb0VoUHlScm1UZFVRWHFzUHlIY2NIc08wQXI2b2hfMmRLaVE4SHA3elVPbnlxNHBHdGxibUJRMW5mNktXaWxSRThMcXBMVlJkNm5WTEhvSGRDVE1JZw?oc=5",
+     "source": "TestingCatalog AI News",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "OpenRouter: users spent more on Google models than OpenAI's last week",
+     "summary": "OpenRouter says spending on Google models passed spending on OpenAI models in the past week.",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YOU9CbjJMZm5zYnN1WmJTMVhxbS10VUxxY1VSYmpfcjB5N1NFb2RSU3FqY01fQXJpcGVseTh0WHBsQQ?oc=5",
+     "source": "Digg",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "OpenAI annual revenue reaches $50 billion as growth slows",
+     "summary": "Reports say OpenAI's annual revenue has hit $50 billion, with growth slowing despite new model launches.",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1STE9VaVRoV2hVTXN0T3E1MTh0RThXM0l4NlpoWlhQXzZZRHdMa3FkcjcyNVdtbDFxczFRNXJUTQ?oc=5",
+     "source": "jawlah.co",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "DeepSeek and MiniMax deploy frontier models on Huawei chips",
+     "summary": "Dataconomy reports that DeepSeek and MiniMax are running frontier AI models on Huawei chips.",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjBNMmxDWTlFUHZRc3gwQ0dsMVBydS0yUWx6M2p2alNWbVREaExSVWtwblEtd3NKX2poLW9MQ3UyVndwbEJlSlVrSWpzUTBNNlZYd0VnNktlOGdqNURYd3ZWWU51eWszZFQyOHFJdTd2b3A2U2xMeTM4U2FVZ3RxdTJhVVhZWGtBYjFCa3FtX1QtYjVF?oc=5",
+     "source": "Dataconomy",
+     "lang": "en",
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Schemagate: schema pruning for text-to-SQL access control",
+     "summary": "Open-source tool that gives the LLM only the tables the caller may read, with row-level-security-aware pruning. Works with LangChain, MCP and any SQL agent on Postgres, Oracle, MySQL and SQL Server, and claims 75% fewer prompt tokens.",
+     "url": "https://github.com/stephenjc0/Schemagate",
+     "source": "GitHub (38 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/stephenjc0/Schemagate",
+     "why": "A concrete pattern for permission-aware table selection in a text-to-SQL agent over customer data."
+    },
+    {
+     "title": "Learned behavior as ambient authority in self-evolving agents",
+     "summary": "Paper showing that self-evolving agents reuse procedures and memory notes learned in one authorization context in others. Disclosure drift appeared even with no attacker and no poisoned data.",
+     "url": "https://huggingface.co/papers/2612.07857",
+     "source": "HF Papers (0 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07857/gradient.png",
+     "why": "Relevant if your agents write memory across tenants or users, since it argues for scoping learned memory per authorization context."
+    },
+    {
+     "title": "Asynchronous Agentic Poisoning",
+     "summary": "Paper on how memory evolution in self-evolving LLM agents creates a feedback loop that can be exploited. It examines agents that condition future inference on memories derived from past tasks.",
+     "url": "https://huggingface.co/papers/2612.06851",
+     "source": "HF Papers (11 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06851/gradient.png",
+     "why": "Useful threat model when designing persistent agent memory in a context layer."
+    },
+    {
+     "title": "Your AI agent inherits every shortcut in your data platform",
+     "summary": "O'Reilly piece on how AI agents inherit the shortcuts and weaknesses of the underlying data platform.",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzBHbG9EMmJtUjVVdmpZamVYbEtpWFRWQ3QzbEQ2WWZ6ZG5OYlNDWERZVFRtYjlQNVRoa1VrbENBcnFMbV8ydFV3WU1nQWxRQXgzdEE0RzUwdHBGREtERnNpRWtCemdlS2M4WW1uTTV5SlMybFRUcUExaWl2T3M1TDIxOC0wMUxDU05nYUJQdEVHRXVJ?oc=5",
+     "source": "O'Reilly Media",
+     "lang": "en",
+     "image": null,
+     "why": "A reminder that agent answer quality over customer data depends on the data layer beneath it."
+    },
+    {
+     "title": "Capsa: self-hosted agent memory and knowledge base over MCP",
+     "summary": "Stores markdown knowledge bundles on a single HelixDB server and serves them over MCP. Search by meaning and by words runs with no LLM in the loop, and the agent decides what becomes knowledge.",
+     "url": "https://github.com/svetlovtech/capsa",
+     "source": "GitHub (46 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/svetlovtech/capsa",
+     "why": "A simple reference design for MCP-served agent memory that avoids LLM calls at retrieval time."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija scores 23, Portland eliminated from NBA Cup by Grizzlies",
+     "summary": "Deni Avdija had 23 points in a quarterfinal loss to Memphis, a night in which Portland struggled on offense. FantasyPros noted it was a near triple-double.",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0dfcDRhN29zNWt2QXBlc1Fhc0FMeEpVZVRfUEdHb0dwa2ZibGNlc3o5ZnMtOG52ZDhmQkNJdWdvVHljd3VkcV90Y0h0QzRWVm0wLUd3?oc=5",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Avdija clashes with Damian Lillard as Portland exits NBA Cup",
+     "summary": "Ynetnews reports a heated exchange between Avdija and Lillard during the loss, prompting US commentary on whether he can lead a title contender.",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JSFFCZmRDd2gxcTdkck5NWWt6eW9RbnRjbjJGbUlCN3ZXOVY4Wkw0N2VGM0NFRUZLU0M1YjZGRkFvalBIdXprWE43UTZKNUhzcy1sS21oZzU5enMxS0E?oc=5",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Avdija makes NBA MVP list",
+     "summary": "Blazer's Edge reports Avdija has appeared on an NBA MVP list; Israeli outlets say he climbed to his highest spot yet in the race.",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXVjeGpKcXBDRXpQeVR6VHdCNkx6U2s5bG1sYUtqWEZSclh3bmlkNkFIMEpoLWZvVXpTMzcxQU1RUFlVMThxVWV5SXVaNTlmbHNUa1BoVlFFaUROcmUyY2xVbXdEeUJYaEg5ZU0xMmdOSmZVcjdZNEhDMlZWVk53UXZzNGNlYnhhRmNDQ0l3bk5TRmx0Q1JSYkozOV9JdG16MmZjTHd0QzZkckg0R0tDUVByQXE?oc=5",
+     "source": "Blazer's Edge",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Rockets beat Suns for sixth straight win, NBA-best 13-1 at home",
+     "summary": "Houston swept a six-game homestand, with Alperen Sengun and Jabari Smith Jr. leading against Phoenix.",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTZYZWZweUFTTUh6Y2tsT0Z6X2V4TG1LcVFOV0U1b1JTYjlSR05JVkEwLXpvNVFuMGJhRlZkcFE0MDA3UVY5VVFzVENTN0pFYnpzY1h5TXA0S282SzROdEhoZzJ3RkZ3ci1SOXZQRV9mcnBJSFByVDhDRkVCclpBTEFrSFh5Qm1XSC1fX3ZGcDZEOUlOZFFCQnhFZFBOOWp4UERtM2VfUGIzUWtOaDlDMGo1Znp4MFk1WFpRemE4RnM1Zmh3cnllYkk4RdIB0wFBVV95cUxNXzZOR0VNOXpPZkFnM0wwSDM0aDBwcWtfekVYZXdQR1Vuc0JBcklVbzFLMmlfTGtzZS0xMmdLeFZoRVVqNkd3ejFMOU43U1BhV3EzWWxER185ZFBBUElSRzE1NXlaTG1maHBBWFVuWHotd09Gcy1FSXZDdTdXNkpPMW9GQUluaHVWSmp1QkFwdWtyVHo4V1ZVUXdFMUJwTUREOUl3bTlkV2lQZGUzUEhqaVBtX0xOcW9xT3FucGdSQ2lrZ3lTdXdBUFQ0NExYbDVBQktR?oc=5",
+     "source": "Houston Public Media",
+     "lang": "en",
+     "image": null
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Stocks",
+   "items": [
+    {
+     "title": "JPMorgan's Julian Mitchell sends GE Vernova down 6%",
+     "summary": "GE Vernova fell 6% after a JPMorgan note from analyst Julian Mitchell, per 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONGJYamFLSlR6eGNXel9qZmFfajYwbXhvTEFqS2lXejJ2azF1SDhkS0pXQm9iWW96czN3X2tsWF9iSUdBRENobmtuem4xaG5uY3piVWdUSmgyWHlqMmlOMjd1R3pBT0VpVUJLYUk0UXFXSEoxbktrbWN0YjJjZFRfODBLRVBjdHNiWmtveG5BZnBJSG03aDNYaHJPa2JtZFk1NURIZ0MxdUt5RDUxelM0X09INVg3VEV3NXpEMW5HRVVIbXhUOGM1UV9qLWFydjh0dU5ITnV3TmVhNUg2VTQzOFAzek5BMFJRVXRwdTRzaEZGXzM2cTNPa0lDUnZXNDh5NlpfdXdTeS1Nb3BUc0VsSm5BSU9WNzhZSzZ4RkJFV2Y?oc=5",
+     "source": "24/7 Wall St.",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Vistra bull case in focus after AI data center power venture",
+     "summary": "Simply Wall St looks at how Vistra's new AI data center power venture could change the bull case for the stock.",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2k2bVhuQnlfckpmQnpaLTRFQUFjU0NudVJQS3hUbmpmZG1HX2JQYXBOQ1NGSHd3NEROV3JiQzJmZUhpeWlRT1BUajUwSGU5UG8wOXY2UXlkUVY3Q2QtT1BaRExJc1RBMzJvYUR1Rjhqb3d6MDlBTE1BUHJjSnE4ODRRVVVDNGhUMVhvaGljZlJTdkRsUW5EWFlYYjY5T0lSdi0xeXQzOUJEcVF1c3dTb2pPNmpiVUp4SWlfNklHOE3SAcYBQVVfeXFMT2x1cEwwTVRKdkhocFJNaWFfSmc5QTV2alhaR0RBSkRPNk1WYURSWG9ncjJtZXBfdHhmMERyZ0NtTkcxRkVNbVdvME9lTVFFSHdzeDdiWUgtTXRKWWpGM2dhTFJpZGkwV2d3c1VQYllMRmtjT24xXzFFZmJIa3pqT19EZlhnN3BsdEJoQVVVZFNtaTQtRGVmb1JUSjk0STVyWVJjWDZGLVlIMDdnUDZpcWU2b1FiQnQ2UmxxRnRaV3Zzd2o0eGdn?oc=5",
+     "source": "Simply Wall St",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Siemens Energy CEO sees data center boom lasting on power needs",
+     "summary": "Siemens Energy's CEO says power demand should keep the data center boom going.",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9NWHo3c3FtVHkzbmxwZVEwcnJpeElka3czUTlpbjJkZFBiYXZGN3dlYjhKZ1pPOE1rVlotMVFoaFNKVEljSldhek5sX09KU3lQRDFCNGdDU2taVVR2RTY5RjBvWldXQ045WTY5YlZxOENLejdibnJpUkg4eFhhcVNjX3A5TTd4c2N2M0VyaUJMX2trN2ZRdzBn?oc=5",
+     "source": "EnergyNow.com",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Bloom Energy, Quanta, Vertiv: how they fit in the AI stack",
+     "summary": "Investor's Business Daily explains where Bloom Energy, Quanta and Vertiv sit in the AI infrastructure chain.",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUxmRERUcl83VUpaaE5TelMycFFBblN2MGNyV3ZlcGV5ajI2dXpQLUE0ZTdlRUdXYkZGdjJnX3haaUZMOEhMR0Q4dlh3ampYajM4WG1BS1hNZ3dQTHVGUHdmUWV2Q3JJT2xBTkVqTXByTTZUT04zUzI3R3IweTRmckhrbGpNVUtyM2pTY3hwMHU?oc=5",
+     "source": "Investor's Business Daily",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "עם רוח גבית מוול סטריט: הבורסה בת\"א ננעלה בעליות. אלו המניות שבלטו",
+     "summary": "Globes reports the Tel Aviv exchange closed higher on Wall Street strength.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR2JxazJzNVh2dlBqTEhDUW42V2dyWV84RVppNFlqOWE0UWF2Zm13YzdSc3lmRTZPX2FUQTdPMzNGYU03clpDQnEydmlza0x6YXJGQUMyZlhSS1lMUVFoMGhSc1RPYXpu?oc=5",
+     "source": "גלובס",
+     "lang": "he",
+     "image": null
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "NEE",
+     "price": 86.88,
+     "change_pct": -0.64,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 240.95,
+     "change_pct": -2.86,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GEV",
+     "price": 724.19,
+     "change_pct": -7.77,
+     "currency": "USD"
+    },
+    {
+     "symbol": "VST",
+     "price": 126.47,
+     "change_pct": -2.0,
+     "currency": "USD"
+    },
+    {
+     "symbol": "VRT",
+     "price": 175.25,
+     "change_pct": -8.5,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
