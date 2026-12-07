@@ -109,7 +109,27 @@ def rss(url: str, source: str | None = None, strip_source_suffix=False):
     return out
 
 
+_last_gnews = 0.0
+
+
 def google_news(query: str, hebrew=False):
+    """Google News search RSS. Spaced out and retried once, since it rate-limits bursts."""
+    import time
+    global _last_gnews
+    wait = 2.0 - (time.monotonic() - _last_gnews)
+    if wait > 0:
+        time.sleep(wait)
+    _last_gnews = time.monotonic()
+    try:
+        return _google_news(query, hebrew)
+    except requests.HTTPError as exc:
+        if exc.response is not None and exc.response.status_code == 429:
+            time.sleep(10)
+            return _google_news(query, hebrew)
+        raise
+
+
+def _google_news(query: str, hebrew=False):
     if hebrew:
         params = {"q": query + " when:2d", "hl": "iw", "gl": "IL", "ceid": "IL:he"}
     else:

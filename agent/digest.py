@@ -147,13 +147,22 @@ def ask_model(cfg, candidates):
         model = cfg.get("model", "claude-sonnet-5-5")
     msg = client.messages.create(
         model=model,
-        max_tokens=6000,
+        max_tokens=8000,
         tools=[TOOL],
-        tool_choice={"type": "tool", "name": "publish_digest"},
-        messages=[{"role": "user", "content": build_prompt(cfg, candidates)}],
+        tool_choice={"type": "auto"},  # forced tool use isn't supported for every model on OpenRouter
+        messages=[{"role": "user", "content": build_prompt(cfg, candidates)
+                   + "\nReturn the result by calling the publish_digest tool."}],
     )
     log.info("model usage: %s", msg.usage)
-    return next(b.input for b in msg.content if b.type == "tool_use")
+    for block in msg.content:
+        if block.type == "tool_use":
+            return block.input
+    # fallback: the model answered with JSON text instead of a tool call
+    text = "".join(b.text for b in msg.content if b.type == "text")
+    start, end = text.find("{"), text.rfind("}")
+    if start >= 0 and end > start:
+        return json.loads(text[start:end + 1])
+    raise RuntimeError(f"model returned no digest: {text[:500]}")
 
 
 def fake_model(cfg, candidates):

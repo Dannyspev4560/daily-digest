@@ -22,7 +22,8 @@ sections:
       notable launches and big hires/layoffs. Prefer concrete deals with numbers.
     feeds:
       - https://www.geektime.co.il/feed/
-      - https://nocamels.com/feed/
+      - "gnews:site:calcalistech.com startup"
+      - "gnews:site:globes.co.il startup OR acquisition"
       - "gnews:Israeli startup raises funding"
       - "gnews:Israeli startup acquired"
       - "gnews-he:סטארטאפ ישראלי גיוס"
@@ -43,7 +44,6 @@ sections:
       - "gnews:Anthropic Claude launch"
       - "gnews:OpenAI launches"
       - "gnews:DeepSeek OR Qwen OR Kimi OR GLM new model"
-      - "reddit:LocalLLaMA"
       - "hn"
 
   - key: for_work
