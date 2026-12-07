@@ -43,6 +43,46 @@ def _entry_time(e):
     return None
 
 
+IMG_SRC = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+OG_IMAGE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]*content=["\']([^"\']+)["\']'
+    r'|<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']', re.I)
+
+
+def _entry_image(e):
+    for key in ("media_thumbnail", "media_content"):
+        for m in e.get(key) or []:
+            if m.get("url") and (key == "media_thumbnail" or "image" in (m.get("type") or "image") or m.get("medium") == "image"):
+                return m["url"]
+    for enc in e.get("enclosures") or []:
+        if (enc.get("type") or "").startswith("image") and enc.get("href"):
+            return enc["href"]
+    for blob in [e.get("summary")] + [c.get("value") for c in e.get("content") or []]:
+        m = IMG_SRC.search(blob or "")
+        if m and m.group(1).startswith("http"):
+            return m.group(1)
+    return None
+
+
+def page_image(url: str):
+    """Best-effort og:image lookup for an article page (reads at most ~300 KB)."""
+    if "news.google.com" in url:
+        return None  # redirect pages without the article's metadata
+    try:
+        with requests.get(url, headers=UA, timeout=8, stream=True) as r:
+            r.raise_for_status()
+            if "html" not in r.headers.get("content-type", ""):
+                return None
+            head = r.raw.read(300_000, decode_content=True).decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return None
+    m = OG_IMAGE.search(head)
+    img = html.unescape(m.group(1) or m.group(2)) if m else None
+    if img and img.startswith("//"):
+        img = "https:" + img
+    return img if img and img.startswith("http") else None
+
+
 def rss(url: str, source: str | None = None, strip_source_suffix=False):
     r = _get(url)
     feed = feedparser.parse(r.content)
@@ -64,6 +104,7 @@ def rss(url: str, source: str | None = None, strip_source_suffix=False):
             "source": src,
             "published": _entry_time(e),
             "snippet": _clean(e.get("summary")),
+            "image": _entry_image(e),
         })
     return out
 
@@ -156,6 +197,7 @@ def github_trending(terms: str):
                 "source": f"GitHub ({repo['stargazers_count']} stars)",
                 "published": None,
                 "snippet": _clean(repo.get("description"), 300),
+                "image": f"https://opengraph.githubassets.com/1/{repo['full_name']}",
             })
     return out
 

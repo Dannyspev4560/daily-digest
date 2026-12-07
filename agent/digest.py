@@ -175,12 +175,23 @@ def resolve(pick, index):
     if HEBREW.search(src["title"]):
         title = src["title"]  # never let the model rewrite Hebrew headlines
     out = {"title": title, "summary": pick.get("summary", ""), "url": src["url"], "source": src["source"],
-           "lang": "he" if HEBREW.search(title) else "en"}
+           "lang": "he" if HEBREW.search(title) else "en", "image": src.get("image")}
     if pick.get("why"):
         out["why"] = pick["why"]
     if src.get("discussion"):
         out["discussion"] = src["discussion"]
     return out
+
+
+def add_images(items):
+    """Fill missing thumbnails from each article's og:image, in parallel."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    todo = [i for i in items if i and not i.get("image")]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for item, img in zip(todo, pool.map(lambda i: sources.page_image(i["url"]), todo)):
+            item["image"] = img
+    log.info("images: %d of %d items", sum(1 for i in items if i and i.get("image")), len([i for i in items if i]))
 
 
 def main():
@@ -225,6 +236,9 @@ def main():
         if sec.get("tickers"):
             entry["quotes"] = sources.quotes(sec["tickers"])
         sections.append(entry)
+
+    if not args.dry_run:
+        add_images([top] + [i for s in sections for i in s["items"]])
 
     day = {
         "date": today,
