@@ -33,12 +33,15 @@ log = logging.getLogger("digest")
 
 
 def recent_urls(days: int) -> set[str]:
+    """Links shown on previous days (today's file is ignored, so a re-run can rebuild today)."""
     urls = set()
-    for f in sorted(DATA.glob("20*.json"))[-days:]:
+    today = dt.datetime.now(IL).date().isoformat()
+    for f in [f for f in sorted(DATA.glob("20*.json")) if f.stem != today][-days:]:
         day = json.loads(f.read_text())
         for item in [day.get("top_story") or {}] + [i for s in day.get("sections", []) for i in s["items"]]:
-            if item.get("url"):
-                urls.add(item["url"])
+            for key in ("url", "gnews_url"):
+                if item.get(key):
+                    urls.add(item[key])
     return urls
 
 
@@ -192,6 +195,25 @@ def resolve(pick, index):
     return out
 
 
+def resolve_google_news(items):
+    """Swap Google News redirect links for the real article URLs (keeps the original for dedupe)."""
+    todo = [i for i in items if i and "news.google.com" in i["url"]]
+    if not todo:
+        return
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        results = gnewsdecoder([i["url"] for i in todo], timeout=15)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("google news decode failed: %s", exc)
+        return
+    ok = 0
+    for item, res in zip(todo, results):
+        if res.get("success") and res.get("decoded_url"):
+            item["gnews_url"], item["url"] = item["url"], res["decoded_url"]
+            ok += 1
+    log.info("google news links resolved: %d of %d", ok, len(todo))
+
+
 def add_images(items):
     """Fill missing thumbnails from each article's og:image, in parallel."""
     from concurrent.futures import ThreadPoolExecutor
@@ -247,7 +269,9 @@ def main():
         sections.append(entry)
 
     if not args.dry_run:
-        add_images([top] + [i for s in sections for i in s["items"]])
+        picked = [top] + [i for s in sections for i in s["items"]]
+        resolve_google_news(picked)
+        add_images(picked)
 
     day = {
         "date": today,
