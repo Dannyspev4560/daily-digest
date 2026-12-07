@@ -13,7 +13,9 @@
   --up: #2c7a4f;
   --down: #b3262d;
 
-  --serif: "Spectral", "Frank Ruhl Libre", Georgia, "Times New Roman", serif;
+  /* headlines: Fraunces (Latin) + Suez One (Hebrew); text: Newsreader (Latin) + David Libre (Hebrew) */
+  --display: "Fraunces", "Suez One", Georgia, serif;
+  --serif: "Newsreader", "David Libre", Georgia, "Times New Roman", serif;
   --radius: 10px;
   --max: 64rem;
   --nav-h: 3.75rem;
@@ -39,12 +41,13 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 400 1rem/1.5 var(--serif);
+  font: 400 1.0625rem/1.5 var(--serif);
   font-variant-numeric: lining-nums;
   padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom));
   overflow-x: clip;
 }
 a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-optical-sizing: auto; letter-spacing: -0.005em; }
 svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1rem; }
@@ -53,7 +56,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .topbar { padding-top: max(0.75rem, env(safe-area-inset-top)); }
 .bar { display: flex; align-items: center; gap: 0.75rem; min-height: 3.5rem; }
 .heading { flex: 1; }
-.heading h1 { margin: 0; font-size: 1.375rem; font-weight: 700; line-height: 1.2; }
+.heading h1 { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
 .meta { margin: 0.1rem 0 0; font-size: 0.8125rem; color: var(--muted); }
 .day-nav { display: flex; gap: 0.25rem; }
 .icon-btn {
@@ -87,7 +90,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .lead-img { order: 1; }
 .lead p, .lead .src { order: 2; }
 .lead .src { font-size: 0.8125rem; color: var(--muted); }
-.lead h2 { margin: 0 0 0.875rem; font-size: 1.875rem; line-height: 1.12; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+.lead h2 { margin: 0 0 0.875rem; font-size: 1.875rem; line-height: 1.1; font-weight: 600; letter-spacing: -0.015em; text-wrap: balance; }
 .lead h2 a { text-decoration: none; }
 .lead-img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius); margin-bottom: 0.875rem; background: var(--tile); }
 .lead p { margin: 0 0 0.5rem; color: var(--body); font-size: 1.0625rem; max-width: 38em; }
@@ -96,7 +99,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 /* sections */
 .sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 2rem; }
 .section { padding-top: 1.5rem; scroll-margin-top: 3rem; }
-.section > h2 { margin: 0 0 0.75rem; font-size: 1.25rem; font-weight: 700; }
+.section > h2 { margin: 0 0 0.75rem; font-size: 1.3125rem; font-weight: 600; }
 .cards { display: grid; gap: 0.75rem; }
 
 /* card: outlined, text left, thumbnail right */
@@ -104,7 +107,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   display: grid; grid-template-columns: minmax(0, 1fr) 5.75rem; gap: 0.75rem;
   padding: 0.75rem; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface);
 }
-.card h3 { margin: 0 0 0.3rem; font-size: 1.0625rem; line-height: 1.25; font-weight: 700; }
+.card h3 { margin: 0 0 0.3rem; font-size: 1.0625rem; line-height: 1.25; font-weight: 600; }
 .card h3 a { text-decoration: none; }
 .card .sum {
   margin: 0; color: var(--body); font-size: 0.9375rem; line-height: 1.4;
@@ -124,7 +127,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   background: var(--tile); display: grid; place-items: center;
 }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.thumb span { font-size: 1.75rem; font-weight: 500; color: var(--muted); }
+.thumb span { font-family: var(--display); font-size: 1.875rem; font-weight: 500; color: var(--muted); }
 [dir="rtl"] { text-align: right; }
 
 /* NBA */
@@ -147,7 +150,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.875rem; padding-top: 1.25rem; }
 .shelf a { text-decoration: none; }
 .shelf .thumb { aspect-ratio: 3 / 4; max-height: none; min-height: 0; height: auto; }
-.shelf h3 { margin: 0.5rem 0 0.15rem; font-size: 1rem; line-height: 1.25; font-weight: 700; }
+.shelf h3 { margin: 0.5rem 0 0.15rem; font-size: 1rem; line-height: 1.25; font-weight: 600; }
 .shelf p { margin: 0; font-size: 0.8125rem; color: var(--body); }
 .shelf time { font-size: 0.8125rem; color: var(--muted); }
 

@@ -16,7 +16,7 @@ One person, mostly on a phone, once in the morning. The page should take about t
 
 ## Look
 - Editorial news-reader style, based on the reference Daniel picked: white page, serif type throughout, thin outlined cards, one deep red accent.
-- Typefaces: Spectral for Latin text, Frank Ruhl Libre for Hebrew (both serif). Weights 400, 500, 700.
+- Typefaces: headlines in Fraunces (Latin) and Suez One (Hebrew); text in Newsreader (Latin) and David Libre (Hebrew). Headlines weight 600, text 400/500.
 - Colors are CSS variables at the top of `assets/style.css`; light and dark follow the system setting.
   Ink for headlines, mauve (`--body`) for summaries, grey for meta, red (`--accent`) only for the active nav item, "why" lines and saved state.
   Green/red only for price moves.
