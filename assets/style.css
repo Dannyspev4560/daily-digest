@@ -138,13 +138,22 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .statline { margin-top: 0.35rem; color: var(--body); font-size: 0.9375rem; }
 .statline b { color: var(--ink); }
 
-/* stocks */
-.quotes { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; margin-bottom: 0.75rem; font-variant-numeric: lining-nums tabular-nums; }
-.quote { flex: none; min-width: 5.5rem; padding: 0.55rem 0.75rem; border: 1px solid var(--rule); border-radius: var(--radius); }
-.quote b { display: block; font-size: 0.9375rem; }
-.quote span { font-size: 0.8125rem; color: var(--muted); }
-.quote .up { color: var(--up); }
-.quote .down { color: var(--down); }
+/* markets watchlist: compact two-column grid of rows */
+.quotes {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1.25rem;
+  margin-bottom: 0.875rem; padding: 0.25rem 0.875rem; border: 1px solid var(--rule); border-radius: var(--radius);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.quote {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline;
+  padding: 0.45rem 0; border-bottom: 1px solid var(--rule);
+}
+.quote:nth-last-child(-n+2) { border-bottom: 0; }
+.quote b { font-size: 0.9375rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.quote .chg { font-size: 0.875rem; text-align: right; white-space: nowrap; }
+.quote .px { grid-column: 1; font-size: 0.8125rem; color: var(--muted); white-space: nowrap; }
+.up { color: var(--up); }
+.down { color: var(--down); }
 
 /* saved: two-column grid like a shelf */
 .shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.875rem; padding-top: 1.25rem; }

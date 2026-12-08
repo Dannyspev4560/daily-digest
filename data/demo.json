@@ -2,33 +2,213 @@
  "date": "2026-12-03",
  "generated_at": "2026-12-03T08:04+02:00",
  "model": "demo",
- "top_story": {"title": "Example Labs releases an open-weight model that matches frontier coding scores", "summary": "Placeholder story used to preview the layout. The real top story is picked by the daily agent from your sources each morning.", "url": "https://example.com/top", "source": "example.com", "lang": "en"},
+ "top_story": {
+  "title": "Example Labs releases an open-weight model that matches frontier coding scores",
+  "summary": "Placeholder story used to preview the layout. The real top story is picked by the daily agent from your sources each morning.",
+  "url": "https://example.com/top",
+  "source": "example.com",
+  "lang": "en"
+ },
  "sections": [
-  {"key": "israel_tech", "title": "Israeli tech", "items": [
-   {"title": "Tel Aviv data-infra startup raises $40M Series B", "summary": "Placeholder item. Funding rounds show the amount, lead investor and what the money is for.", "url": "https://example.com/a", "source": "Geektime", "lang": "en"},
-   {"title": "חברת סייבר ישראלית נרכשה תמורת 300 מיליון דולר", "summary": "Placeholder Hebrew headline to check right-to-left rendering; the summary stays in English.", "url": "https://example.com/b", "source": "Calcalist", "lang": "he"},
-   {"title": "Example Security opens a Haifa R&D center with 120 roles", "summary": "Placeholder item about hiring and expansion.", "url": "https://example.com/c", "source": "Globes", "lang": "en"}
-  ]},
-  {"key": "frontier_ai", "title": "Frontier AI", "items": [
-   {"title": "A lab cuts API prices for its mid-size model by half", "summary": "Placeholder item. Pricing changes list the old and new price per million tokens.", "url": "https://example.com/d", "source": "OpenAI", "lang": "en"},
-   {"title": "New Chinese open model tops the long-context leaderboard", "summary": "Placeholder item about an open-weight release and its license.", "url": "https://example.com/e", "source": "r/LocalLLaMA", "lang": "en", "discussion": "https://example.com/e2"}
-  ]},
-  {"key": "for_work", "title": "For your work", "items": [
-   {"title": "Paper: schema-linking with retrieval improves text-to-SQL on enterprise warehouses", "summary": "Placeholder paper summary in two plain sentences.", "why": "Could cut wrong-table errors in your data agent by retrieving the relevant schema slice first.", "url": "https://example.com/f", "source": "arXiv", "lang": "en"},
-   {"title": "example/agent-evals: a small harness for replaying agent traces", "summary": "Placeholder repo description.", "why": "A starting point for regression tests on agent runs.", "url": "https://example.com/g", "source": "GitHub (812 stars)", "lang": "en"}
-  ]},
-  {"key": "nba", "title": "NBA", "games": [
-   {"team": "POR", "status": "Final", "final": true, "away": {"abbr": "POR", "score": "118", "winner": true}, "home": {"abbr": "DEN", "score": "112", "winner": false}, "url": "https://example.com/g1", "player_line": {"name": "Deni Avdija", "min": "36", "pts": "27", "reb": "9", "ast": "7", "fg": "10-18"}},
-   {"team": "HOU", "status": "Final", "final": true, "away": {"abbr": "LAL", "score": "104", "winner": false}, "home": {"abbr": "HOU", "score": "109", "winner": true}, "url": "https://example.com/g2", "player_line": null}
-  ], "items": [
-   {"title": "דני אבדיה נבחר לשחקן השבוע במערב", "summary": "Placeholder Hebrew NBA headline.", "url": "https://example.com/h", "source": "ספורט 5", "lang": "he"}
-  ]},
-  {"key": "stocks", "title": "Stocks", "quotes": [
-   {"symbol": "NEE", "price": 78.4, "change_pct": 0.84}, {"symbol": "CEG", "price": 301.12, "change_pct": -1.42},
-   {"symbol": "GEV", "price": 612.5, "change_pct": 2.1}, {"symbol": "VST", "price": 171.3, "change_pct": -0.35},
-   {"symbol": "VRT", "price": 139.9, "change_pct": 1.07}
-  ], "items": [
-   {"title": "Utilities sign new long-term power deals with data center operators", "summary": "Placeholder market item.", "url": "https://example.com/i", "source": "Reuters", "lang": "en"}
-  ]}
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Tel Aviv data-infra startup raises $40M Series B",
+     "summary": "Placeholder item. Funding rounds show the amount, lead investor and what the money is for.",
+     "url": "https://example.com/a",
+     "source": "Geektime",
+     "lang": "en"
+    },
+    {
+     "title": "חברת סייבר ישראלית נרכשה תמורת 300 מיליון דולר",
+     "summary": "Placeholder Hebrew headline to check right-to-left rendering; the summary stays in English.",
+     "url": "https://example.com/b",
+     "source": "Calcalist",
+     "lang": "he"
+    },
+    {
+     "title": "Example Security opens a Haifa R&D center with 120 roles",
+     "summary": "Placeholder item about hiring and expansion.",
+     "url": "https://example.com/c",
+     "source": "Globes",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "A lab cuts API prices for its mid-size model by half",
+     "summary": "Placeholder item. Pricing changes list the old and new price per million tokens.",
+     "url": "https://example.com/d",
+     "source": "OpenAI",
+     "lang": "en"
+    },
+    {
+     "title": "New Chinese open model tops the long-context leaderboard",
+     "summary": "Placeholder item about an open-weight release and its license.",
+     "url": "https://example.com/e",
+     "source": "r/LocalLLaMA",
+     "lang": "en",
+     "discussion": "https://example.com/e2"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Paper: schema-linking with retrieval improves text-to-SQL on enterprise warehouses",
+     "summary": "Placeholder paper summary in two plain sentences.",
+     "why": "Could cut wrong-table errors in your data agent by retrieving the relevant schema slice first.",
+     "url": "https://example.com/f",
+     "source": "arXiv",
+     "lang": "en"
+    },
+    {
+     "title": "example/agent-evals: a small harness for replaying agent traces",
+     "summary": "Placeholder repo description.",
+     "why": "A starting point for regression tests on agent runs.",
+     "url": "https://example.com/g",
+     "source": "GitHub (812 stars)",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "games": [
+    {
+     "team": "POR",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "POR",
+      "score": "118",
+      "winner": true
+     },
+     "home": {
+      "abbr": "DEN",
+      "score": "112",
+      "winner": false
+     },
+     "url": "https://example.com/g1",
+     "player_line": {
+      "name": "Deni Avdija",
+      "min": "36",
+      "pts": "27",
+      "reb": "9",
+      "ast": "7",
+      "fg": "10-18"
+     }
+    },
+    {
+     "team": "HOU",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "LAL",
+      "score": "104",
+      "winner": false
+     },
+     "home": {
+      "abbr": "HOU",
+      "score": "109",
+      "winner": true
+     },
+     "url": "https://example.com/g2",
+     "player_line": null
+    }
+   ],
+   "items": [
+    {
+     "title": "דני אבדיה נבחר לשחקן השבוע במערב",
+     "summary": "Placeholder Hebrew NBA headline.",
+     "url": "https://example.com/h",
+     "source": "ספורט 5",
+     "lang": "he"
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 6812.35,
+     "change_pct": 0.42
+    },
+    {
+     "symbol": "TA-125",
+     "price": 3021.4,
+     "change_pct": -0.31
+    },
+    {
+     "symbol": "NVDA",
+     "price": 182.4,
+     "change_pct": 1.84
+    },
+    {
+     "symbol": "AVGO",
+     "price": 348.2,
+     "change_pct": 2.35
+    },
+    {
+     "symbol": "GOOG",
+     "price": 301.1,
+     "change_pct": -0.62
+    },
+    {
+     "symbol": "AMZN",
+     "price": 231.7,
+     "change_pct": 0.27
+    },
+    {
+     "symbol": "NVO",
+     "price": 61.3,
+     "change_pct": -1.45
+    },
+    {
+     "symbol": "POWL",
+     "price": 312.9,
+     "change_pct": 3.12
+    },
+    {
+     "symbol": "NEE",
+     "price": 78.4,
+     "change_pct": 0.84
+    },
+    {
+     "symbol": "CEG",
+     "price": 301.12,
+     "change_pct": -1.42
+    }
+   ],
+   "items": [
+    {
+     "title": "Chip stocks lead as cloud giants raise 2027 AI spending plans",
+     "summary": "Placeholder market story. Big-picture items explain where a sector is heading and why.",
+     "why": "Higher AI capex supports demand for Nvidia and Broadcom accelerators.",
+     "url": "https://example.com/m1",
+     "source": "Reuters",
+     "lang": "en"
+    },
+    {
+     "title": "Fed signals a slower pace of rate cuts next year",
+     "summary": "Placeholder macro item.",
+     "why": "Higher-for-longer rates weigh on utilities such as NEE.",
+     "url": "https://example.com/m2",
+     "source": "CNBC",
+     "lang": "en"
+    }
+   ]
+  }
  ]
 }

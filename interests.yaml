@@ -76,11 +76,37 @@ sections:
       teams: [POR, HOU]
 
   - key: stocks
-    title: Stocks
+    title: Markets
     brief: >
-      News that moves the watchlist below or the AI-infrastructure trade
-      (power generation, grid, electrical equipment, data centers). Also notable TASE moves.
+      Only big-picture market news worth reading: where the market is heading and why.
+      Priorities: (1) direction of tech and semiconductors (AI capex, chip demand, export rules,
+      Nvidia/Broadcom results and guidance), (2) macro that moves everything (Fed and rates,
+      inflation, jobs, recession signals, S&P 500 and Nasdaq trend), (3) major moves in other
+      sectors (energy and utilities, pharma/GLP-1, industrials), (4) Tel Aviv market (TA-125) and
+      the shekel. Big news on watchlist companies counts. Prefer analysis and outlooks from serious
+      outlets (Reuters, Bloomberg, CNBC, WSJ, FT, Barron's, Globes, Calcalist).
+      Skip: listicles ("3 stocks to buy"), price-target clickbait, single-analyst hype,
+      penny stocks, crypto unless it moves the broad market.
+      For each pick, add a `why` line: what it could mean for the watchlist or the sector.
+    why_line: true
     feeds:
-      - "gnews:AI data center power stocks"
-      - "gnews-he:בורסת תל אביב"
-    tickers: [NEE, CEG, GEV, VST, VRT]   # placeholder watchlist; replace with your portfolio
+      - https://www.cnbc.com/id/20910258/device/rss/rss.html       # CNBC markets
+      - https://www.cnbc.com/id/10000664/device/rss/rss.html       # CNBC finance
+      - "gnews:stock market outlook week ahead"
+      - "gnews:semiconductor stocks outlook"
+      - "gnews:Nvidia OR Broadcom OR Alphabet OR Amazon stock"
+      - "gnews:Fed interest rates stocks"
+      - "gnews:Novo Nordisk OR Powell Industries OR Constellation Energy OR NextEra stock"
+      - "gnews:Tel Aviv Stock Exchange TA-125"
+      - "gnews-he:בורסת תל אביב ת\"א 125"
+    tickers:                     # symbols are Yahoo Finance's; label is what the page shows
+      - {symbol: "^GSPC", label: "S&P 500"}
+      - {symbol: "^TA125.TA", label: "TA-125"}
+      - NVDA
+      - AVGO
+      - GOOG
+      - AMZN
+      - NVO
+      - POWL
+      - NEE
+      - CEG

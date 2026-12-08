@@ -292,11 +292,13 @@ def _player_line(event_id: str, player: str):
     return None
 
 
-def quotes(tickers: list[str]):
+def quotes(tickers):
+    """Daily change for each ticker. Entries are "NVDA" or {symbol: "^GSPC", label: "S&P 500"}."""
     out = []
     for t in tickers:
+        symbol, label = (t["symbol"], t.get("label", t["symbol"])) if isinstance(t, dict) else (t, t)
         try:
-            r = _get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}",
+            r = _get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}",
                      params={"range": "5d", "interval": "1d"})
             res = r.json()["chart"]["result"][0]
             meta = res["meta"]
@@ -304,9 +306,9 @@ def quotes(tickers: list[str]):
             price = meta.get("regularMarketPrice") or closes[-1]
             # previous session's close = second-to-last daily close
             prev = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
-            out.append({"symbol": t, "price": round(price, 2),
+            out.append({"symbol": label, "price": round(price, 2),
                         "change_pct": round((price - prev) / prev * 100, 2) if prev else None,
                         "currency": meta.get("currency", "USD")})
         except Exception as exc:  # noqa: BLE001
-            log.warning("quote %s failed: %s", t, exc)
+            log.warning("quote %s failed: %s", symbol, exc)
     return out

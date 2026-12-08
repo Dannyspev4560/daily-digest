@@ -77,7 +77,8 @@ def build_prompt(cfg, candidates):
     for sec in cfg["sections"]:
         lines.append(f"\n## Section `{sec['key']}` — {sec['title']}\nWhat belongs here: {sec['brief'].strip()}")
         if sec.get("tickers"):
-            lines.append(f"Watchlist: {', '.join(sec['tickers'])}")
+            names = [t["label"] if isinstance(t, dict) else t for t in sec["tickers"]]
+            lines.append(f"Watchlist: {', '.join(names)}")
         for it in candidates[sec["key"]]:
             when = it["published"].strftime("%Y-%m-%d") if it.get("published") else "?"
             snippet = f" — {it['snippet']}" if it.get("snippet") else ""

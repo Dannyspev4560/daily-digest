@@ -70,8 +70,9 @@
   function quote(q) {
     const c = q.change_pct;
     const cls = c == null ? "" : c >= 0 ? "up" : "down";
-    return `<div class="quote"><b>${esc(q.symbol)}</b><span>${esc(q.price)}</span>
-      <span class="${cls}">${c == null ? "" : (c > 0 ? "+" : "") + c.toFixed(2) + "%"}</span></div>`;
+    const price = Number(q.price).toLocaleString("en-US", { maximumFractionDigits: 2 });
+    return `<div class="quote"><b>${esc(q.symbol)}</b><span class="px">${esc(price)}</span>
+      <span class="chg ${cls}">${c == null ? "" : (c > 0 ? "+" : "") + c.toFixed(2) + "%"}</span></div>`;
   }
 
   // ---------- views ----------
