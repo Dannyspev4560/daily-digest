@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T09:26+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "HarnessTax: how much does the harness matter for coding agents?",
+  "summary": "A systematic study of production coding-agent harnesses and their individual components, measuring how they affect cost and success rate across eight models. It also examines where the harness adds cost and when it changes what a model can solve.",
+  "url": "https://huggingface.co/papers/2612.05657",
+  "source": "HF Papers (63 upvotes)",
+  "lang": "en",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05657/gradient.png",
+  "why": "Direct evidence on which harness components are worth their token cost, which applies to the agent harness you build."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
+     "summary": "Several headline Ignite announcements were built at Microsoft's Israel R&D center: Microsoft IQ, which gives AI agents organizational context, and Perception, an agent-based cybersecurity system. Also built there were sovereign cloud features that run models and agents without an internet connection.",
+     "url": "https://www.geektime.co.il/after-ignite-il-2026/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_m_444045866-1024x682.jpg"
+    },
+    {
+     "title": "Chainalysis acquires Israeli stealth startup in estimated $100M deal",
+     "summary": "Chainalysis bought Gen Labs, an Israeli startup that built blockchain payment infrastructure for AI agents. The price was not disclosed; market estimates put the stock deal at about $100 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/07/HkvUQGVlXg/HkvUQGVlXg_1_149_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zYkRCV0tBbWM1MGZGal91dS1kUFZMdXRSbXh2a294Qk1qTjVOWGdZXzdTal9pTklZY3NEenlpaEEzNUxzdnhBTndqWWhxR3czZkstalppN01lRXhxemxjZHYtLVp2ZTlROXc?oc=5"
+    },
+    {
+     "title": "Israeli cyber startups raise $5.1 billion in 2026",
+     "summary": "YL Ventures' State of the Cyber Nation report says Israeli cyber companies raised $5.1 billion since the start of 2026, matching all of 2025 with the year not yet over. Capital is concentrating in fewer companies, with 29 exits and 5 new unicorns.",
+     "url": "https://www.calcalistech.com/ctechnews/article/b1cbidsxmx",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/11/08/SyjucQ0TMx/SyjucQ0TMx_345_178_1656_932_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdVZpZk85LS1zZWszYU5VVmdzYmFXTDk3YVhBVzM0YVFnak1hT2dQeTl3WE04eUlaeFFpbHBnZ3QtTTc1WloyVWl5RTg5NmRhSF9ySHpaZU9KTHJaM3FuR3NpV05pazB0?oc=5"
+    },
+    {
+     "title": "Kora Security raises $20M Seed to bring AI agents into security teams",
+     "summary": "Israeli startup Kora Security came out of stealth four months after founding with a $20 million Seed round. It targets the gap between a working AI security agent demo and running one in production at a large organization.",
+     "url": "https://www.ynetnews.com/business/article/r1laidbemx",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HkTap00SxQl/HkTap00SxQl_0_85_1600_901_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZWdVTnU2aFhnVEJsVl9CTGtvTnduWkdjZnNScTdsd0pDY0R5Vk0yWTJPLWI3a2ctY2tXSXR3N0RGeWtER250OXNnbHRWb1VsZFRMcXNjc2h4ZnI3SDNBa3lR?oc=5"
+    },
+    {
+     "title": "Opmed raises $30M Series B for AI agents in hospital operations",
+     "summary": "Israeli startup Opmed.ai raised $30 million to put AI agents into hospital operations and manage scheduling disruption in real time. It says it does this without replacing existing systems.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/HyFTKKBlQx/HyFTKKBlQx_0_164_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NMmp2Z3pKbnJvNEdydGdKV3RrY1RzLUp6dWJmdk5fbXMwZ0xtUGd5N01SSnRRN0ZHdmMtZGwwZ0dvTWcxMzg4V2hPaGY4ZUNWR0pYMW9YTU01R2wxWnpnYXotWjJ6ZEpT?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Google DeepMind releases Nano Banana 3 for precise image editing",
+     "summary": "Nano Banana 3 targets controlled edits, so changing one element no longer rewrites the rest of the image or garbles text. Coverage describes layered, Photoshop-style editing, and the release drew nearly 1,000 points on Hacker News.",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "source": "Google DeepMind News",
+     "lang": "en",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+    },
+    {
+     "title": "QuickBooks in Claude is generally available in the US",
+     "summary": "More than 85,000 businesses used QuickBooks inside Claude during the beta. Intuit and Anthropic have now opened it to all US users, including accounting plugins.",
+     "url": "https://www.stocktitan.net/news/ANT/intuit-and-anthropic-announce-quick-books-in-claude-frontier-ai-jcpxlxdtqw6q.html",
+     "source": "Stock Titan",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmx6OUV6N0s3WXdaa2dBem10Tk83NGdodGlpUGN2TUkyYUlKQ2I0Vy1PR1BPY0xRajNzdy0tMlNldE53YWltMV9mRzY1d3ZaMjFHaGZLYmtMbEdvdEIyMThEVDYzWjV6bG1aejRCYmFldTkzYlNPdE1tcEJMai1FM3QxNlhrbmpIRzNSOVMtMXh3dHBnQy11UWdFX0JOUVhMVUZqWHNNemJQYVZvOF82QU5rOWF3SVVk?oc=5"
+    },
+    {
+     "title": "Alibaba Qwen 4 offloads 20B parameters to SSD or RAM",
+     "summary": "An n-gram lookup table lets a 57-billion-parameter Qwen 4 model run on modest hardware by keeping 20 billion parameters on SSD or RAM. This lowers the hardware barrier for local inference.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+     "source": "Tom's Hardware",
+     "lang": "en",
+     "image": "https://cdn.mos.cms.futurecdn.net/5rGBW3UFDDrVuTBM6iojea-1920-80.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5"
+    },
+    {
+     "title": "Open-weight Kimi matches June's cyber frontier at about $42 a run",
+     "summary": "Moonshot's Kimi K3.1 Pro reportedly matches Claude Mythos 5 on UK cyber range tests, at roughly $42 per run. It is an open-weight model.",
+     "url": "https://app.dealroom.co/news/note/open-weight-kimi-matches-june-s-cyber-frontier-at-42-a-run",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYm4xSDY1bzNBSGZuQUZfTVkyU0ZTZmJfQWhvNmF5TVc0TV9hbkxNVi0yU05jZWlSdk9NYUl6N2VfVzZrQ3lhQlJ0ZUJOUXNEUVRhYWEwTGEyOHVIdmdXaDRPaW5oRVppYjQ3Sk1Kck5KazB1WkhucFFkVjFwb0Fmby1ybFczbk5FRDh1N2ZBaEFPY0M2OE5N?oc=5"
+    },
+    {
+     "title": "Anthropic bans using Claude to break widely used cryptography",
+     "summary": "Anthropic's updated Usage Policy now prohibits using Claude to develop novel or improved methods for breaking widely used cryptography, or to solve the math problems its security relies on.",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "source": "Simon Willison's Weblog",
+     "lang": "en",
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Tool-Prune: schema pruning and routing for large MCP tool catalogs",
+     "summary": "Attaching 60 to 443+ MCP or SDK tool schemas can add up to 124k tokens per request, hurt tool selection on small models, and break prefix caching. Tool-Prune (v0.4.0) is an open-source JavaScript and Python library for calibrated tool selection and schema pruning.",
+     "url": "https://arxiv.org/abs/2612.12523v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful if your agents face many connectors or data-source tools and prompt size and tool-selection accuracy are suffering."
+    },
+    {
+     "title": "Recoverable context compression for long-horizon agents",
+     "summary": "Compression keeps context small but permanently loses the original messages. Memory-augmented methods keep history in an external store but retrieve it through approximate search. The paper targets compression where the original content stays recoverable.",
+     "url": "https://arxiv.org/abs/2612.12493v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to long-running agent sessions over large data, where you need to shrink context without losing details."
+    },
+    {
+     "title": "SRGuard: step-by-step reasoning guard against indirect prompt injection",
+     "summary": "Indirect prompt injection hides instructions in tool responses to trigger unauthorized tool calls. SRGuard decides on each tool call through guided step-by-step reasoning. The paper says existing defenses either leave attack success high or sharply reduce task completion.",
+     "url": "https://arxiv.org/abs/2612.12436v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Agents that read customer data are exposed to injected content in tool results, so this is a candidate pattern for guarding tool calls."
+    },
+    {
+     "title": "Tracing and repairing stealthily poisoned memory in LLM agents",
+     "summary": "Attackers can poison agent long-term memory through ordinary inputs such as emails or web pages, persistently steering later answers and actions. The paper presents methods to trace and repair the poisoned entries.",
+     "url": "https://arxiv.org/abs/2612.13381v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "If your agents persist memory across sessions, this describes a concrete failure mode and a way to audit it."
+    },
+    {
+     "title": "HarnessNet: from engineered harnesses to neural feedback control",
+     "summary": "The harness controls what context the model sees, which commands run, when to call the model again and when to stop. These are usually hand-engineered or found by search over harness programs, and the paper proposes a unified neural feedback control approach instead.",
+     "url": "https://arxiv.org/abs/2612.12582v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A framing of harness decisions as a learnable control loop, which may help you think about what to tune in your own harness."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija on Lillard bench clash: 'We have healthy arguments sometimes'",
+     "summary": "Deni Avdija played down the sideline exchange with Damian Lillard during Portland's 102-88 NBA Cup loss to Memphis, calling it healthy. The loss eliminated the Trail Blazers from the Cup.",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/deni-avdija-damian-lillard-were-family-here-we-have-healthy-discussions-healthy-arguments-sometimes/93140363007/",
+     "source": "HoopsHype",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVnBjVlBqWlZERDZtc21xSnZZN25sdW9lZlNxOXVRTnM3d01FcXc0Y0VsZzRBN2JDc2tsaVM2cDgza2ZBeHJnN1p4aVY1UU5nVk9tX04zRGU5LTVYRE9pLVRHUG9uSzIwbzZIMzFUSWtITENOd1Y0aFowNWhuYWlLVGNMOUdBWDgxUko2SHZMMnNjQXZvTDFSZWNhNUNGMS1zT1VWeFl1LWlrdTBSQldGVlZld1VtTnlBVDhQNjJ3VmcyYW5GZ3pDTXJRczJKYWV4Q0dHVVpVUDlkNWVETF9QWGU3SGNsWHQzajlKdVFYZHZ3VXdHempGQ0xzMHZjS3ZfNDVJ?oc=5"
+    },
+    {
+     "title": "\"ברמת MVP\": דני אבדיה מעל יוקיץ` ושיי לפי דריימונד גרין",
+     "summary": "Draymond Green said Avdija is playing at an MVP level right now, ranking him above Jokic and Shai, according to Sport5.",
+     "url": "https://www.sport5.co.il/articles.aspx?FolderId=8166&DocId=571624",
+     "source": "Sport5",
+     "lang": "he",
+     "image": "https://www.sport5.co.il/Sip_Storage/FILES/7/size944x700/1816917.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEaWdxRnNxajVRdnJNTjhiSGtZR1FNN1IyY2lwN1lhTzZVR3FIVjFjVG9qYVN5Y1VIMU8xS1NrRERCU1FiX192V3lPMFl5M3lBbWVPOExSRzJIUWtqVDhDLVVETjhDaVI5SEdRaTE4SERQV2c?oc=5"
+    },
+    {
+     "title": "Sengun named Western Conference Player of the Week",
+     "summary": "Rockets center Alperen Sengun earned the Western Conference Player of the Week award.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/alperen-sengun-player-of-week-22569567.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDdVTjBKWUpzVTVIQjBaTkxXUzdEM2JsQUtLTU9DZ0VPWUxJdGlkQ1lJSVBTWENJclpPZ2ZZQ3h5bVJMSkdRNTVwNWZWSGtpVDBlOEdQNVRLUFktV1hYOGlvaGx2SG1mWlNadk9YUDBxaDJVRzRCUWlEYVVXNzU3Y3c0OUR6OGU3X1BZWThpejdKa3pKdWZzT3o1VmZVYmc?oc=5"
+    },
+    {
+     "title": "Reed Sheppard thriving in bench scoring role for Rockets",
+     "summary": "Houston guard Reed Sheppard is producing as a scoring option off the bench. The Rockets visit the Clippers on Dec. 9.",
+     "url": "https://rocketswire.usatoday.com/story/sports/nba/rockets/2026/12/07/reed-sheppard-thriving-in-bench-scoring-role-for-houston-rockets/93135136007/",
+     "source": "Rockets Wire",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlJiVFk0Smc5cHk2SXlJaC1wTWhfNmduVlVnQ2R0S09CX2ZJcWJhZ3B4NjIxYlVlRHlQLXZDUDY2VEt6cUtPY1VqcDcyaU5hdEs0NGRITlFfMXF5M25yMUt3dDRZUVllYVE4cFJKWGc0NEVLWGhLSlkzUDE3VUZrTlRJeER2eUxxTGpILVQzQ0lQWUhVQ3RTVk5yd3FKQjdvM1M0NHpueVpsSUdVV3kyU3U3UkhrUlNKLWpxVjZxQ01wQVp3bVJnM1BKd2FXajNpd09RUnhXT1lVMU5SUWJZ?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed expected to hike 25 bps to 4%-4.25% as Trump demands lower rates",
+     "summary": "The Fed is expected to raise rates by 25 basis points to tame above-target inflation, while Trump publicly demands the lowest rates of any country. A Fed survey separately points to another hike by spring.",
+     "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108565600-1796652139270-gettyimages-2307672935-AFP_D9K476Z.jpeg?v=1796652161&w=1920&h=1080",
+     "why": "A hike with more signaled keeps pressure on long-duration tech and rate-sensitive utilities such as NEE and CEG, and on the S&P 500 multiple."
+    },
+    {
+     "title": "Nvidia posts fifth straight losing day amid CEO probe",
+     "summary": "Nvidia shares fell for a fifth session as the company opened a probe into CEO Jensen Huang, even with Trump defending it. Semafor reports the company is racing to meet an earnings filing deadline while directors weigh a further delay.",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/14a03f12319ea2c5754e458f9fdabc0960e52b5b924de4e8bc5bd768f1fafec5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2F8d15e410-ece3-4939-81b2-ef224261c69a",
+     "why": "NVDA is the main driver of AI and semiconductor sentiment, and governance or filing uncertainty can weigh on AVGO and the wider chip group.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+    },
+    {
+     "title": "Week ahead: Fed decision, CPI and Broadcom earnings test the rebound",
+     "summary": "The week brings the December FOMC, November CPI and Broadcom's Q4 results. Traders expect a large AVGO move after earnings.",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-decision-cpi-and-broadcom-test-stock-market-rebound-1650084",
+     "source": "FXEmpire",
+     "lang": "en",
+     "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/wall-street-stock-market-06.jpg?width=1201",
+     "why": "Broadcom's guidance is a read on AI chip demand, and a hot CPI print would complicate the Fed outlook for the S&P 500 and Nasdaq.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3VVR0ZidF9BaWZ5VzJJZWRmaUxHOUVreHE0cE9IWndhRE11MVRqeXA4LXZGUzRQY3dUWlVSODFUQVZhNHNVVnFKMDJ1cWVBRmRBT3NMdGxZa29Bbmh2M1g5TVBSMWlOUnJpWE85S0d4SjE1OWNMZ1NLQ0p6RVBOVHh3VDJad3huNDA0UV90ay1HcEtuM0gtdkpuSDk1ZzB5WG1IZVhQeFdHSko2RXJlbEd4RVV3Y1E2WUsxLTJ3?oc=5"
+    },
+    {
+     "title": "Morgan Stanley's Wilson sees Fed adding fuel to stocks rebound",
+     "summary": "Morgan Stanley's Mike Wilson expects the December FOMC to clear the last uncertainty and the year-end rally to continue.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/morgan-stanley-s-wilson-sees-fed-adding-fuel-to-stocks-rebound",
+     "source": "Bloomberg",
+     "lang": "en",
+     "image": null,
+     "why": "A bullish strategist view into the Fed meeting, supportive for broad index exposure if the decision matches expectations.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5"
+    },
+    {
+     "title": "Semiconductor growth in 2027 may fall short of WSTS 44.1% forecast",
+     "summary": "24/7 Wall St. argues 2027 chip industry growth will not reach the WSTS forecast of 44.1%.",
+     "url": "https://247wallst.com/technology-3/2026/12/08/semiconductor-growth-in-2027-wont-meet-wsts-forecast-of-44-1/",
+     "source": "24/7 Wall St.",
+     "lang": "en",
+     "image": "https://247wallst.com/wp-content/uploads/2025/04/shutterstock-2198551397-huge-licensed-scaled.jpg",
+     "why": "Tempers expectations for chip demand heading into 2027, relevant to NVDA and AVGO valuations.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamhVYlJiMGRYSEg0WC1rWUo3N3hvTkc2WEFSaEM2bEJieGk1MjJJWEp1WGFFQ182ZUQ4a3JWS3BTMUs1eTZhQVd0NFpQRkN1U0s1ckt5RTlqVlNKaHM3bXBHRGR6NEcwZWc0Tk9TbmtCZkZPOHJGQ19SVnJGZl9YaklXWkZRd1VYV1otQ0YwZVNvcW42TzdZU2xiYUxtSjRsSjhwMVlIeHhPQmM?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7257.08,
+     "change_pct": 0.48,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4082.75,
+     "change_pct": 1.07,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 129.86,
+     "change_pct": -0.77,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 312.04,
+     "change_pct": 0.59,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 280.06,
+     "change_pct": -1.38,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 259.43,
+     "change_pct": 1.63,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.74,
+     "change_pct": -0.42,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 159.12,
+     "change_pct": -2.12,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 85.39,
+     "change_pct": -1.88,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 240.12,
+     "change_pct": -1.28,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
