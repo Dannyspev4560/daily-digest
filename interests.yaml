@@ -62,6 +62,25 @@ sections:
       - "gnews:text-to-SQL OR semantic layer LLM"
       - "hn"
 
+  - key: new_tech
+    title: New tech
+    brief: >
+      New things worth trying, judged by real traction (stars, points, likes): fast-rising GitHub
+      repos, new developer tools and product launches, popular new Claude Code / agent skills,
+      plugins and MCP servers, new features from AI companies (Anthropic, OpenAI, Google and others)
+      that people can use today, and trending open models. Prefer things with clear use over demos
+      and toy projects. Skip anything already covered in Frontier AI or For your work.
+      Add a `why` line: what it does and why it is worth a look, in one sentence.
+    why_line: true
+    feeds:
+      - "github_new:200"
+      - "github_trending:claude skills|agent skills|claude code|mcp server|ai coding agent"
+      - "show_hn"
+      - "hf_trending"
+      - https://www.producthunt.com/feed
+      - https://github.com/anthropics/claude-code/releases.atom
+      - "gnews:Anthropic OR OpenAI OR Google launches new feature developers"
+
   - key: nba
     title: NBA
     brief: >

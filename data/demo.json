@@ -81,6 +81,37 @@
    ]
   },
   {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "example/agent-browser: a headless browser built for coding agents",
+     "summary": "Placeholder repo. New repos show what they do and how fast they are gaining stars.",
+     "why": "Lets an agent click through web apps without a full browser setup.",
+     "url": "https://example.com/n1",
+     "source": "GitHub (2,400 stars)",
+     "lang": "en"
+    },
+    {
+     "title": "Show HN: A local-first notes app with a built-in MCP server",
+     "summary": "Placeholder launch from Show HN.",
+     "why": "Your notes become a tool any agent can search.",
+     "url": "https://example.com/n2",
+     "source": "Show HN (310 points)",
+     "lang": "en",
+     "discussion": "https://example.com/n2d"
+    },
+    {
+     "title": "A popular Claude Code skill for writing database migrations",
+     "summary": "Placeholder skill item.",
+     "why": "Packages a repeatable workflow you could adapt for schema changes.",
+     "url": "https://example.com/n3",
+     "source": "GitHub (870 stars)",
+     "lang": "en"
+    }
+   ]
+  },
+  {
    "key": "nba",
    "title": "NBA",
    "games": [

@@ -193,6 +193,60 @@ def hf_papers():
     return out
 
 
+def github_new(min_stars: str):
+    """Fastest-rising brand-new repos: created in the last 7 days, sorted by stars, any topic."""
+    since = (dt.date.today() - dt.timedelta(days=7)).isoformat()
+    return _github_search(f"created:>{since} stars:>{int(min_stars or 200)}", per_page=25)
+
+
+def _github_search(q: str, per_page=8):
+    headers = {"Accept": "application/vnd.github+json"}
+    if os.getenv("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    r = _get("https://api.github.com/search/repositories",
+             params={"q": q, "sort": "stars", "order": "desc", "per_page": per_page}, headers=headers)
+    return [{
+        "title": repo["full_name"],
+        "url": repo["html_url"],
+        "source": f"GitHub ({repo['stargazers_count']} stars)",
+        "published": None,
+        "snippet": _clean(repo.get("description"), 300),
+        "image": f"https://opengraph.githubassets.com/1/{repo['full_name']}",
+    } for repo in r.json().get("items", [])]
+
+
+def show_hn():
+    """Show HN posts from the last two days, most points first."""
+    since = int((dt.datetime.now(UTC) - dt.timedelta(days=2)).timestamp())
+    r = _get("https://hn.algolia.com/api/v1/search",
+             params={"tags": "show_hn", "numericFilters": f"created_at_i>{since},points>40", "hitsPerPage": 25})
+    out = []
+    for h in r.json().get("hits", []):
+        disc = f"https://news.ycombinator.com/item?id={h['objectID']}"
+        out.append({
+            "title": h.get("title", ""),
+            "url": h.get("url") or disc,
+            "source": f"Show HN ({h.get('points', 0)} points)",
+            "published": dt.datetime.fromtimestamp(h.get("created_at_i", 0), UTC),
+            "snippet": "",
+            "discussion": disc,
+        })
+    return out
+
+
+def hf_trending():
+    """Trending models on Hugging Face."""
+    r = _get("https://huggingface.co/api/models", params={"sort": "trendingScore", "limit": 15})
+    return [{
+        "title": m["id"],
+        "url": f"https://huggingface.co/{m['id']}",
+        "source": f"Hugging Face trending ({m.get('likes', 0)} likes)",
+        "published": None,
+        "snippet": " ".join(x for x in [m.get("pipeline_tag") or "", f"{m.get('downloads', 0)} downloads"] if x),
+        "image": f"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/{m['id']}.png",
+    } for m in r.json()]
+
+
 def github_trending(terms: str):
     since = (dt.date.today() - dt.timedelta(days=7)).isoformat()
     headers = {"Accept": "application/vnd.github+json"}
@@ -232,6 +286,9 @@ def fetch_spec(spec: str):
         "gnews-he": lambda: google_news(arg, hebrew=True),
         "reddit": lambda: reddit(arg),
         "hn": hacker_news,
+        "show_hn": show_hn,
+        "hf_trending": hf_trending,
+        "github_new": lambda: github_new(arg),
         "arxiv": lambda: arxiv(arg),
         "hf_papers": hf_papers,
         "github_trending": lambda: github_trending(arg),
