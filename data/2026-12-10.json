@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T00:45+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Google launches Gemini Agent for Workspace with Anthropic and OpenAI support",
+  "summary": "Google released its Gemini Agent for Workspace, which supports models from Anthropic and OpenAI. It also adds 'Minis', agents assigned to individual employees, which CNBC describes as virtual co-workers meant to close Google's AI agent gap.",
+  "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+  "source": "VentureBeat",
+  "lang": "en",
+  "image": null,
+  "why": "Shows the big suites moving to multi-model enterprise agents, the same space as your context-layer and agent harness work.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Chainalysis acquires Israeli startup Gen Labs in estimated $100m deal",
+     "summary": "US blockchain analytics company Chainalysis is acquiring the Israeli startup Gen Labs. The deal is estimated at $100 million, per sources cited by the Jerusalem Post and the Times of Israel.",
+     "url": "https://www.jpost.com/business-and-innovation/article-917449",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749723",
+     "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxY1JOWlpzYnk2QlEtWGt6SDI1TjRZV0FDYWhuajBtbVU1UXBIbEtwaWF6a3lXOUMzTWRDRFJRRk14Vlk0QTF6NlliV2dSekZvdjN3UGZFRjZqNGwtbE5wTmUzY1JMLW1BejlpMw?oc=5"
+    },
+    {
+     "title": "עם 5.1 מיליארד דולר גיוסים, 29 אקזיטים ו-5 יוניקורנים חדשים, הסייבר הישראלי הוא ליגה משל עצמו",
+     "summary": "According to YL Ventures' State of the Cyber Nation report, Israeli cyber companies have raised $5.1 billion since the start of 2026, equal to all of 2025. The report counts 29 exits and 5 new unicorns.",
+     "url": "https://www.geektime.co.il/yl-ventures-israel-cyber-report-2026-ai-stealth/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/AI-SECURITY-PROTECTION-WIZ-GEEKTIME-1024x768.jpg"
+    },
+    {
+     "title": "בפעם השלישית השנה: סבב פיטורים ב-Moon Active",
+     "summary": "Moon Active is laying off about 200 employees, roughly 10% of its more than 2,000 staff, according to TheMarker. This is the company's third layoff round since the start of 2026.",
+     "url": "https://www.geektime.co.il/moon-active-third-layoffs-round/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Coin-Master-2-1608730725-1024x576.jpg.webp"
+    },
+    {
+     "title": "הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים",
+     "summary": "Israeli startup Opmed.ai is raising $30 million to put AI agents into hospital operations, managing scheduling disruptions in real time without replacing existing systems.",
+     "url": "https://www.geektime.co.il/opmed-raises-30m-series-b/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg"
+    },
+    {
+     "title": "חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי",
+     "summary": "A Security, which left stealth in June, is acquiring Kritt in an acquihire. The price was not disclosed but is estimated at a few million dollars in cash and stock. Kritt targets the flood of findings that AI tools produce when scanning source and binary code for vulnerabilities.",
+     "url": "https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Claude gets an Explore page for finding colleagues' artifacts",
+     "summary": "Anthropic added an Explore page to Claude so teammates can find and reuse artifacts created by colleagues. It is in beta, and users can claim a username.",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "source": "TechCrunch",
+     "lang": "en",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5"
+    },
+    {
+     "title": "Anthropic launches async tools for Claude developers",
+     "summary": "Anthropic released tools that let Claude developers handle background work asynchronously.",
+     "url": "https://superpowerdaily.com/posts/anthropic-launches-async-tools-for-claude-developers-to-handle-background-work",
+     "source": "Superpower Daily",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFNZZU5mNUFJNmtlQjUwME5UQVRuSnhJNGdUR3FmR3c5di00dFlSYUM3UTI3NmR5SHRwaTJ6SmlVVjZ5Y25ETU96V1cyR1ozNDBEVUNYS2NQTXVPTXJibzl1VWt0VGhDNTV0U0lDT3VyQkJzWGlzX0lmU253SXpxQWs1N0xZM25GTjFxbWs2dkV6SWhRT0VXUmk2ZUZGOGQtYVkxLVAtcUZxTGlhck5kUkNB?oc=5"
+    },
+    {
+     "title": "UK tests: Chinese open-weight model matches Anthropic's Mythos at hacking",
+     "summary": "UK AI Security Institute cyber tests found a Chinese open-weight model, reported as Kimi K3.1 Pro, matching Anthropic's Claude Mythos 5 on hacking tasks.",
+     "url": "https://therecord.media/china-anthropic-mythos-kimi",
+     "source": "The Record from Recorded Future News",
+     "lang": "en",
+     "image": "https://cms.therecord.media/uploads/Kimi_df0a046491.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMEZrYWUxSXlPRTN6VDFyTkhGTmUtZGxIUklYTUlCVFFMYVBacmFKSnRQUGxKU3oycEZJMVdlTnA5cVdrN3FhSlNiMmZicWFvOElwb2tnNVRjSWlkcTZzQg?oc=5"
+    },
+    {
+     "title": "OpenAI launches binary scanning service for hardware security flaws",
+     "summary": "OpenAI is launching a binary scanning service to help businesses find hidden security flaws in hardware devices, per Fortune.",
+     "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/",
+     "source": "Fortune",
+     "lang": "en",
+     "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55697112342_91f72fe1a7_o-e1796777644408.jpg?resize=1200,600",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5"
+    },
+    {
+     "title": "OpenAI launches Dotmail: ChatGPT Dots get their own email addresses",
+     "summary": "OpenAI's Dotmail gives ChatGPT Dots, its agents, their own email addresses, so tasks can be assigned to them by email.",
+     "url": "https://www.storyboard18.com/digital/openai-launches-dotmail-gives-chatgpt-dots-their-own-email-addresses-116399.htm",
+     "source": "Storyboard18",
+     "lang": "en",
+     "image": "https://images.storyboard18.com/storyboard18/2026/12/Visuals-Page-2026-12-09T141430.462-2026-12-5c04c30fa95917f72dfd8bde9dcb3c74-1019x573.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUVCRW1sVlJWRHptUWRmd3N0UUFLdjNnaWJ3QkhFRGoxMk9XaUFpWlNRNzBsMGRMN25uOHRvakdSY2dUSXN5b0h5TlgxRUVuckFoQ0RXcmJnZ3d6d0tTWFNvUmhBekl4OHhhb2NTWkhnVmYxQzJReEkyZ0FvZFZUbUpYTTRDc0Q3VFVXRXQ1b0JMZmsybEV5Qzd0Unh0SVdxZzZTUEhWSFNkeV9Ib2hSR080cmdjVknSAbwBQVVfeXFMTUprUXIyWDlOTW1xUTdYUnpPSE5GMXdBbUlUR19TM0tmWjFSSHFISWtlSllHanlqOTBzSHhhQ1BkeDhieTBLeVZtN1FUdlZUeTRTVHhYTGh3bFp3Vm42T1k1WHI1ems4S0xqX1dxUnMxcDYtWVc5a2tzbnZFZjc1YUZCcHUyR1FVYjNVNVZhOVZ4a2JhR0ZiS21fUTd3YlNQOEFyTFJYbndBay1sTWdaSjUtMW5CVFctV3Z4LTE?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "From Prompt Engineering to Context Engineering: a practical guide",
+     "summary": "An arXiv guide covering how assistants in 2025 and 2026 keep memories, hold project files, connect to email and drives through standard protocols, and load reusable skills, and what that means for how users shape context.",
+     "url": "https://arxiv.org/abs/2612.12444v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A structured overview of context engineering you can use to check your own context-layer design against current assistant patterns."
+    },
+    {
+     "title": "recall-eval: can your agent's memory find the answer?",
+     "summary": "A Hugging Face blog post introduces recall-eval, an evaluation of whether an agent's memory can retrieve the answer to a question.",
+     "url": "https://huggingface.co/blog/recall-eval",
+     "source": "Hugging Face - Blog",
+     "lang": "en",
+     "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+     "why": "Gives a way to test retrieval quality of agent memory separately from end-to-end answers."
+    },
+    {
+     "title": "ProSPECT: tracking task progress and error propagation in LLM agents",
+     "summary": "The paper argues that supervising agents by final outcome or explicit error detection misses whether intermediate actions advance the task. It proposes progress-state consistency to track progress and control error propagation in long-horizon tool tasks.",
+     "url": "https://arxiv.org/abs/2612.12854v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to agent harness work: step-level progress checks could catch failing runs before they end."
+    },
+    {
+     "title": "AnyTool-Agent: API-guided tool use for unfamiliar API ecosystems",
+     "summary": "A method for adapting tool-using agents to new APIs with few demonstrations, using execution-grounded policy optimization. It addresses GRPO assigning zero advantage when all rollouts fail.",
+     "url": "https://arxiv.org/abs/2612.12533v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant if your agents must learn to call customer-specific APIs with little training data."
+    },
+    {
+     "title": "EnMem: experience as intuitive encoder memory for LLM agents",
+     "summary": "EnMem separates rule editing from fast execution, so agents can adjust to shifting rules without retraining experience into weights, which can leave old habits hard to erase.",
+     "url": "https://arxiv.org/abs/2612.13219v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A different take on agent memory that could inform how you store and update learned behavior."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Qwen4-35B-A3B tops Hugging Face trending",
+     "summary": "Qwen's 35B-parameter, 3B-active image-text-to-text model has 7,487 likes. Unsloth's GGUF build has over 19 million downloads.",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "source": "Hugging Face trending (7487 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "why": "A small-active-parameter open model that is easy to run locally, so it is worth testing as a cheap model inside agent pipelines."
+    },
+    {
+     "title": "vercel-labs/tui: fast terminal apps in TypeScript",
+     "summary": "A Vercel Labs project for building terminal apps in TypeScript that compile to native, with 719 stars.",
+     "url": "https://github.com/vercel-labs/tui",
+     "source": "GitHub (719 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/vercel-labs/tui",
+     "why": "Could suit fast CLI front ends for agent tooling, if you work in TypeScript."
+    },
+    {
+     "title": "zword: reverse engineering engine for AI agents",
+     "summary": "A tool that decompiles whole binaries in seconds, with every answer backed by the original bytes. It has 1,797 stars.",
+     "url": "https://github.com/sai2fast/zword",
+     "source": "GitHub (1797 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+     "why": "Gives agents grounded, byte-backed answers about binaries, a pattern useful for any tool-using agent."
+    },
+    {
+     "title": "quantum-safe: agent skill for post-quantum crypto migration",
+     "summary": "An agent skill that finds weak crypto in a codebase and migrates it to hybrid ML-KEM, ML-DSA and SLH-DSA, then verifies with tests and TLS checks. It has 308 stars.",
+     "url": "https://github.com/DrCintas/quantum-safe",
+     "source": "GitHub (308 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/DrCintas/quantum-safe",
+     "why": "Handy for auditing backend services for crypto that needs replacing, with test verification built in."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija on Lillard sideline clash: 'very healthy'",
+     "summary": "Deni Avdija downplayed his heated timeout exchange with Damian Lillard during Portland's 102-88 NBA Cup loss, calling it healthy. The Trail Blazers also described it as healthy emotions.",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/07/deni-avdija-on-heated-timeout-exchange-with-damian-lillard-i-think-its-very-healthy/93137166007/",
+     "source": "HoopsHype",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObF9jYjl4MnBjRmtoaXYwS3BYZ2tDOEFJVkdZeXA0cUIzenc1WlplSGFIM3g5TW10SGRUOGd3dTNKQmlXUFV2ZTc4WG9QZVNwaG1KMUVTelo0T3BRZ0pIMFFvSVlKaUQxTUxjbFNDVmFfTTRKREtUWnJwU0hybHNuR0w3WWNpMU1DcW95VTJwMnpOTnhvcU1rY0NYajUtM2dDalAxbm5SeVJZU3duWEZkU2FjSVJIVzRpZlh0dFRrTDdYNlg0Z255WUVVRV9wbmxqeWVSdzZJNUhIRDRBd19FV3ZHRzZCNmFOMFZfZ05n?oc=5"
+    },
+    {
+     "title": "Avdija and Castle among NBA's most improved three-point shooters",
+     "summary": "NBC Sports lists Deni Avdija among the league's most improved three-point shooters this season, alongside Stephon Castle.",
+     "url": "https://www.nbcsports.com/nba/news/deni-avdija-stephon-castle-among-the-nbas-most-improved-three-point-shooters",
+     "source": "NBC Sports",
+     "lang": "en",
+     "image": "https://nbcsports.brightspotcdn.com/dims4/default/188b36a/2147483647/strip/true/crop/6584x3704+0+343/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2d%2F36%2Fadf4d20c411780a16b5ba0a5d692%2F2026-11-22t003039z-429965527-mt1usatoday30420028-rtrmadp-3-nba-new-orleans-pelicans-at-san-antonio-spurs.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXVXZFBHQ2VzN3pKTU8xOUVJTk8xQ0RXTHRPWGlwM2Izakp1Y2xCaVdjVjBZSEZrUzBJZ2V5djZWdDZjcms0MGVZUFBtdlczRHVjemhqb1FPTEZxY0tJck1YWUFGcW9CVHJxcVduUERLTjVEUEdaTjB6anVwUEc0ck9udUdRVmhPaUtEN1ladWFNbFRiLWtYLVdGLTJRa21idHdiWHlfaWNRUkkwUXlYRA?oc=5"
+    },
+    {
+     "title": "CBS lists Blazers as a landing spot for Anthony Davis",
+     "summary": "CBS Sports named Portland a potential destination for Anthony Davis. It is speculation, not a reported trade.",
+     "url": "https://sports.yahoo.com/nba/articles/cbs-sports-lists-portland-trail-202616148.html",
+     "source": "Yahoo Sports",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/3e34a47f599a136e1428dd77f4b4c172e03906d187892182e5c2480f1d324553/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F09bf64408fb9b3c6c0424492c2d43464.jpg_up.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHh1V1EyNENxMVFHSXVIQW5PV3Zra2l1aFEzYmdodW1xaFJ4ZnhpSkhFY0JCb2ZFSWhkVHdtVFQyc05DODFSeGJ3d1hxQ3FIMTBPUno3QmFQSHFIbkNJMDhwMHlmczg4VmV2a1hHcFdjaGU3YjVOOExQZ05PMkpwR0tVRU1USUZWaGpNYw?oc=5"
+    },
+    {
+     "title": "Alperen Sengun named Player of the Week",
+     "summary": "Houston Rockets center Alperen Sengun earned Player of the Week honors.",
+     "url": "https://bvmsports.com/2026/12/09/alperen-sengun-shows-why-hes-player-of-the-week-houston-rockets/",
+     "source": "BVM Sports",
+     "lang": "en",
+     "image": "https://i2.ytimg.com/vi/y0xiXDHiqMc/hqdefault.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnFrNWtXZG5rRWV0RmE2Z2FLa3N3VlI5WWNMaDhJSWJmOFlOenJjeW5CejVSWXUwSGpZYmp6aGVzb1VTOUFNSFVRY1NHMHZuU292Tk9LOW5DMzljcXlHN2VEMkFYck1rVGhJUUxUZTlCcFBrS1dENU5CZU1fQ29PREdFTUlXaTlJd2VQVzB1RFFZaWRndENaQmlCa09Wdw?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed raises rates a quarter point; Warsh defends the move",
+     "summary": "The Federal Reserve delivered a 25 basis point hike on Wednesday and signaled more to come. The S&P 500 finished about flat after a volatile session.",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
+     "why": "A hawkish path pressures long-duration tech and the watchlist's rate-sensitive names, including NEE and CEG."
+    },
+    {
+     "title": "Broadcom beats on earnings and guides strongly as AI chip sales rise 245%",
+     "summary": "Broadcom beat estimates and issued strong guidance, with AI chip sales up 245%, per CNBC.",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
+     "why": "A strong read on AI capex demand for AVGO and likely for the wider AI semiconductor group, including NVDA.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5"
+    },
+    {
+     "title": "Nvidia says SEC, DOJ, Commerce and several states are investigating Megaspeed matters",
+     "summary": "In its delayed 10-Q, Nvidia disclosed investigations by the SEC, DOJ, Commerce and multiple states related to Megaspeed and others. It also cut Jensen Huang's salary to $1.",
+     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
+     "why": "Adds regulatory and export-control risk to NVDA, which is already about 43% off its high.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5"
+    },
+    {
+     "title": "Eight US AI and semiconductor stocks enter bear market",
+     "summary": "BigGo Finance reports eight US AI and semiconductor stocks have entered bear market territory, while chip market growth forecasts remain a support.",
+     "url": "https://finance.biggo.com/news/18fc1106-d03e-4611-ac17-6e011da125aa",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/6lk-raLzyL8uKIyFft2LmyiUacrcaK8TiVgnRb1avMU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzE4ZmMxMTA2LWQwM2UtNDYxMS1hYzE3LTZlMDExZGExMjVhYV8xNzk2Nzg2MDgwX2RlZmF1bHQuanBn.jpg",
+     "why": "Signals weak sentiment across chips, so watch NVDA and AVGO for confirmation of a broader sector trend.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hcE1qM0J6TV9jQzlsLUpNN3NJSHJWMjhKNlVObVF5N3hOOFJxUm85d2ZpN3RzT1c1dUJBYllMMzJIY2Z2VGJXbW1MZlViSnNNcHJiRXBkV05UV0RicGtDYWU3SEQtc2Nrdk9rU3NISGhwSzRhdFE?oc=5"
+    },
+    {
+     "title": "CPI report due Thursday; headline expected down 0.1%",
+     "summary": "The consumer price index is expected to show a headline decline of 0.1%.",
+     "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpeg?v=1794578045&w=1920&h=1080",
+     "why": "Coming right after the hike, a surprise either way could move the S&P 500 and rate-sensitive watchlist names."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7258.07,
+     "change_pct": 0.01,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4046.67,
+     "change_pct": 0.18,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 132.82,
+     "change_pct": 2.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 316.37,
+     "change_pct": 1.39,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 278.59,
+     "change_pct": -0.52,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 257.55,
+     "change_pct": -0.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 41.51,
+     "change_pct": 1.89,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 167.41,
+     "change_pct": 5.21,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 84.91,
+     "change_pct": -0.56,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 242.32,
+     "change_pct": 0.92,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
