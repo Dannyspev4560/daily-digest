@@ -3,7 +3,7 @@ name: Daily digest
 on:
   schedule:
     # Off the top of the hour: GitHub drops scheduled runs at :00 when it is busy.
-    - cron: "47 5 * * *"   # 05:47 UTC = 07:47 Israel (winter), after late West Coast NBA games end
+    - cron: "45 5 * * *"   # 05:45 UTC = 07:45 Israel (winter), after late West Coast NBA games end
     - cron: "43 7 * * *"   # backup at 09:43 Israel; does nothing if today's digest already exists
   workflow_dispatch:       # "Run workflow" button for manual runs
 
