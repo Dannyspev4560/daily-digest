@@ -138,7 +138,39 @@ TOOL = {
 }
 
 
+def _parse_json(text: str):
+    start, end = text.find("{"), text.rfind("}")
+    if start >= 0 and end > start:
+        return json.loads(text[start:end + 1])
+    raise RuntimeError(f"model returned no digest: {text[:500]}")
+
+
+def ask_claude_subscription(cfg, candidates):
+    """Run the editor step through Claude Code (`claude -p`), billed to the Claude subscription
+    behind CLAUDE_CODE_OAUTH_TOKEN instead of an API key."""
+    import subprocess
+
+    prompt = build_prompt(cfg, candidates) + """
+Answer with only a JSON object, no prose and no code fences, in exactly this shape:
+{"top_story": {"id": "c1", "title": "...", "summary": "...", "why": "..."},
+ "sections": [{"key": "<section key>", "items": [{"id": "c2", "title": "...", "summary": "...", "why": "..."}]}]}
+`why` is optional. Do not use any tools.
+"""
+    cmd = ["claude", "-p", "--output-format", "json", "--model", cfg.get("claude_code_model", "sonnet")]
+    run = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900)
+    if run.returncode != 0:
+        raise RuntimeError(f"claude -p failed ({run.returncode}): {run.stderr[-800:] or run.stdout[-800:]}")
+    out = json.loads(run.stdout)
+    if out.get("is_error"):
+        raise RuntimeError(f"claude -p error: {str(out.get('result'))[:800]}")
+    log.info("claude code usage: %s, cost-equivalent $%s", out.get("usage"), out.get("total_cost_usd"))
+    return _parse_json(out.get("result", ""))
+
+
 def ask_model(cfg, candidates):
+    if os.getenv("CLAUDE_CODE_OAUTH_TOKEN"):
+        return ask_claude_subscription(cfg, candidates)
+
     import anthropic
 
     if os.getenv("OPENROUTER_API_KEY"):
@@ -162,11 +194,7 @@ def ask_model(cfg, candidates):
         if block.type == "tool_use":
             return block.input
     # fallback: the model answered with JSON text instead of a tool call
-    text = "".join(b.text for b in msg.content if b.type == "text")
-    start, end = text.find("{"), text.rfind("}")
-    if start >= 0 and end > start:
-        return json.loads(text[start:end + 1])
-    raise RuntimeError(f"model returned no digest: {text[:500]}")
+    return _parse_json("".join(b.text for b in msg.content if b.type == "text"))
 
 
 def fake_model(cfg, candidates):
@@ -226,6 +254,16 @@ def add_images(items):
     log.info("images: %d of %d items", sum(1 for i in items if i and i.get("image")), len([i for i in items if i]))
 
 
+def model_label(cfg, dry_run):
+    if dry_run:
+        return "dry-run"
+    if os.getenv("CLAUDE_CODE_OAUTH_TOKEN"):
+        return "claude-code:" + cfg.get("claude_code_model", "sonnet")
+    if os.getenv("OPENROUTER_API_KEY"):
+        return cfg.get("openrouter_model")
+    return cfg.get("model")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -277,7 +315,7 @@ def main():
     day = {
         "date": today,
         "generated_at": now.isoformat(timespec="minutes"),
-        "model": "dry-run" if args.dry_run else (cfg.get("openrouter_model") if os.getenv("OPENROUTER_API_KEY") else cfg.get("model")),
+        "model": model_label(cfg, args.dry_run),
         "top_story": top,
         "sections": sections,
     }

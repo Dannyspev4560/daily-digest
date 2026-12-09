@@ -8,6 +8,11 @@ about_me: |
   Background: backend engineering (Python/Go, Kafka, Kubernetes, microservices).
   Reads on his phone most mornings; wants signal, not hype.
 
+# Which model edits the digest depends on the repo secret that is set (first match wins):
+#   CLAUDE_CODE_OAUTH_TOKEN -> your Claude subscription via Claude Code
+#   OPENROUTER_API_KEY      -> OpenRouter
+#   ANTHROPIC_API_KEY       -> Anthropic API
+claude_code_model: sonnet                      # used with CLAUDE_CODE_OAUTH_TOKEN (sonnet, opus, haiku)
 openrouter_model: anthropic/claude-sonnet-5.5   # used when OPENROUTER_API_KEY is set
 model: claude-sonnet-5-5                       # used with a direct ANTHROPIC_API_KEY
 max_items_per_section: 5

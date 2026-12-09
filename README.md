@@ -6,7 +6,8 @@ Every morning a GitHub Action collects items from the sources in `interests.yaml
 
 ## Setup (once)
 
-1. **API key**: Settings → Secrets and variables → Actions → New repository secret: `OPENROUTER_API_KEY` (your OpenRouter key). Both the daily agent and `@claude` use it.
+1. **Model access** (pick one): to use your **Claude subscription**, run `claude setup-token` on your computer and add the token as a repo secret named `CLAUDE_CODE_OAUTH_TOKEN`. Otherwise add an OpenRouter key as `OPENROUTER_API_KEY`. If both are set, the subscription is used.
+   Old note: Settings → Secrets and variables → Actions → New repository secret: `OPENROUTER_API_KEY` (your OpenRouter key). Both the daily agent and `@claude` use it.
 2. **Pages**: Settings → Pages → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
    The site will be at `https://dannyspev4560.github.io/daily-digest/`.
 3. **First run**: Actions → *Daily digest* → *Run workflow*. Check the log: each source prints how many items it returned, and broken feeds show `FAILED` (they're skipped, not fatal).
