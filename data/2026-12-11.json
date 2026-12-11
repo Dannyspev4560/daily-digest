@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T02:39+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic launches Claude Duet in 150+ countries, no waitlist",
+  "summary": "Anthropic has taken Claude Duet, its AI agent for work, out of research preview and removed the waitlist. It is available in more than 150 countries. Coverage describes it as proactive, acting without being prompted.",
+  "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+  "source": "The Decoder",
+  "lang": "en",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+  "why": "A proactive work agent from a major lab is a direct reference point for how agent products are being shaped around business data.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Salesforce in talks to acquire Israeli startup Noma for up to $1.7B",
+     "summary": "Salesforce is reportedly negotiating to buy Noma, an Israeli startup focused on securing AI agents, for up to $1.7 billion. The talks have not been finalized.",
+     "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/07/31/B1m6raOwge/B1m6raOwge_0_0_2800_1577_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5"
+    },
+    {
+     "title": "Palo Alto Networks completes three Israeli acquisitions, including Beacon",
+     "summary": "Palo Alto Networks bought Beacon Security, an AI security startup, along with Tamnoon (reported at $70 million) and the 10-person bootstrapped firm Botanica (tens of millions of dollars).",
+     "url": "https://www.calcalistech.com/ctechnews/article/z6pk5lem2",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/16/rku8qf8Nzx/rku8qf8Nzx_0_15_1080_608_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhY3hTTm5VNERuUjJzbFFZeTAwMTVXMzl4MVlsRzJxaDh2SXZLcTdQTFNZb2JxWDIxWVBSeGw0cHB3OVdrUFkzc3BKYVg5OUloX3BvRlR2eVF0YnR2RHh4Nkg0cFMxazg?oc=5"
+    },
+    {
+     "title": "Moon Active lays off 200 employees despite billions in revenue",
+     "summary": "The Israeli gaming unicorn is cutting 200 employees even though it generates billions in revenue.",
+     "url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2020/12/23/1046343/1046343_0_31_1200_676_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tRDlIZDRLbDJTeDFaS2lCS3JQNjVEUWhnbks0QUlya1VTbHAyMTVBcjZCWHl5SFFfcDlXOEd6bTZ3dW4xaGtOcWVzajRlQlpzSnUyVlNZU0Q5WEhDdHBiSXRLeFZnM2c?oc=5"
+    },
+    {
+     "title": "Israeli cyber startups raised $5.1B in 2026",
+     "summary": "Israeli cybersecurity startups raised $5.1 billion this year across 96 rounds, according to year-end tallies.",
+     "url": "https://www.ynetnews.com/business/article/hyra3eixqx",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2016/07/28/7165894/7165894_0_107_1024_577_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWSTJ1RzFkWE9xcTYyR1NOWjJnVkFZbTRueW1lM2oyNDZsSXEzRERleVplZ3hUcG9iYW9jQkJwd2wwYThzdUZEeGFnRVF4UFZMOFdiQ2o0MW5pZDBlQnJESXVR?oc=5"
+    },
+    {
+     "title": "SAP Israel: about 400 agents are set for release",
+     "summary": "SAP Israel says roughly 400 agents are going to be released, pointing to how heavily the company is building agents into its enterprise products.",
+     "url": "https://www.calcalistech.com/ctechnews/article/xa0o4yvkv",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/SyofLwHgXe/SyofLwHgXe_0_0_1920_1080_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rMzQwTFVEUzRwSUxkczI2Y2RHY1BEYTRNQ2NnUDZuamFLNzdKOVM5c3ktYUJOaGhrejdaTm5rdXVfamd6YjdHQnVvSEZvUWV0djAxZ3AtRWFQdGNsSDIwdnBpZm4tUlk?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "DeepSeek weighs $250B valuation for Shanghai IPO",
+     "summary": "Reuters reports DeepSeek is considering a valuation of about $250 billion, with a filing expected by early February, according to sources.",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+    },
+    {
+     "title": "Anthropic launches Explore for sharing Claude creations",
+     "summary": "Anthropic released Explore, a beta space for sharing and reusing Claude artifacts, and users can now claim unique usernames.",
+     "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+     "source": "9to5Mac",
+     "lang": "en",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5"
+    },
+    {
+     "title": "Anthropic speeds up Claude Code without a Rust rewrite",
+     "summary": "The New Stack reports Anthropic found a way to make Claude Code faster without rewriting it in Rust.",
+     "url": "https://thenewstack.io/claude-code-bun-aot/",
+     "source": "The New Stack",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaEN4LTB5Y1E3ZTd4S2NvZklSX1M3ZFpnQ1d4eExqaXBLVmh2eW5Mc1VpV0hQY3V2am84b1ktLUp0VktMbWZhb21rU0lGRDFVdk0tR1lR?oc=5"
+    },
+    {
+     "title": "Google opens Gemini enterprise platform to OpenAI and Anthropic models",
+     "summary": "Google is making its Gemini enterprise AI platform available with models from OpenAI and Anthropic as part of its enterprise push.",
+     "url": "https://businessamlive.com/google-opens-gemini-platform-to-openai-anthropic-models-in-enterprise-ai-drive/",
+     "source": "Businessamlive",
+     "lang": "en",
+     "image": "https://businessamlive.com/wp-content/uploads/2026/05/Google.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWl6eldkU3F3UlEyOWQ5bU80U3pwSE5fUk9rREpaOTBqOHF3TlJ1OHc1cXJTM1NQbkl5NVZLbUhRUUJQWTVEYUZBZlNiUzFyci1SRWpSUG1XbGZIZ3k4WndpWHJnakROWHVvdm9vakE1VzhWc29YR0YwY1NrZFA3OHhrMFIxekU2SFRSZ0RqcmRwbV9tejZ3WUxPYnM4Rl8tdFVVbjNHanRQZw?oc=5"
+    },
+    {
+     "title": "OpenAI and Ligo Biosciences release CryoAnalysisBench",
+     "summary": "The benchmark covers 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra matched expert results on some of the simpler molecular structures.",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Multiplicity amnesia and paralysis in LLM data agents",
+     "summary": "The paper studies SQL-enabled agents that test many subgroup hypotheses. Unassisted agents lose count of their tests and report noise, while agents prompted to be rigorous over-correct and report almost nothing. It compares a statistician prompt, stratified statistics and a method called SignalGuard.",
+     "url": "https://arxiv.org/abs/2612.15333v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Directly describes failure modes of free-form insight agents over warehouse data, and suggests guardrails worth building into the harness."
+    },
+    {
+     "title": "FINCH 2.0: knowing when not to answer in conversational text-to-SQL",
+     "summary": "A finance benchmark for multi-turn text-to-SQL that scores a per-turn decision to answer, ask for clarification or refuse, including compound queries and adversarial variants.",
+     "url": "https://arxiv.org/abs/2612.14463v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Gives a concrete way to evaluate clarify-or-refuse behavior in a question-answering agent over business data."
+    },
+    {
+     "title": "MiniMax Code: harness engineering for agent efficiency",
+     "summary": "Running the same M4 checkpoint in eight coding harnesses on 230 tasks, top scores converge but per-task token cost varies nearly threefold. The paper frames efficiency at the whole-system level.",
+     "url": "https://huggingface.co/papers/2612.13801",
+     "source": "HF Papers (7 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13801/gradient.png",
+     "why": "Quantifies how much harness design alone affects cost, which is the layer Daniel builds."
+    },
+    {
+     "title": "Authorization is not enforcement: leakage in multi-user LLM agents",
+     "summary": "Multi-user agents can refuse unauthorized requests and still leak protected information, especially over long multi-turn interactions. Leakage persisted even when correct authorization decisions were supplied during generation.",
+     "url": "https://arxiv.org/abs/2612.15113v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to access control when one agent serves multiple users over shared company data."
+    },
+    {
+     "title": "Governed agent memory in PostgreSQL (post-graph-rag)",
+     "summary": "Versions 1.23 to 1.27 add lifecycle layers for agent memory: decaying signals, concept overlays and self-auditing ontologies. It targets stale sources, conflicting eras and schema drift without destructive overwrites.",
+     "url": "https://huggingface.co/papers/2612.14093",
+     "source": "HF Papers (1 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14093/gradient.png",
+     "why": "A practical pattern for keeping long-lived agent memory auditable on a familiar Postgres stack."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "summary": "GGUF quantization of the Qwen4 35B mixture-of-experts model with 3B active parameters, at 3,218 likes and over 22 million downloads.",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "source": "Hugging Face trending (3218 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+     "why": "The most popular trending open model today and small enough to run locally for agent experiments."
+    },
+    {
+     "title": "anomalyco/tear",
+     "summary": "A tool for deterministic simulation and model-based testing, with 715 stars.",
+     "url": "https://github.com/anomalyco/tear",
+     "source": "GitHub (715 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
+     "why": "Deterministic simulation testing fits well with verifying distributed backend code and agent tooling."
+    },
+    {
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "summary": "Cohere's speech recognition model, trending on Hugging Face with 771 likes.",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "source": "Hugging Face trending (771 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
+     "why": "Worth a look if you need an open-weights transcription component for voice or meeting data ingestion."
+    },
+    {
+     "title": "withabdul/eling",
+     "summary": "A local-first long-term memory engine for coding agents, written in Rust as a single SQLite-backed binary that works with any MCP client.",
+     "url": "https://github.com/withabdul/eling",
+     "source": "GitHub (69 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/withabdul/eling",
+     "why": "A compact example of agent memory behind an MCP interface that is easy to read and borrow patterns from."
+    },
+    {
+     "title": "baidu/Unlimited-SVG",
+     "summary": "Baidu's model for SVG generation, at 3,082 likes on Hugging Face trending.",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "source": "Hugging Face trending (3082 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+     "why": "Shows strong traction for code-based vector output, which could be useful for generating charts and diagrams from data."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "NBA star says Deni Avdija is playing at an MVP level",
+     "summary": "The Jerusalem Post reports an NBA star praised Avdija as playing at an MVP level right now.",
+     "url": "https://www.jpost.com/sports/article-917769",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742552",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naV9IZlZwbl96elhCQlhZTjh0bzJQOFJQZWJpS05MUEt0YmJMZk9yd2dxcHVBdHdFVTlFdXNOVUFaTldZSVNncVltMHQ4cGptbVZMcmxR?oc=5"
+    },
+    {
+     "title": "Improved free-throw shooting is the last piece of Avdija's puzzle",
+     "summary": "Rip City Project says Avdija's better free-throw shooting is the final piece of his rise. Portland visits Dallas after its NBA Cup exit.",
+     "url": "https://ripcityproject.com/improved-free-throw-shooting-final-piece-deni-avdija-superstar-puzzle",
+     "source": "Rip City Project",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_2114,y_181,w_4772,h_2684/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/34/01m9daa8263ms70e9mxj.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQy1KOW9Qb0JZZDdTbTVreHY3S0tSVkpMM3JFc1Z1S3pFenVfaFV5ejFfaktMMHlUbHRjb3M0Q2syQTJxbXJCOTZJdmpwa0ZrT3NoMzVqQmhmbnRtU3laRGw1N21BSDZ6YVByVnF6ZUs0U0toekUyNnBQdTZ0aGJMR1dKR1VFeHVVSW5OT0FmXzZFNXhnWVhuaEtuUjY?oc=5"
+    },
+    {
+     "title": "Rockets seek to extend NBA's longest win streak at Clippers",
+     "summary": "A healthy Houston team went into Thursday's game at the Clippers with the league's longest active win streak.",
+     "url": "https://www.si.com/nba/rockets/onsi/healthy-rockets-look-to-extend-nba-s-longest-win-streak-at-clippers-preview-starters-injuries-how-to-watch-01m9h2sw1cq3",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_599,w_5996,h_3372/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01m9h32z3vghe5azcqq8.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcnBfOG4xTTFUcDNxNE9rRlM4c2tzMXIxdkd0YVhBYUZsYXZiT2ZhZ1pZRXRfeDFubWFhVUVhUl9GWHExTUltdXlwazU0RVMyUlRqRG1RSzdGeUg0YnNSMG5TYzAwNGVFSnRSeVY2cjkyWmhlb1U3UkdORjVMUTdia1VKU2ZtaTc1ZUtHdWF3M0JnbmwyS2tkdGQxWjY2WXdnN1htQ2I4MEhsN00xbGdoUm9CclktSFVabjFxaWJIX2FYLVQxQlNCdVBtY2IwV0k4TmlwbDh3Uy15U2JtVXFhZFpWVk9QY2Z4Nnpj?oc=5"
+    },
+    {
+     "title": "Rockets are rolling while Kevin Durant has a reduced role",
+     "summary": "Yahoo Sports asks whether Houston's success with Durant in a smaller role is sustainable.",
+     "url": "https://sports.yahoo.com/nba/article/the-rockets-are-rolling-and-kevin-durant-has-a-reduced-role-is-it-sustainable-153017804.html",
+     "source": "Yahoo Sports",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/94d0803b3c2d6b4e168cd4aced102d432578efb6ce388ab59718b574b3e84750/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-120826-kd-mod_9616.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa3dhdFlLM1lGZzVuNHVpYVFrT3ZtSHhKaFNMd1lSd1I2Z0o4MGdBMU5oZ2ZzNWptZEUzNlFrZGo1c1RQVld6b2tkcHctekpZLXluWEw1aWZHbFJLcFVhSlJsVjNGT0ZDelRhcE9vWklMUVoxMWNDLV9ubUdUMlh3clRSVDZRM0NYYWMzR0Q4V2RpSHpzRXJSaFMwckF0dlJQMzRjbVpYZmlDU0pycjRPM1NaV0sxRGdFeU9IUDdvMG9jbWtIdl9qNw?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "12/10 - 8:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "POR",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "DAL",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401938765",
+     "player_line": null
+    },
+    {
+     "team": "HOU",
+     "status": "12/10 - 10:30 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "LAC",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401937117",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Stocks tank after Fed hikes rates and signals more",
+     "summary": "The Fed raised rates by 25 basis points and signaled further increases. The Dow fell more than 1,000 points and Trump blamed the Fed for the selloff.",
+     "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+     "source": "NBC News",
+     "lang": "en",
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-new-york-stock-exchange-ew-1253p-579f33.jpg",
+     "why": "Higher-for-longer rates pressure long-duration tech on the watchlist and raise financing costs for AI infrastructure.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
+    },
+    {
+     "title": "Consumer prices dip in November, annual rate still 3.7%",
+     "summary": "CPI declined month over month, but the annual inflation rate remains at 3.7%.",
+     "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108547570-1794323517569-gettyimages-2300828388-US-NEW_YORK-US_INFLATION-SEPTEMBER-RISE.jpeg?v=1794323558&w=1920&h=1080",
+     "why": "Persistent inflation supports the Fed's hawkish path and limits the odds of relief for the S&P 500."
+    },
+    {
+     "title": "Broadcom raises fiscal 2027 AI revenue forecast",
+     "summary": "Broadcom lifted its fiscal 2027 AI revenue outlook on strong chip demand, reportedly to $125 billion. The stock rose after earnings.",
+     "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "A direct positive for AVGO and a sign that AI chip demand is intact despite the broad selloff.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+    },
+    {
+     "title": "Nvidia falls 5%, down 30% in a month, on Nscale cash crunch",
+     "summary": "Bloomberg says the financing strain at neocloud Nscale is hurting sentiment on Nvidia, which has erased the gains from Jensen Huang's return as CEO.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-5-down-30-190648487.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/0f9f2f2a01b02658d0e1d5518985faebf2d1a667a9c5d35abb3abba58b8dcf3e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F201f7ce9922c9c5b6898319d4d4b9cbc.jpg",
+     "why": "Shows customer financing risk as a pressure point for NVDA and AI capex names.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3YzTlJiME9FSnRzTlk1eU9NODRvcUxGS1J4UUwzWDgwemhIZ3B5eGtKbWVXb3lzV0MyYjNqRm53b284U3VUc3o3azh4NDFUZ283U3VfVmtLWmI5bGhaQ3VnMERNMHRxbFA3THZvZllrWHRGM1lfR0dmOU9vSHJRS25rTXVyeWY1ZnNDT3NZdmw?oc=5"
+    },
+    {
+     "title": "Gundlach warns of classic signs of credit deterioration",
+     "summary": "DoubleLine's Jeffrey Gundlach cited worsening credit conditions after the Fed hike and a higher projected 2027 policy path.",
+     "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
+     "why": "A credit squeeze would hit leveraged AI buildouts and broader equities, not only rate-sensitive sectors."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7046.57,
+     "change_pct": -2.91,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4040.22,
+     "change_pct": -1.04,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 125.57,
+     "change_pct": -5.46,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 322.66,
+     "change_pct": 1.99,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 268.34,
+     "change_pct": -3.68,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 249.89,
+     "change_pct": -2.97,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.57,
+     "change_pct": -2.26,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 147.35,
+     "change_pct": -11.98,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.43,
+     "change_pct": -2.92,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 233.16,
+     "change_pct": -3.78,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
