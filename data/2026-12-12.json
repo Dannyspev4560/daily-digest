@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T00:27+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+  "summary": "OpenAI released GPT-6.3 Astra as its new flagship model, with native audio and video perception and a Persistent mode that runs for up to 24 hours. Sam Altman said there was stuff people did not like about GPT-6.2, and coverage frames this release as a response to that reception.",
+  "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+  "source": "VentureBeat",
+  "lang": "en",
+  "image": null,
+  "why": "A day-long persistent mode is directly relevant to how you design long-running agent loops, state handling and cost controls.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Salesforce in talks to buy Israeli AI-agent security startup Noma for up to $1.7B",
+     "summary": "Salesforce is reportedly negotiating the acquisition of Noma Security, which focuses on securing AI agents, at a price of up to $1.7 billion. The deal has not been finalized.",
+     "url": "https://app.dealroom.co/news/note/salesforce-in-talks-to-buy-israeli-ai-agent-security-startup-noma-for-up-to-1-7b",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk5zdGFuWGUxOEl3bnVYdloyZmM0OUZMZkJyR3VBZnJiVnFOWWVlNHUtRXk5WGZWUVJlekdiVWExT3FkQVBPZHNOSkxzYnAzN3Z1RlZ3T1dUamRBTkprZUwwa01lakx1OWxpTUVBNndqTWVYY0xLVnNGeG9YeVN2Szg2VjBwc3NrQnRfTTV3enVCVE1maENDTERLLXJ3MS1SYnI0NG8xNHBTLUpobnNlUFQySW8?oc=5"
+    },
+    {
+     "title": "Palo Alto Networks buys three Israeli startups for its AI security platform",
+     "summary": "Palo Alto Networks acquired three Israeli startups on the same day, including Tamnoon for about $70 million, Botanica (a 10-person bootstrapped firm) for tens of millions, and the AI firm Beacon.",
+     "url": "https://www.timesofisrael.com/palo-alto-networks-buys-3-israeli-startups-to-bolster-its-ai-cybersecurity-platform/",
+     "source": "The Times of Israel",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5"
+    },
+    {
+     "title": "קראודסטרייק לקראת רכישת חברת הסייבר הישראלית אוריון בכ-500 מיליון דולר",
+     "summary": "CrowdStrike is reportedly nearing a deal to acquire the Israeli cybersecurity company Orion for about $500 million.",
+     "url": "https://www.calcalist.co.il/calcalistech/article/h1ruquqime",
+     "source": "כלכליסט",
+     "lang": "he",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/10/12/S1VfD3cjGx/S1VfD3cjGx_568_164_1558_877_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Z1pKeVlDMnlvSC1BTE50QkZkRzBlTGFFSnJLdkJKd2RPZjE5X2k2bzdtX2dBdzVhYkF3Q25NTENIeDNMa05WSlVrb0NjdGYyN0xjeVdpWG1zSk1ScDgwWkNsRXB4UW5RQmg4?oc=5"
+    },
+    {
+     "title": "ZutaCore expands Series C to $125 million",
+     "summary": "ZutaCore extended its Series C round to $125 million as AI data centers face cooling constraints.",
+     "url": "https://www.calcalistech.com/ctechnews/article/jp22lvd4l",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2024/05/29/S1UOocNVR/S1UOocNVR_1_208_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNqamZleXJDR3ZyNk1MWTVHUVpJTHZNMDZmZXdZbUFFZ09PU1JXRzJLOGFzdzJhRVhUZ0VlZGhNRGQ2UXZ1RzBvbVpmY1NQTDhpcHdyMV9zbHFVRTJvbm1Nb2xmMTg?oc=5"
+    },
+    {
+     "title": "Moon Active laying off hundreds despite record revenue",
+     "summary": "Israeli gaming company Moon Active is laying off hundreds of employees even though it reported record revenue.",
+     "url": "https://en.globes.co.il/en/article-moon-active-laying-off-hundreds-despite-record-revenue-1001567016",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1770119304/direct/shutterstock_1430514305_ye8tg6.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlB1a1FyNE02anJwYm9OUERpdFp2SXFadlV5RGpDYTFwZy1relNtTVduaFdRUDZJYnN2X2xrWVkwX3p6elV3UGZfSDhMUjdjQmxJS0NpdzlKX1hlcDA5bHZnM1NjYmlKRmNuNmZWeWdLMkFGYzJzelJQMVlhMFlxMm1IdDlhdklZdTYycV9qVlAxY0ZYVDhTak5ZSndfR3pCVmc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic takes Claude Duet out of research preview",
+     "summary": "Claude Duet, Anthropic's AI agent for work, has left research preview and dropped its waitlist. It is launching in more than 150 countries, with Europe reportedly having to wait.",
+     "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+     "source": "SiliconANGLE",
+     "lang": "en",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/claudeduet.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5"
+    },
+    {
+     "title": "Anthropic adds Claude Async Tools so agents keep working during slow jobs",
+     "summary": "Claude Async Tools let agents continue working while slow jobs run in the background, and developers can enforce timeouts on those jobs.",
+     "url": "https://www.techtimes.com/articles/332495/20261211/anthropic-launches-claude-async-tools-agents-work-while-slow-jobs-run-developers-enforce-timeouts.htm",
+     "source": "Tech Times",
+     "lang": "en",
+     "image": "https://d.techtimes.com/en/full/477797/anthropic.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlVBcVpRMEJnVlpyampEUzFDblk0OTRZWWxGYlh5Q1l1SVBuZk8tMjh2QmV3Rm9YUEU4UG8ySjJvUFVNbkpsMTNwR0lQd0tSemMtNmhFblNYVXNYeXE1MTV3YklsblNTLWdfenFuVHFWOThFN2w3aFd5emIzUVctSURJeHNyZm9BWGxfSnZBSkJUWk1VSXR6OUZhUWxsaXJyb0pCaGgxb0NvVUU5M2hKaGNvN2E0a1psX0JKam5reGNwQTV6YzNaWloycGQ4MWVCQnlEd0VZc1hVT0tqaUhHbDlDd0JmRms?oc=5"
+    },
+    {
+     "title": "Mozilla found 146 Firefox bugs in three weeks with GPT-6 Cyber",
+     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "DeepSeek may limit its most powerful models, citing cyberattacks",
+     "summary": "According to the WSJ, DeepSeek could restrict access to its most powerful models, citing cyberattacks.",
+     "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+     "source": "WSJ",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+    },
+    {
+     "title": "Alibaba's Qwen team unveils Qwen-SVG, a model that generates media as code",
+     "summary": "Qwen-SVG generates images, animation, text and sound expressed as code, according to The Decoder. A QwenLM/Qwen-SVG repository on GitHub has about 2,600 stars.",
+     "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+     "source": "The Decoder",
+     "lang": "en",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "ASSAY: testing harness edits where the agent fails",
+     "summary": "The paper addresses automatic harness evolution, where prompts, tools, memory and control logic around a frozen model are edited using failed trajectories. It argues that end-of-episode outcomes are a poor signal for locating the failure or confirming an edit helped, and proposes testing edits at the point of failure.",
+     "url": "https://arxiv.org/abs/2612.17171v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Gives a way to validate harness changes locally instead of relying on pass/fail over whole runs."
+    },
+    {
+     "title": "Harness evolution for search agents via recursive self-improvement",
+     "summary": "The paper argues an open-web search agent's capability depends on its harness as well as model weights, and applies test-time harness self-improvement. It targets problems with verification, attribution and editing, such as silent retrieval failures and noisy judge scores.",
+     "url": "https://huggingface.co/papers/2612.15230",
+     "source": "HF Papers (32 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15230/gradient.png",
+     "why": "Silent retrieval failures and noisy LLM judges are the same issues you meet when evaluating retrieval over customer data."
+    },
+    {
+     "title": "B-MEM: belief-grounded use of procedural knowledge in agents",
+     "summary": "B-MEM addresses the problem that adding retrieved skills directly to context, as in conventional RAG, can push agents to follow unnecessary or infeasible procedures. It grounds the use of retrieved procedural knowledge in the agent's beliefs.",
+     "url": "https://arxiv.org/abs/2612.16400v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to deciding when a memory or skill should enter the context at all, not only how to retrieve it."
+    },
+    {
+     "title": "AgentOpt v0.2: cost-aware selection of models per agent role",
+     "summary": "AgentOpt is a framework-agnostic package that evaluates LLM agent configurations by tracking model usage, cost and latency across candidate model assignments for each role in a workflow.",
+     "url": "https://arxiv.org/abs/2612.17228v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful for picking cheaper models for sub-roles in a multi-step data agent without evaluating every combination."
+    },
+    {
+     "title": "SnapClaw: stepwise least-privilege permissions for tool-using agents",
+     "summary": "The paper criticizes agent platforms that grant persistent full-task permissions, which widen the attack surface for indirect prompt injection. SnapClaw enforces least privilege step by step through permission-flow control.",
+     "url": "https://arxiv.org/abs/2612.16134v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Applies to scoping tool access when agents query customer data sources and may read untrusted content."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Qwen4-35B-A3B GGUF quantization from ISTA-DASLab",
+     "summary": "A GGUF build of Qwen4-35B-A3B, an image-text-to-text model, with about 2.8 million downloads and 1,719 likes on Hugging Face.",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "source": "Hugging Face trending (1719 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+     "why": "A 35B model with 3B active parameters in GGUF form is a practical candidate for local experiments with llama.cpp-style serving."
+    },
+    {
+     "title": "atlas: Claude Code plugin that shows a codebase as nested boxes",
+     "summary": "A Claude Code plugin that visualizes a codebase as nested boxes and highlights what changed.",
+     "url": "https://github.com/papapitufo/atlas",
+     "source": "GitHub (561 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/papapitufo/atlas",
+     "why": "Could speed up reviewing large agent-generated diffs by showing change at the structure level."
+    },
+    {
+     "title": "covex-neuron: LLM inference engine for AWS Trainium built on vLLM",
+     "summary": "A performance-focused inference engine and NKI kernel stack for AWS Trainium, built on vLLM, with about 3,400 stars.",
+     "url": "https://github.com/Covex-Code/covex-neuron",
+     "source": "GitHub (3372 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/Covex-Code/covex-neuron",
+     "why": "Worth a look if you are weighing serving costs on Trainium instead of GPUs."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija scores 27 in 129-95 loss to Mavericks",
+     "summary": "Deni Avdija had 27 points and 9 rebounds, but Portland lost 129-95 in Dallas, with Cooper Flagg and Daniel Gafford leading the Mavericks. Hebrew coverage notes 11 turnovers for Avdija.",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/deni-avdija-scores-27-in-blowout-loss-to-mavs",
+     "source": "NBC Sports",
+     "lang": "en",
+     "image": "https://nbcsports.brightspotcdn.com/dims4/default/2ed6cd9/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F9a%2Faefb429d4f70823e95d5f1a058ee%2Fdeni-avdija-800-1080-7e77363c954adb7f.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0N5Y0dMMUhhSmtUanA0ajFiR0tybXUxZEpiUjNUR0ltVzZhQzFTNloyWlZhOTJoNGtCWTVyUGFkNHN0U1R4OXNsZmlDSkY1eGdvdGE5MEI3Zm1wdUlJcTFDWG9CcG9KMTBJVm5tLWtGM3ZvR1ExN1Z6V2s4U1RlbXdyU0Rkai1aVXE1N2loQVVLdlh3Qk01Z2tEVWFBRms2ZzlZbE1Yc0xvVXl1c1ZpSkJCOA?oc=5"
+    },
+    {
+     "title": "\"הקליעה שלו בשיא\": דני אבדיה ממשיך לטפס בדירוג ה-MVP הרשמי של ה-NBA",
+     "summary": "Avdija moved up to eighth place in the NBA's official weekly MVP ladder.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/hyka5itlxg",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BkkzqGYlXe/BkkzqGYlXe_573_125_1663_937_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NbEpLUUc3cjVCeS10M1lxa2s5Q3lNSGZ2MnhUVFlNWFBQYlhkUy03ZGh4ekhQbk5aMlZDN2lHMlJBalZXNUh6N0hKV29zdVFObzMtdGFkVFE3NTNuRXEyODYwazNFckZrWTh4MmtIUW8?oc=5"
+    },
+    {
+     "title": "Rockets extend winning streak to 7 with 127-113 win over Clippers",
+     "summary": "Houston beat the Clippers 127-113 for its seventh straight win, with Kevin Durant scoring a season-high 33 points and Alperen Sengun also contributing.",
+     "url": "https://www.reuters.com/sports/basketball/alperen-sengun-rockets-extend-winning-streak-7-with-win-over-clippers--flm-2026-12-11/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWW93X0dKRFJKNlhFeUpHbGlueUVmQVBIQlQ4MHhKR1hVX0VybXlSeF9Xbi1rX0kxaXM3eGVRZC1MSXlTeVA2RjZJcm9GRzhLaTRoRlZkc0lfcnNSeWwtUkszZFd4SjNMLXlfbE1xM1pOeTRCbXkwT2pHWUQxN2d6N19CeFVnZlhDVVFxTDcwblNuSU1LNl9xc01leW0zdllSNjVERG92dlFidnV2UTZPbVNDMEFFbk8zY2swZUt4ZXRiQnJENHdZ?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed officials split on how worried to be about inflation, with Waller pushing for more hikes",
+     "summary": "Goolsbee said inflation is getting worse, citing services and items tied to the AI buildout, while Waller pressed the case for further rate hikes. This follows a 25 basis point hike this week, and Trump has criticized the Fed's policy as insane.",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
+     "why": "Higher-for-longer rates pressure long-duration tech names such as NVDA, AVGO and GOOG, and a hawkish tilt weighs on the S&P 500."
+    },
+    {
+     "title": "US stocks plunge as AI data center funding worries hit tech",
+     "summary": "The Dow fell by more than 1,000 points at one stage as concerns over AI data center funding hit tech shares.",
+     "url": "https://finance.biggo.com/news/2f3e02f8-1aa0-4bd7-893b-8e20a8fee818",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": null,
+     "why": "Financing doubts are a direct risk to AI capex, the demand driver behind NVDA, AVGO and power names such as POWL and CEG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wR0RGWnhGeWtURF8xejRnVkljTEczSWNUSDB4YjY2TGNwXzZJcnRGWUUyZW1hdDVUeGJxaklrMG9kZXcydVJKbnR1cTZKMV96ck5GS2FJS090TF9qS2dxYmFxREZtZmVsUWs4MVZ3NXU1UXQyLXc?oc=5"
+    },
+    {
+     "title": "Broadcom rises after earnings and upbeat AI outlook",
+     "summary": "Broadcom shares rose after its earnings report, supported by an upbeat AI outlook, and moved higher again the following day.",
+     "url": "https://www.schaeffersresearch.com/content/news/2026/12/10/broadcom-stock-rises-after-earnings-upbeat-ai-outlook",
+     "source": "Schaeffer's Investment Research",
+     "lang": "en",
+     "image": "https://schaeffers-cdn.s3.amazonaws.com/images/default-source/schaeffers-cdn-images/default-images/logos/bigstock-timisoara-romania--april---380852452.jpg?sfvrsn=cdcfdc06_6",
+     "why": "A positive AVGO outlook suggests custom AI chip demand is holding up even as the sector sells off.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDk4X2RJZzBYekFxcnlHMWUxaUw1M2x6clE3WEFKVUhFMGlfT1N0ZzhyeFFqSTFOUERoYk5qVC1lSDIwcUVEWllSYkZBdjhuUXZSU1VMcnR6SzFfNFhGR3FwU3Zrb0FoWi00V0E2bE1TVFRoWEhtcldlb3EzcE1CZVpHeGFjbnZoZTRKQ2NEYXNnZDgxX00yWEwtMHg2dkV1QmxWcnE3aElleWFFSVZ2czNB?oc=5"
+    },
+    {
+     "title": "Nvidia, AMD and Micron tumble as OpenAI revenue growth stalls",
+     "summary": "Per Beinsure, shares of Nvidia, AMD and Micron fell on reports that OpenAI's revenue growth has stalled.",
+     "url": "https://beinsure.com/news/nvidia-amd-and-micron-stocks-tumble-as-openai-revenue-growth-stalls/",
+     "source": "Beinsure",
+     "lang": "en",
+     "image": "https://beinsure.com/wp-content/uploads/2026/12/2-2-14.jpg",
+     "why": "Slower growth at a major AI customer raises questions about future chip orders, a key risk for NVDA.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObENvang1Z28wR3FHRGNoUURBT1lqUDh1ZW5SNVJwMjRLb1FCVzgxMkh1X2c4N2RPUTBFb013eTRQQlczQi1OQ2R1WEJuVUdwZHVCOTJTZnAwTWx2VjhfcXJjS1FiOWhTT0RrVkpsNTFHLXpGVTA3Z252VnhSQ1pYeGlmQ29FN0JaZ0JjMGVEbHp0OU83TXpWRFJB?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7066.17,
+     "change_pct": 0.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4075.9,
+     "change_pct": 0.72,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 127.53,
+     "change_pct": 1.56,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 350.8,
+     "change_pct": 8.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 264.8,
+     "change_pct": -1.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 252.39,
+     "change_pct": 1.0,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.67,
+     "change_pct": 0.25,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 148.78,
+     "change_pct": 0.97,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 80.04,
+     "change_pct": -2.9,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 225.93,
+     "change_pct": -3.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
