@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T01:22+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "OpenAI launches GPT-6.3 Astra with native audio-video and day-long persistent mode",
+  "summary": "OpenAI released GPT-6.3 Astra as its new flagship, with direct audio and video processing and a persistent mode that runs for a day. OpenAI's self-reported results have it ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at one-tenth of Fable's cost per task.",
+  "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+  "source": "The Decoder",
+  "lang": "en",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63-1200x707.png",
+  "why": "A new flagship with persistent sessions and lower cost per task is worth re-running against your agent evals and harness assumptions.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Chainalysis buys Israeli AI agent payments startup Gen Labs",
+     "summary": "Chainalysis acquired the stealth Israeli startup Gen Labs in a reported $100M all-stock deal. Gen Labs works on tracking AI agent payments.",
+     "url": "https://mlq.ai/news/chainalysis-buys-ai-agent-payments-startup-gen-labs-in-reported-100m-deal/",
+     "source": "MLQ.ai",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEFYRDZpMGxJekxUOXVCVWY3dUxJaUg3VXZyOXgwUmIxdWI5OS1aMDNGQTBwZDhrOHk1R0hzV1Q3MXJWeHlpWGdSUHJOanh1QTZueWJqRW55bEhPOE5SUlJhdDQ4WVEwbUMtQy1FM3pzbzItNFZqT1phWUdFdVUzenBtcEdpVWt5MjE4OXZXb3ZxTExCbnRpdjNR?oc=5"
+    },
+    {
+     "title": "Palo Alto buys three Israeli cyber startups, including AI firm Beacon",
+     "summary": "Palo Alto Networks acquired three Israeli cybersecurity startups, among them the AI firm Beacon. One tally puts the three deals at about $70M combined.",
+     "url": "https://app.dealroom.co/news/note/palo-alto-buys-three-israeli-cyber-startups-including-ai-firm-beacon",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWh6b084MmdENU11dE1tdERzd2FPeGZqRTZpVEEyU0VBSlhhcmhRTGx3cGdPWHNHaW9mRmVJRExsdUJVRUw4eE5QWWdWdEt2bG9HeXNwX0U5UmhJeDdfTXRnQUFRamJFSnUzb0ZTWUh1cDNUTk1VTExTazBSbll0NFVpU2VhS2ZpSUJpTFJMWkE1Vk5YVC1JcFIxazZVNF9SNUZLYg?oc=5"
+    },
+    {
+     "title": "Salesforce in talks over Noma, targeting AI agent security",
+     "summary": "Salesforce is reported to be in talks involving Noma, aimed at securing AI agents.",
+     "url": "https://www.remio.ai/post/salesforce-noma-talks-target-ai-agent-security",
+     "source": "remio",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SVmtRQVdCUHpHbDlDbGphQ25OMnNlOF9YSVJlUmhqQWFVSFFuN1AwRTBPTmZDclVOWVRvNVJLMU1fZWQ1elRKX3NCeWZqMkJnT3ZyeUktWEVrd1ZRNlppRUc0cWZIWk9RY2N4V2VwNVlrMkhkM3FBcDdpZ0c?oc=5"
+    },
+    {
+     "title": "Germany prepares €7 billion deal with Israel's Elbit Systems",
+     "summary": "Germany is preparing a deal worth about €7 billion with Israeli defense company Elbit Systems, per the Jerusalem Post.",
+     "url": "https://ua.news/en/dovkolo-svitu/nimechchina-gotuie-ugodu-na-eur7-mlrd-z-izrayils-koiu-oboronnoiu-kompaniieiu-elbit-systems-jerusalem-post",
+     "source": "UA.NEWS",
+     "lang": "en",
+     "image": "https://cdn-cabinet.ua.news/uploads/images/germany_record_elbit_rockets_deal_7_bill_1797079147429.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMldFWl9EczQ5cW1WdWNnaU04VTlrbkFRRDNSTzhGWTNnZkRZWEtPd055QnJCaWhUdHZhMFhMbUx2UENKZHVQcm1yMGdlYmZMQ2tielEtTTdjZXkxVUowSXBVT1VQc3Z6NVlmeEtyNlZWVEdHVEpFd0ludmYyVEZBNnBXSExsUmpRWGJSUVRkQ3NfMnVpcHVVcmZHd2ZwWm54WmlDb3FmcU5mRFozaDZZNTdTNXpEWmRZa21XamdaOWhiSktiVkthMGNnejAwWG9DbVR5Wg?oc=5"
+    },
+    {
+     "title": "Amdocs warns AI could let customers replace its software and services",
+     "summary": "Amdocs flagged in a warning that AI could allow its customers to replace its software and services.",
+     "url": "https://www.calcalistech.com/ctechnews/article/ym6oqw9aq",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/05/28/HJC18nHgzl/HJC18nHgzl_0_0_840_473_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaTZiUmhfZzVoMGxlWXRzS1l1eTNZbTNsVTl1bHFXUVF2VUgyV3ExQTFQSFNXUUE2UUNVSkhLSWJEclRXcmIzYXd0VEl0S3VZVjlBY1RFam5YUnFYam1mVWVfZ0NpRWc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic opens Claude Duet to all in 150+ countries, Europe waits",
+     "summary": "Anthropic ended the wait-list for Claude Duet, its proactive work agent, and launched it in more than 150 countries. Europe is not included yet, and some users object that it ships as a separate app.",
+     "url": "https://www.trendingtopics.eu/claude-duet-launch-europe/",
+     "source": "www.trendingtopics.eu",
+     "lang": "en",
+     "image": "https://www.trendingtopics.eu/wp-content/uploads/2026/10/claude-duet-screenshots-scaled-social.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUGUwcUhNUTBXZHgzSWRfNWQ3STF4VGdyZU5uclh5aDlIWjFqTDZlRjhSdWpKRlVERTFnWERSaXZ2dVJCRmxrT3J3SW5BZnR2U2ZQelk0aUpEMFc0Y3JaWFM2dlVSM3c?oc=5"
+    },
+    {
+     "title": "Anthropic delays its next Claude model, citing safety concerns",
+     "summary": "Mashable reports that Anthropic has delayed its next Claude model, citing safety concerns.",
+     "url": "https://mashable.com/tech/anthropic-delaying-claude-plus-more-pressure-on-congress-ai-bill",
+     "source": "Mashable",
+     "lang": "en",
+     "image": "https://helios-i.mashable.com/imagery/articles/02ZfrTBrnPqdEJPUVrlrKnk/hero-image.fill.size_1200x675.v1796055884.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+    },
+    {
+     "title": "DeepSeek eyes $250 billion IPO valuation, may file in early February",
+     "summary": "DeepSeek is weighing a Shanghai IPO at a valuation of about US$250 billion, and could file for the listing in early February.",
+     "url": "https://www.zaobao.com.sg/en/news/china/deepseek-eyes-us250-billion-ipo-valuation-may-file-listing-early-february-next-year?ref=sidebar-realtime",
+     "source": "联合早报",
+     "lang": "en",
+     "image": "https://cassette.sphdigital.com.sg/image/zaobao/0dc45f39f5bf28543aa5e479b4ef0d68f843e01817d5bfa21a4aed72f77ba208",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkU1eW5jcUozMVhMNVFDMUY2bzJnMEFqZjE3QTQ0UlptbnQ1bDJuQjc2a3BFa3FzRlJBdDd6b05wWHhoTExwQzRDbVlwQU14UENzREd6MVV2YmxFcHZETkN0RUFBd1gyejFfMGtyRXBISm0zdHZrWUo3aVBRbTA1T25pclBVOUZkYjJYb2ZSc2lJU1B3SUtvRWtIbnUxUVhxWkZvRm1wQUNVTkNERjh4NWFfM2xOT1R4MDFpZmZRQkZ5WWhGQ3Bza1dacGxmZF9tQkhMa3FYQXZzUUlV?oc=5"
+    },
+    {
+     "title": "Alibaba publishes Qwen-SVG research on editable code for images, motion and sound",
+     "summary": "Alibaba's Qwen team published Qwen-SVG, a model that combines pictures, motion and sound in editable code. The GitHub repo has about 2,900 stars.",
+     "url": "https://superpowerdaily.com/posts/alibaba-publishes-qwen-svg-research-combining-pictures-motion-and-sound-in-editable-code",
+     "source": "Superpower Daily",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSW4xSWU4V3c4YkgtRURVMTVFT1ZxNDhPbjltS3J5b01LLUFQRjYxbmtocEJYcFdBT1hXV1p1OVpEQm54dTlyOUU2eU05bW52QkE1T2tXVjQtWWhadGJ0TVNva3JkN3hGd2lhQ0ZOdUROSVRDZHNERGRFQmpzTGMyT3h5T2loWVBDN2s2SG5Md3pWMnpkUWxqVVY3RENLNkswTk9vN0xWQXZEUGxsM1Z3WDFmSnI5UGNacm1oR0dfVQ?oc=5"
+    },
+    {
+     "title": "GLM 5.4 Economy: 25% cheaper, faster, no image input",
+     "summary": "Zhipu's GLM 5.4 Economy tier is priced 25% lower and is faster, but drops image input.",
+     "url": "https://www.orcarouter.ai/blog/glm-5-4-economy-price-and-vision-cut",
+     "source": "OrcaRouter",
+     "lang": "en",
+     "image": "https://cms.orcarouter.ai/api/media/file/glm-5-4-economy-price-and-vision-cut-1.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Pdkpvel80NlR5dTdBNlpRVjZONnpaSUxVU2laNTlNSWUyMUJ1N1JuemVNMVpyMURUVDllOVNUQVhmZzJvSVdYQ2QxUHFnU013NE1zcnpRNURmc0lTM3pidElVbWg5OV9RYUVSNTdwUTJ4N25ZeUE?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "B-MEM: belief-grounded use of procedural knowledge in LLM agents",
+     "summary": "The paper argues that adding retrieved skills straight into context, as in conventional RAG, can push agents into unnecessary or infeasible procedures. B-MEM grounds the use of that procedural knowledge in the agent's beliefs.",
+     "url": "https://huggingface.co/papers/2612.16400",
+     "source": "HF Papers (5 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16400/gradient.png",
+     "why": "Relevant if your harness retrieves skills or past runs into context and you want to cut off-target procedure following."
+    },
+    {
+     "title": "Why enterprise AI agents fail without context engineering",
+     "summary": "Mexico Business News covers the argument that enterprise AI agents fail when context engineering is missing.",
+     "url": "https://mexicobusiness.news/cloudanddata/news/why-enterprise-ai-agents-fail-without-context-engineering",
+     "source": "Mexico Business News",
+     "lang": "en",
+     "image": "https://mexicobusiness.news/sites/default/files/styles/crop_16_9/public/pictures/2025-05/Nauta-img-2025-Valentina-Jordan-MBN.jpg?h=ab4332f6&itok=SLSA2N-2",
+     "why": "Matches the context-layer problem you work on, and is useful as framing for customer conversations.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajdtWVROVW1SdXpvTFlJUmcwOEpXRzdiYkZHTXlLSDdCSWlUMlEwSGJMamphdWZxRWFZejUwZ2FrRk9TaFZCS2dueVZzbWZUNVBKUWxWSkdzalVianMxQU9vYW9ENC14MEdHdnZWcGNNbTZJcml2YXYwYURfMTY1WGs2c0JadnFMOWp6azA2ampKQ0pETzhVaVM5ODRWNTVLdW1OVGlR?oc=5"
+    },
+    {
+     "title": "ontology-anything: turn any data into a verified, schema-grounded ontology",
+     "summary": "An open-source Rust CLI with HTTP and gRPC engines that converts text, PDF, Office files, images, audio and video into an ontology with provenance. It has about 366 stars.",
+     "url": "https://github.com/gogoymh/ontology-anything",
+     "source": "GitHub (366 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/gogoymh/ontology-anything",
+     "why": "A reference for schema-grounded extraction with provenance, which could inform how a context layer is built from messy sources."
+    },
+    {
+     "title": "41% of companies let AI agents approve major decisions; only 6% can catch and undo mistakes",
+     "summary": "Fortune reports that 41% of companies let AI agents approve major decisions, while only 6% can reliably catch and undo mistakes.",
+     "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+     "source": "Fortune",
+     "lang": "en",
+     "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2271138393.jpg?resize=1200,600",
+     "why": "Points to rollback and oversight tooling as a gap to design for in agent harnesses.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XbnIxWVdoN3FGYTZDTEdpXzVsd0s2Z2hNTWtiU0FCZks2b0tTR3l6QTB4TzZlV1FxeHpwVzB5SGE0b0o0bVJYV25rNWllZ0NBZnd2SXdsQWxBTVpEZHprSzFvVExURF9pUnRLb01neVItMDJGcEhzWjJmMUQ?oc=5"
+    },
+    {
+     "title": "When does it help to let a swarm talk? Swarms, solos and messageboards",
+     "summary": "A Hugging Face blog post compares multi-agent swarms, solo agents and shared messageboards to see when agent communication helps.",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "source": "Hugging Face - Blog",
+     "lang": "en",
+     "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+     "why": "Evidence for deciding whether multi-agent coordination is worth the added complexity in your agent design."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Warp publishes Open Factory Spec for software factories",
+     "summary": "An open, declarative specification for building software factories, with about 1,060 stars.",
+     "url": "https://github.com/warpdotdev/open-factory-spec",
+     "source": "GitHub (1062 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/warpdotdev/open-factory-spec",
+     "why": "A declarative spec for agent-driven build pipelines, worth reading for ideas on structuring your own harness."
+    },
+    {
+     "title": "fastsh: Rust command runner and MCP server for Windows",
+     "summary": "A standalone Rust executable for Windows 10 and 11 that works as a fast command runner, a web distiller and an MCP server, with about 2,050 stars.",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "source": "GitHub (2047 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/QwinkleTee/fastsh",
+     "why": "Gives agents a single-binary shell and web-fetch tool over MCP, handy if you test agent tooling on Windows."
+    },
+    {
+     "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+     "summary": "An open-source macOS firewall that shows and controls outbound connections, with 80 points on Hacker News.",
+     "url": "https://github.com/Azzurriii/egron",
+     "source": "Show HN (80 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1c59daacd3d59e7a70c2863ec444c9214e15dbcb3839d467dc44ed7b562af8c2/Azzurriii/egron",
+     "why": "Lets you see what your local agents and dev tools connect to, at no cost.",
+     "discussion": "https://news.ycombinator.com/item?id=50865651"
+    },
+    {
+     "title": "ACE Music V1 Flash: full songs from text on your own machine",
+     "summary": "A text-to-song model built from a looped 2B language model, a DiT and an audio decoder, with MLX, PyTorch/vLLM and C++ support. It streams faster than the music plays and has about 1,230 stars.",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "source": "GitHub (1231 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/ACE-Music/ACE-Music-V1-Flash",
+     "why": "A local, fast music generator that is a quick way to try a multi-stage open model pipeline."
+    },
+    {
+     "title": "awesome-free-ai-apis: 89 providers and 458 free models",
+     "summary": "A curated list of free AI APIs covering 89 verified providers and 458 free models, with up to 200,000 free requests a month. It has about 2,540 stars.",
+     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+     "source": "GitHub (2543 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-free-ai-apis",
+     "why": "Useful for cheap prototyping and for comparing models in evals without spending budget."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija joins Wemby and Giannis on NBA Cup All-Tournament team",
+     "summary": "Deni Avdija was named to the Emirates NBA Cup 2026 All-Tournament team alongside Victor Wembanyama and Giannis Antetokounmpo.",
+     "url": "https://www.eurohoops.net/en/nba-news/2048765/wemby-giannis-and-avdija-lead-nba-cup-2026-all-tournament-team/",
+     "source": "Eurohoops",
+     "lang": "en",
+     "image": "https://images.eurohoops.net/2026/11/a8c45f68-victor-wembanyama-dunks-san-antonio-spurs-at-portland-trail-blazers-getty-images-600x314.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFpOMnFVMThIZDhYc0IzcUM4UkpBMzc0RWJFRHBuRVJUMExab0dhTVMxWS1kZEppa0NacWQ0X2V6VDVwNW1FSjhRb2VaaHdLd2lyQW9XdGJhb1FhMEVVM1BFZXQ4OXUyOVdxbEZ4Mm91LV9KQmdKMFdrZ0NaYjlBUkk4bUdWd1JJZ0tiaGlKRzFFc1pKUXFHWG5zS0NUUTllZzdwa1oyb3c5LUVsSHc?oc=5"
+    },
+    {
+     "title": "Avdija climbs to eighth in weekly MVP rankings",
+     "summary": "Haaretz reports that Deni Avdija moved up to eighth place in the NBA's weekly MVP rankings.",
+     "url": "https://www.haaretz.com/sports/2026-12-12/ty-article/.premium/deni-avdija-climbs-to-eighth-place-in-nbas-weekly-mvp-rankings/000001a2-66aa-dcd6-a1fb-e7bf010a0000",
+     "source": "Haaretz",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb3REOUZYTVMycURjVEx1NFZPM1ZCOENuSWxBTDdYUjJTRU9Fb0h3T0I4R3pDeFcxaUdkbl9QdHFZZEw3aUNtRTBCTDA5VWg5bXNvZ053bDREa25BcjhGV1RFWHlMUVl5Uk9hUTdkRzBLRmdCXzkxNVRWMXZpbF9GTzdNbFRqbDJSaXlpY2NpTFo0Q0ZNRGZwWmRra1doSlM4Rl9MY1pYdWR5bHg1a0dURzE3NUdoMGt3YkJEbERtSWJOVndveGh5bmxzakE0TmNRUDBIMlJ4VjAtcU5tVkhCc0ppdlFLNkY2NC1JYVp0MVF0X0E?oc=5"
+    },
+    {
+     "title": "Mavericks rout Trail Blazers 129-95",
+     "summary": "Cooper Flagg and Daniel Gafford led Dallas to a 129-95 win over Portland on Dec. 11, a loss Haaretz calls Portland's biggest of the season.",
+     "url": "https://www.opb.org/article/2026/12/11/cooper-flagg-daniel-gafford-lead-mavericks-to-129-95-rout-of-trail-blazers/",
+     "source": "Oregon Public Broadcasting - OPB",
+     "lang": "en",
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/2Q4KZPQ36BGTXG7546ZHCEMIYE.jpg?auth=237cbce2b794a3f92776eabfb930e3426a6d77b83934eeaa8c8bf2a6ed1b0333&width=1200&height=675&smart=true",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUY4czZSS2k4ejZGY2ZEc2ZMbU9vR0JpYnJZYzR5eEg5Vmh0cHpITXBmNnRTS1FoRjFYaEY5VTVMVFRPcl83RVJUODJ3ZVN3NFJ2MGZwZE56OVZIWUFodFlTNm5CUjhZcWxFd3dSZWFlV1JTcXFockJuQzNHYVB4UGFBQW1TYnhoSzdwUVhiU0p5clV0VVVFYTJFSlE0QjNIWklOWkJaMGRtRzdPWUdQZDhCbm8?oc=5"
+    },
+    {
+     "title": "Rockets visit Bulls chasing eighth straight win",
+     "summary": "Houston is looking for its eighth consecutive win in Chicago, led by Alperen Sengun.",
+     "url": "https://m.dongqiudi.com/en/news/406521",
+     "source": "懂球帝",
+     "lang": "en",
+     "image": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2267632996.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVFFoR2F4bjdQU0x2QndIa2dvWnZRd0tGUVNwTzQyR2JXN3o4VUtydjY2N0RoY1pVZXNyV180R2lWOHVqSWxBemg3WWFvZW8?oc=5"
+    },
+    {
+     "title": "Durant scores season-high 33 as Rockets beat Clippers 127-113",
+     "summary": "Kevin Durant had a season-high 33 points as Houston beat the Clippers 127-113 on Dec. 10.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/houston-kevin-durant-clippers-usage-22575551.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1hyS1c5TURMcmZ4ZDQybWwwV0xrT1JRVlFYN05leTFMTWNQbFZfVW11Z3VSMFdSbE5aNkwwQ1BqeVRyckFKOEVkNWQ1VTA2ZTR1Njh1R0dTcm01SnJKWHFpZEhnX2pRQ1RaRDlmdnRvT1BJMjJlc1JuTUpLTzdjOUlxeXB6MVBDc0RGSFRmVkpzVzFzcTh1SzhKTlBuMEt4MXVULUZXMA?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "12/12 - 10:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "ATL",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "POR",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910097",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed raises interest rates as inflation persists",
+     "summary": "The Federal Reserve raised interest rates, citing persistent inflation. Stocks fell worldwide afterward.",
+     "url": "https://www.marketpulse.com/markets/fed-raises-interest-rates-as-inflation-persists/",
+     "source": "MarketPulse",
+     "lang": "en",
+     "image": "https://storage.googleapis.com/web-content.oanda.com/images/GettyImages-520138826-redu.original.original.jpg",
+     "why": "A hike pressures long-duration growth names such as NVDA, AVGO and GOOG, and also affects rate-sensitive utilities like NEE and CEG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXh2LXVjaEdJendaLWU2NHhiNkN3MXFIQjVYb3pKanI5UGFENDFYLVhRRlh2MlBOVnVHbENfVGNFMFM5c25MVnBNQmI3TVlsTjBiSUJ0NXg4ZTE4bmh2WWhfaDVBWWxTYXBQdGJxMnZGTHNCU08wUzY3Qmsyb0JuenowcFVBLWFoVFIyWg?oc=5"
+    },
+    {
+     "title": "UBS: hawkish Fed, inflation and AI concerns weigh on US stocks",
+     "summary": "UBS's daily note ties the US selloff to the hawkish Fed, inflation and concerns about AI.",
+     "url": "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office/house-view/daily/2026/latest-11122026.html",
+     "source": "UBS",
+     "lang": "en",
+     "image": "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office/house-view/daily/2026/latest-11122026/_jcr_content/root/pagehead/opengraphimage.coreimg.1280.jpg/-102134698/man-playing-chess-three.jpg",
+     "why": "Rates and AI doubts are pressing on the S&P 500 at once, which raises the risk for the mega-cap tech weighting.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0xObzN0WUtNRTh0Z280X19YLWY4YWVrYXd4UnBfNW9FTWNZNi1qOWkyOVBqcU1WSWR6RlQ3enJGSjZpVzNoOUpmRGdvOXU3aGdDaWZJSUJVeWpVYlFLOGlhZ251eDdUaGN6ekpEZXJvbExyNEZjNi1nUDY2V3h4cWZBTzA1endVZU9wY25qb2tibmpPWUpYWGxHZ2Y2d3lTcEtIQnpnYjJwbnJINUtWLVhVTEZiZDNuTkhHME5rMA?oc=5"
+    },
+    {
+     "title": "Nasdaq 100 set for weekly fall as AI financing worries hit",
+     "summary": "FOREX.com sees the Nasdaq 100 heading for a weekly decline as worries about AI financing weigh. European semiconductor shares also fell on the same concern and on the US rate outlook.",
+     "url": "https://www.forex.com/en-uk/news-and-analysis/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit/",
+     "source": "FOREX.com",
+     "lang": "en",
+     "image": null,
+     "why": "Funding doubts around AI capex are the main risk to chip demand behind NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHN5a3hFUGlDaW53dFA3b0M3cnI3aWExQlkwU1ZDRlRORERaOTRGN1ZuSGc3V0xuSVYzbEZJaFhEeWhTVkN4ZWJkUlR4RG1HWlA2WWVhX2dvcG9HZG1MMXpzZGZtN0I5LThGaWdielhzTnNoS2dsUnhFVHJhQXZPX3hwdm9yU0pDaWJIQTQyR0JJbnBZSDFiVzNrcURkc2hReUwzRG5BVFpoSERWX0ZPT0s1eEN4TzYyWXc?oc=5"
+    },
+    {
+     "title": "Broadcom jumps 8.7% to $350.80 after $35.4B Q4 revenue",
+     "summary": "Broadcom shares rose 8.7% to $350.80 after it reported fourth-quarter revenue of $35.4B.",
+     "url": "https://financefeeds.com/avgo-stock-rises-8-7-to-350-80-extending-four-day-winning-streak/",
+     "source": "FinanceFeeds",
+     "lang": "en",
+     "image": "https://financefeeds.com/wp-content/uploads/2026/09/broadcom-avgo-stock-price-prediction-465-bull-280-bear-signage-0919.jpg",
+     "why": "A strong AVGO print supports the AI chip demand case even as the broader tech market sells off.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG1uOGNEVHBBOFg0YWZOcVNDcktCbmNUbEh4WnlPNEE2bEl1Q0Z3b3psSGVYbjVtaTJaSU4tNllTeHJhbHdXQjRXTWd1eG1lTlZXa3BNX1NOSlgyOThkVlBCbUlQa0VtVjhMLUVEUERhb3MzVmgxTTRnMmY5anNPeHhEeEh5SjQ4MWZ1SmZPZ0NWMlVI?oc=5"
+    },
+    {
+     "title": "More inflation data and AI earnings next week as year-end rally hopes dim",
+     "summary": "CNBC previews a week of further inflation data and AI-related earnings, with Oracle and Micron among those reporting.",
+     "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080",
+     "why": "Oracle and Micron results will be a read on AI capex and memory demand, which matters for NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7066.17,
+     "change_pct": 0.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4075.9,
+     "change_pct": 0.88,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 127.53,
+     "change_pct": 1.56,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 350.8,
+     "change_pct": 8.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 264.8,
+     "change_pct": -1.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 252.39,
+     "change_pct": 1.0,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.67,
+     "change_pct": 0.25,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 148.78,
+     "change_pct": 0.97,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 80.04,
+     "change_pct": -2.9,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 225.93,
+     "change_pct": -3.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
