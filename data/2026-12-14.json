@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T01:07+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "OpenAI releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at the same price",
+  "summary": "OpenAI launched GPT-6.3 Astra for ChatGPT and Codex, with native audio and video processing and a persistent mode that lets agents work autonomously for up to a day. MarkTechPost reports 67.3% on Terminal-Bench 4.1 with no price increase.",
+  "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+  "source": "MarkTechPost",
+  "lang": "en",
+  "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-4-scaled.png",
+  "why": "A persistent, long-running agent mode at unchanged pricing is directly relevant to how you design agent harnesses, timeouts and cost controls.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0ddIBeEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0dQ?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400M",
+     "summary": "SailPoint is in talks to acquire Akeyless, an Israeli cybersecurity startup, for up to $400 million, according to CTech.",
+     "url": "https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/11/18/rJ11ejEsX00K/rJ11ejEsX00K_223_901_1777_1000_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVTZ0VEZqX1B6RmdKVTRRRGlGMUR5THZLbmNQRVVFeVpKS0xsejFyMzlRbUhqWWlBVzMtbVIySnZzTnIyZE1ZMl9lTUJVeUFJQVVFZ1htZ09jZm45TlB0Wl9ybzJFMFFa?oc=5"
+    },
+    {
+     "title": "Wonderful grows ARR from $1M to $125M in 15 months",
+     "summary": "Israeli AI startup Wonderful grew annual recurring revenue from $1 million to $125 million in 15 months, per CTech.",
+     "url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/09/02/SkVGMy800zl/SkVGMy800zl_0_86_1200_676_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ?oc=5"
+    },
+    {
+     "title": "Zafran Security raising funds at $1b valuation",
+     "summary": "Israeli cybersecurity startup Zafran Security is raising a new round at a valuation of $1 billion, according to Globes.",
+     "url": "https://en.globes.co.il/en/article-zafran-security-raising-funds-at-1b-valuation-1001567292",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1772626404/direct/%D7%96%D7%A4%D7%A8%D7%9F_%D7%A7%D7%A8%D7%93%D7%99%D7%98_%D7%90%D7%A8%D7%99%D7%A7_%D7%A1%D7%95%D7%9C%D7%98%D7%9F_r7rquc.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp5SVk5TUhDcXZBQ2xDYmZMS0F2WllyWF94RXBRMi1qMDRsVXpUb1I3cnc4SU1wMV8xd2llMjZhZG05V00tRXZkNWp3YnRNZUZwTjZyczczRlhCc2xHMDA0ZUJ0dmdMcUp4b1lzWVY4dmdIXzlSRWJqeE5JU252aEZWbXByM2c5WWNaZmNFdm1WR0ZUdVE?oc=5"
+    },
+    {
+     "title": "Chainalysis buys stealth Israeli startup Gen Labs for an estimated $100M",
+     "summary": "Chainalysis acquired Gen Labs, a stealth Israeli startup, for a reported $100 million in an all-stock deal. The company is focused on tracking AI agent payments.",
+     "url": "https://news.lavx.hu/article/chainalysis-buys-stealth-israeli-startup-gen-labs-for-estimated-100m-to-track-ai-agent-payments",
+     "source": "news.lavx.hu",
+     "lang": "en",
+     "image": "https://news.lavx.hu/api/media/file/chainalysis-buys-stealth-israeli-startup-gen-labs-for-estimated-100m-to-track-ai-agent-payments_gen_1797084650987-1200x630.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcFV0MElsR3ZDRjFzOUEwT0tTOFJxZUtOSDF1c2JXZUhtZk9jZlJzUzgxQm04bjdTeVJaUmU4bjc2MEtvMjdOLXBhUktXMVVvS0ZBWElacFZiRE50RVZpQlVYWTFnZmx5NHN5X2N4d245ZU1kcWJNNXA2WE9UQ3hDa2dWMzdRTWUzVFhzR2RvbHhybnJrNXpQN1AxbDZlSzFsc1Z2dlMwNkYxY2pHWUZUY1VocWoxd0t3cFlSX2JWM1ZDZw?oc=5"
+    },
+    {
+     "title": "Israel moves to stop Meta from blocking Instinct's AI agent on WhatsApp",
+     "summary": "The Israel Competition Authority is seeking an urgent injunction against Meta's planned block of the Instinct AI agent on WhatsApp. Israeli users were told support ends on December 14.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hyldxy3lql",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/06/23/BJx009pvMfe/BJx009pvMfe_0_227_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tRnRZaF96QzYyZ2QyY1JKUmgwVVloSHpFaVUtRTlzY284bUVlQWtpQWZlWFlhTkFrUWxWWVhOaGVvbjNEbnRKWGpjMkhkaXVldEh2R0VkdEVxT056TkhXRjBHcjIwUVds?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic's Claude Duet: cloud-resident agent handles payments with $1,000 cap",
+     "summary": "Claude Duet is a proactive Anthropic assistant that runs in the cloud and can make payments, capped at $1,000 per transaction and requiring approval. Other outlets report it is on Apple CarPlay and Mac and expanding to over 150 countries.",
+     "url": "https://finance.biggo.com/news/9047aa74-65df-4b0b-b632-3f9078b75269",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/wlOnnygkS8OKhVbnPkn-Ys69wtFKMoSQYlu_leAeA44/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzkwNDdhYTc0LTY1ZGYtNGIwYi1iNjMyLTNmOTA3OGI3NTI2OV8xNzk3MTU0ODUzX2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTU9YZkF5bjFqRjEySElTR09JeU12UVRnSjJqY1gwbjN5V3EtcWJ0MDhlZlI4MGFNTk1TZWZ4ZmQ5Y0pveG1CRHhmdElMaC05TjBQT0x1WFJ3QWstMzFlbktybW9wVHJHeXU1cm04V1laa1dFSnc?oc=5"
+    },
+    {
+     "title": "DeepSeek weighs $250 billion IPO valuation",
+     "summary": "Reuters reports DeepSeek is considering an IPO at a valuation of about $250 billion.",
+     "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
+     "source": "The Defiant",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5"
+    },
+    {
+     "title": "MiniMax runs DeepSeek lightweight model in-house, cutting subscription token costs 70%",
+     "summary": "MiniMax is deploying a lightweight DeepSeek model internally, which BigGo reports cuts token costs for its subscription plans by 70%.",
+     "url": "https://finance.biggo.com/news/a18cb088-ee22-4842-820e-24fe2ebfb8a2",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/byO1V-S2vCkPekjzX01VD65HBaM65soVKjal_IYpMLs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ExOGNiMDg4LWVlMjItNDg0Mi04MjBlLTI0ZmUyZWJmYjhhMl8xNzk3MTgxMzQ4X2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wOC0yckJWeXVvTzl4bjU0TDhsRUpKcHVMb0JPdk0yVS1NVE5nb3VxYmZsN2cxZlcyWDEwWC1YRldHOXNsMDg4TFh6cDVRUFpneU9zTGd0cmQwZUVHNmFFNWxqVHJRWFJOTGkyUmtOdVp0WmhxR0E?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Keep the Harness, Own Your Inference",
+     "summary": "Talk from AI Engineer by Francisco Javier Arceo of Baseten on keeping the agent harness while owning the inference layer.",
+     "url": "https://finance.biggo.com/podcast/206730a5bdcfe5cf",
+     "source": "finance.biggo.com",
+     "lang": "en",
+     "image": "https://img.youtube.com/vi/8qaJcrhTraA/hqdefault.jpg",
+     "why": "Speaks to the split between harness logic and model hosting, which affects how portable your agent stack is across providers.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxd2pKdG04cUpQMXhqWFNvNFFiWng3a1E5d21tTmVfenJDbEtkbGpGa1hZUFRiVXYwLVp4TW9iZS1xSUdsVHdyYWRLTUhRa0lRdS05UGlPM0I0U1pGbHZj?oc=5"
+    },
+    {
+     "title": "EffiMem: efficient multimodal agent memory",
+     "summary": "A framework for managing agent memory of past visual observations by jointly optimizing the fidelity of stored evidence and KV-cache update cost.",
+     "url": "https://huggingface.co/papers/2612.08451",
+     "source": "HF Papers (4 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.08451/gradient.png",
+     "why": "Its fidelity-versus-cost approach to history retention is a useful reference for context and memory management in long-horizon agents."
+    },
+    {
+     "title": "JARVIS-Bench: personal agents on long-horizon real-user traces",
+     "summary": "A benchmark that evaluates personal intelligence agents on long-term real-user daily traces, testing preference learning and proactive help.",
+     "url": "https://huggingface.co/papers/2611.40844",
+     "source": "HF Papers (8 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40844/gradient.png",
+     "why": "Gives a model for evaluating agents on long-running, real usage data instead of short synthetic tasks."
+    },
+    {
+     "title": "GoodCodeBench: evaluating maintainability of agent-written code",
+     "summary": "A repository-level benchmark built from real code review requests, such as decoupling modules and removing duplication, on branches where tests already pass.",
+     "url": "https://huggingface.co/papers/2612.07307",
+     "source": "HF Papers (7 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07307/gradient.png",
+     "why": "Offers a way to measure code quality beyond test pass rates when your coding agents change a repository."
+    },
+    {
+     "title": "Understanding and harnessing latent knowledge in large foundation models",
+     "summary": "A paper (90 upvotes on HF Papers) defining latent knowledge: information a model has learned but does not reliably express, for example when rephrasing a question disrupts factual recall.",
+     "url": "https://huggingface.co/papers/2612.17246",
+     "source": "HF Papers (90 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246/gradient.png",
+     "why": "Question-phrasing sensitivity matters for free-form questions over customer data, and this suggests where to probe for it."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Qwen4-35B-A3B tops Hugging Face trending",
+     "summary": "Qwen's image-text-to-text model has 9,260 likes. A community project runs it on an 8 GB iPhone.",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "source": "Hugging Face trending (9260 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "why": "A 35B-parameter model with 3B active parameters is worth testing as a cheap local option for agent subtasks."
+    },
+    {
+     "title": "zword: reverse engineering engine for AI agents",
+     "summary": "A GitHub repo (2,786 stars) that decompiles whole binaries in seconds and backs every answer with the original bytes.",
+     "url": "https://github.com/sai2fast/zword",
+     "source": "GitHub (2786 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+     "why": "Grounding answers in source bytes is a pattern worth studying for agents that must cite evidence."
+    },
+    {
+     "title": "tiann/iDroid",
+     "summary": "A GitHub repo with 11,466 stars, described as letting you open an app and be in iOS.",
+     "url": "https://github.com/tiann/iDroid",
+     "source": "GitHub (11466 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
+     "why": "It has strong traction, so it is worth a quick look to see what it does."
+    },
+    {
+     "title": "freemux: offload simple tasks to cheaper agents via one MCP server",
+     "summary": "A Rust MCP server, CLI and TUI that lets Claude Desktop, Codex or Antigravity act as a manager and hand simple and medium tasks to OpenCode, Kilo, Gemini CLI and others.",
+     "url": "https://github.com/adam0307a/freemux",
+     "source": "GitHub (129 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/adam0307a/freemux",
+     "why": "A concrete example of routing work across multiple agents over MCP to save premium credits."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "אבדיה פלירטט עם טריפל דאבל, אך לא מנע מפורטלנד הפסד נוסף",
+     "summary": "Deni Avdija posted 25 points and recorded his seventh double-double of the season, close to a triple-double. Portland lost 121-114 to Atlanta, its third straight loss, after leading by 16.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/r1gdyoox7l",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/BkzjFsjxQe/BkzjFsjxQe_0_0_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VMVM0NlV6ZXdlTFJnUXpmc3c3MnRDRjlvN2p5ZWp4b293VnZ5bTAxMTBnRmVWT3J4ajljT0l2bFRsLU52Zy1WMlh3b0RQdVppS0xUSmdtcTFaNDFvbFF2eFd5bzBQaVloR2VTZFpVOFE?oc=5"
+    },
+    {
+     "title": "ענק: דני אבדיה בנבחרת גביע ה-NBA",
+     "summary": "Avdija was named to the NBA Cup all-tournament team.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/bkt009msgql",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/H111p07semg/H111p07semg_0_453_1179_664_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQnRkelp0V2QwZ2xCMDU1VUdfXzhOdXdxUThITFc5bE5qZnFKR1VSbWhNbkJkaEdmRzUtWmEtaWNHOGxZN2ppOGZqUkFPUzQzcFEzLVp2UVpyVlJkSEJ6b3pwVUZEVWtDZldDVmxtWTZhZw?oc=5"
+    },
+    {
+     "title": "Rockets look to extend NBA's longest win streak with Durant on heater",
+     "summary": "Houston visits Chicago riding the league's longest win streak. Kevin Durant scored 33 against the Clippers.",
+     "url": "https://www.si.com/nba/rockets/onsi/rockets-look-to-extend-nba-s-longest-win-streak-with-durant-on-heater-preview-starters-injuries-how-to-watch-01m9rj8f90wy",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_16,w_4500,h_2531/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01m9rjq8932jyre8h1t1.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT2ZXY1FIUXBxQ0tTQzl5RGpIVV9LRkhxTnRMbU1WTThNMWhqNlgzdy00N2cyYjVfeEU1SzNPcWpqdGY5YkhrVFNmdmdHNmpyVVlhN19GdmhTVEtDMGFsbWpnN3duNVpVcWxOWUxvdDRuMzRpR05yQ010bUxQakUxUnptYXRGRkw5ZVNVVXlaVWdRSEdfZXg3UWU5dENEYlFMeDlKcVZQay1pT1lPdHp1RnZEMEsydjRheDBDdWZxdTV2b3lHSHFMdVhqN296cVBfZi1BMEVIY3pKYWtOYmFIWGctUE1zcllHSkJaUTBn?oc=5"
+    },
+    {
+     "title": "Durant pushes back on claim Rockets should prioritize Sengun",
+     "summary": "Kevin Durant responded to the argument that Houston should prioritize Alperen Sengun.",
+     "url": "https://www.si.com/nba/rockets/onsi/kevin-durant-pushes-back-on-claim-rockets-should-prioritize-sengun-01m9pq13tsc1",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_46,w_3256,h_1831/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01m9pq23pdr319pptt93.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazByTlY0cTE4NGxaa3l0cEZvcDlhZldoaVlNTXBsWmZSbFR1MHRydkEwQTcwLW8xTi1Ta0U3MFJWQk12UXNUU21jOTdhREtNbzdUTTYwSGpvYkZYb0NUZWRLVS03U2cyb0VBczVkSUVUNUxMbnRWV3VYbENxWUhDV3JfeVJzVUJuZEc1bTY5aE1vRFVDMTFvVXZLQkU5M05wWTR4Yzh6azFfN1JuWUV3MTBscVJidw?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "12/13 - 6:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "CHI",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910101",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Stocks slide as Fed raises rates and AI worries deepen",
+     "summary": "The weekly recap shows equities falling after the Fed raised rates in December, with concerns about AI investment adding to the pressure.",
+     "url": "https://growbeansprout.com/weekly-update-13-dec-2026",
+     "source": "Beansprout",
+     "lang": "en",
+     "image": "https://cdn.growbeansprout.com/strapi-uploads/what_happened_in_the_markets_13_dec_34b1edb6a0.jpg",
+     "why": "Higher rates plus AI spending doubts weigh on the NVDA, AVGO and S&P 500 positions on your watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5"
+    },
+    {
+     "title": "Wall St week ahead: investors look to tech earnings after bruising week",
+     "summary": "This week brings Oracle and Micron earnings, November PPI and retail sales, and triple witching, after a rough week for tech.",
+     "url": "https://www.business-standard.com/amp/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
+     "source": "Business Standard",
+     "lang": "en",
+     "image": null,
+     "why": "Oracle and Micron results will show whether AI capex demand is holding, which sets the tone for NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbFBsUkV0WHlHaC0yQWlGZUtUNkE1YlhEY0tPb3I1Nldia1MwVXBkSFY2aWxzM3FvU2xjZXBDemNrcVhZQnhmRE9QSHBHQlZQWHZrQ05rZ0dhYzhkTjNZZi1CVW5wcTJhTmlOclZ6RDlyVDZfa3dwWkRScmhJMWx0aHlHTzJyVHZ0VFZMbEc3WldrTUZpZkdWMnJhWHVZZEFqbHVYMTNvTmxmVFNtU19uR3RlTDJWdkpOWHVvRGx6WkZMbXdEZFZWZGQwWlJHcUJxLXNrOFY4LTfSAdgBQVVfeXFMT2xQbFJFdFh5R2gtMkFpRmVLVDZBNWJYRGNLT29yNTZXYmtTMFVwZEhWNmlsczNxb1NsY2VwQ3pja3FYWUJ4ZkRPUEhwR0JWUFh2a0NOa2dHYWM4ZE4zWWYtQlVucHEyYU5pTnJWekQ5clQ2X2t3cFpEUnJoSTFsdGh5R08yclR2dFRWTGxHN1pXa01GaWZHVjJyYVh1WWRBamx1WDEzb05sZlRTbVNfbkd0ZUwyVnZKTlh1b0RselpGTG13RGRWVmRkMFpSR3FCcS1zazhWOC03?oc=5"
+    },
+    {
+     "title": "Investors sell AI trade as Nvidia touches 2026 lows",
+     "summary": "Yahoo Finance reports investors are exiting the AI trade, with Nvidia touching its lowest levels of 2026.",
+     "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/f688c71e0a2b1852ebfb4215c08e7d7136e513221234aa9ce92b70d99162e02b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F1170e069-c032-4591-982d-9c84dc0d2880_90a97d4947b269936b9d2a5992c37e528afc8cc59e0d9122b3e74e545832f662.jpg",
+     "why": "Direct pressure on NVDA, and a read-across to semiconductors and other AI-linked holdings.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5"
+    },
+    {
+     "title": "Treasury bond market's revived link with stocks puts AI in focus",
+     "summary": "Bloomberg reports that Treasuries and equities are moving together again, putting AI-driven stocks at the center of rate sensitivity.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+     "source": "Bloomberg",
+     "lang": "en",
+     "image": null,
+     "why": "Suggests growth and AI names on the watchlist stay exposed to moves in yields.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7066.17,
+     "change_pct": 0.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4075.9,
+     "change_pct": 0.88,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 127.53,
+     "change_pct": 1.56,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 350.8,
+     "change_pct": 8.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 264.8,
+     "change_pct": -1.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 252.39,
+     "change_pct": 1.0,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.67,
+     "change_pct": 0.25,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 148.78,
+     "change_pct": 0.97,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 80.04,
+     "change_pct": -2.9,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 225.93,
+     "change_pct": -3.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
