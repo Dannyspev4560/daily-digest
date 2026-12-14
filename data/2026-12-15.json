@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T01:31+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "DeepSeek V4.1-Flash-1214 adds parallel tool calls and wider computer control",
+  "summary": "DeepSeek updated V4.1-Flash with parallel tool calls and expanded computer control, aimed at faster long-horizon agent tasks. Bloomberg and others report the model was trained on both Nvidia and Huawei chips.",
+  "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+  "source": "The Decoder",
+  "lang": "en",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+  "why": "Parallel tool calling and computer use in a cheap Flash-tier open model are directly relevant to agent harness design and cost.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLVNfeWNCdld3WjFNX1E0cXFLZnUtUDBMOVpmclNrRm0tazhYeFMxWTRKSVZKdXRoMU5yVkQwM0tGMUhsQjVnUWVSenhYV0dIbHNiLVBfQlRORUZWcUh0YW1FVHpXdVdhMERXZnNIU1haZWZTOVhKbjhoNm51TXhwUFVXQlhkYmlCTXpaaFc3bUVMVkpHaV9od1ZDZnpvM015N24wWTZfZmx2V2lDVkJfSlc2d0dNZ25QYjJNZ1RVcUI1dEJxeGllbA?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "CrowdStrike near acquiring Israeli startup Novee for $350-400 million",
+     "summary": "CrowdStrike is reported to be on the verge of buying Novee, an 18-month-old Israeli cyber startup, in a deal worth $350-400 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/01/14/SJJE3lSBWe/SJJE3lSBWe_0_217_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pelQzUlI0cy1jcDctVkc0dFZBeFpNbVVBOTNHTVlJdVY0Nk5aTWxOQWdlc21lSmJ0ZHlZNktqZUEtM2RLV2VpYURfOVZNdWlfVTBUTVRJUFpVUjk4a2doXzE4bzM2azg?oc=5"
+    },
+    {
+     "title": "Wonderful's ARR reaches $125 million in 15 months",
+     "summary": "Israeli startup Wonderful's annual recurring revenue has jumped to $125 million within 15 months, according to Globes.",
+     "url": "https://en.globes.co.il/en/article-wonderful-arr-jumps-to-125m-in-just-15-months-1001567401",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1762866732/_MGL3887_bbuuil.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkZyeWFIUWxxVmdFY0huRlNRZ0VGSEZCcjRLT3Vtd0k2N2R5TnRKQXgycDNkS1RYSlVvUEQzMHJLX2k2R3lhUFhfQ3JSYUNoanp6ZzZlVnA5TldyWkZfbWVXWjZQbEhCNE5Zckc4X0NoeUVONkFhOEk3ZGhabkVYQ21jdHJ0dzZUY1pZQmdfWkRIT09GdFE?oc=5"
+    },
+    {
+     "title": "ServiceNow: Israeli startup Sweep cuts CRM rollouts from 18 months to three",
+     "summary": "ServiceNow says Sweep can shorten CRM implementation from 18 months to three.",
+     "url": "https://www.calcalistech.com/ctechnews/article/izijwug09",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/27/ryf8MP36Wx/ryf8MP36Wx_509_123_1388_781_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyT3YwSWVXVHF4NGZxYXFoZ0dGV1RDSndDRFZyYXRhME5tcGlmQThUSWhHRHY0MHhNUm1wcFZwNzg3ZnRNakNSQVJnQS0tV3hBNFZIUE5UM1NNUTBSajk3dlVOU0ZTZnc?oc=5"
+    },
+    {
+     "title": "QuamCore raises $34 million for a million-qubit quantum computer",
+     "summary": "Israeli startup QuamCore raised $34 million in a bid to build a quantum computer with a million qubits in a smaller form factor.",
+     "url": "https://www.ynetnews.com/business/article/hjordsag7g",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/SyISKs6l7l/SyISKs6l7l_0_271_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5"
+    },
+    {
+     "title": "F5 CEO: Zenity helps stop AI agents from taking wrong actions",
+     "summary": "F5's CEO says its Zenity deal gives the company a way to prevent AI agents from taking the wrong actions.",
+     "url": "https://www.calcalistech.com/ctechnews/article/sizujtuh8",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/08/03/HyFJElRSGe/HyFJElRSGe_0_0_1280_721_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PcGZEOWFrNTZpTzUzVWg3MEJXTUhCMmJhOWh5RDBjS2p1SWpCb3Jsd3JsWFRwLUxaTndvbUVTM2xxcHlHeDNLa183aGU4cHRqd3NGbE1jeTRtaTl6MDliUlU2M01Jbmc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "OpenAI launches Skydive, a real-time Mac agent for ChatGPT",
+     "summary": "Skydive lets ChatGPT see and operate a Mac in near real time, guided by typed or voice instructions while it works. It is also trending on Hacker News with 872 points.",
+     "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+     "source": "VentureBeat",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVJRZVJlWWp2SXVVV3p0djJwcnh1UXJ2dXg1b1hZSXpaR2ZuUjdNSTFkczRrOG1aNWIzSzlUTi1hN3VaLWF6X2REZnNtRUNsZFgzRHNhODdIbVpyc3NkZXdJSGdyVnMzcDUzOFhJbjBuTmYyMHJHa25UZ1JNcV81bzd3RkEzc0dKMlY2bXNPamctWGg4RFNKaElKTnZEUG9CVFFEcEtla1N2WlI5TnBQZjVid2h6MGZZZG5yQzhRb1BGUGlXYVFhcXNpeUxDUUhxb1F2OUZRQW1BeVRUOFBoMmFXa1pDcGlw?oc=5"
+    },
+    {
+     "title": "Google launches consumer Gemini agent to compete with Meta and OpenAI",
+     "summary": "Google released a Gemini AI agent for consumers, positioned against Meta's Muse and OpenAI, according to Bloomberg and Quartz.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+     "source": "Bloomberg.com",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5"
+    },
+    {
+     "title": "Anthropic adds automatic model selection to Claude Enterprise in beta",
+     "summary": "Claude Enterprise gets an auto model router in beta that selects the model automatically.",
+     "url": "https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/",
+     "source": "Unite.AI",
+     "lang": "en",
+     "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzctMzhFd0lBUG5reDdfM1JQVjhMNThzeGtYd0Eyb3BsMFVzVnMxcjhDZVJoMnNXaFFkN2dXTWd6cTRmcGZJd3R1Z21hWVNLamtkc0pGM2toeVM0RUJmdUpMX1RZTlR5Uk13WUtqWkQwM2QxMEphSTZmMlFBVk9ic3BjN2NFNzJNdFMxNTJTaFpLUQ?oc=5"
+    },
+    {
+     "title": "GPT-6.3 Astra shows strength in video and 3D modeling",
+     "summary": "Simon Willison reports that within about 48 hours of general availability, OpenAI's GPT-6.3 Astra stands out at 2D and 3D animation and modeling, and shares his own experiments.",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "source": "Simon Willison's Weblog",
+     "lang": "en",
+     "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+    },
+    {
+     "title": "OpenAI says it will not pursue full recursive self-improvement",
+     "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+     "url": "https://openai.com/index/preserving-human-understanding",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "AWS open-sources a tokenomics framework for AI agent costs",
+     "summary": "AWS released an open-source tokenomics framework intended to control the cost of running AI agents.",
+     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+     "source": "infoq.com",
+     "lang": "en",
+     "image": "https://res.infoq.com/news/2026/12/aws-tokenomics-agent/en/headerimage/generatedHeaderImage-1797261966031.jpg",
+     "why": "Gives a reference approach for budgeting and limiting token spend in your own agent harness.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5"
+    },
+    {
+     "title": "Tech giants want your AI context to follow you between tools",
+     "summary": "SingularityHub reports that large vendors are pushing for AI context and memory to be portable across tools.",
+     "url": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
+     "source": "SingularityHub",
+     "lang": "en",
+     "image": "https://singularityhub.com/uploads/2026/12/digital-agents-shopping-browsing-online.jpeg?auto=webp",
+     "why": "Portable context affects how a context layer should be designed to interoperate with external assistants.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkdvMHdkNnA4S1NHZFZqNXN2OVRCS1VhLXJWM2lnU2FfcEQ1V0xaSFdhYnZUV2I1SmdNdHN6TTZKa2ZucmhiOHBNemJRNmNNNThIa2JhaGZyRTFUVl9yTTNkc0FFWEFRY2VfXzRlZlllcVF3cXNVM0QtT1dtRmM1VUVqYWFmN0ZDcmVOSUhUNVdJUWhHQUpJLVpxZDRlUDdu?oc=5"
+    },
+    {
+     "title": "LatentCommBench: benchmarking latent communication in multi-agent LLM systems",
+     "summary": "A benchmark that compares exchanging hidden states or KV caches between agents against single-model and text communication, using consistent baselines because prior reported gains were hard to interpret.",
+     "url": "https://huggingface.co/papers/2612.03355",
+     "source": "HF Papers (8 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03355/gradient.png",
+     "why": "Helps judge whether latent communication is worth considering for multi-agent setups versus plain text handoffs."
+    },
+    {
+     "title": "EvidenceQuest: deterministically graded benchmark for web agents",
+     "summary": "A benchmark of 120 Brazilian Portuguese web-agent tasks built on chains of evidence, designed for capability isolation, verifiable and reliable grading, and reproducible environments.",
+     "url": "https://huggingface.co/papers/2612.16826",
+     "source": "HF Papers (2 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16826/gradient.png",
+     "why": "Its deterministic grading and reproducibility principles are a useful template for building agent evals."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Unsloth GGUF build of Qwen4-35B-A3B",
+     "summary": "A GGUF release of Qwen4-35B-A3B with about 3,900 likes and over 30 million downloads on Hugging Face.",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "source": "Hugging Face trending (3871 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+     "why": "The most-used build of the trending Qwen4 mixture-of-experts model, easy to run locally for testing."
+    },
+    {
+     "title": "Grad: open-source post-training stack for developers",
+     "summary": "A Show HN project offering an open-source post-training stack, at 137 points.",
+     "url": "https://github.com/gradiated/grad",
+     "source": "Show HN (137 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/19080e7d50eaa7cc139aa4effe15046841e88d79702c3164459faf00606b6bd4/Gradiated/grad",
+     "why": "Worth a look if you want to fine-tune models without assembling the tooling yourself.",
+     "discussion": "https://news.ycombinator.com/item?id=50893397"
+    },
+    {
+     "title": "tear: deterministic simulation and model-based testing",
+     "summary": "A repo with about 1,800 stars for deterministic simulation and model-based testing.",
+     "url": "https://github.com/anomalyco/tear",
+     "source": "GitHub (1795 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
+     "why": "Deterministic simulation is a good fit for testing distributed and event-driven backend code."
+    },
+    {
+     "title": "droidpod: turn a spare Android into a remote MCP server",
+     "summary": "A single APK that exposes an Android phone as a remote MCP server, with no PC or root required.",
+     "url": "https://github.com/HyunSeob/droidpod",
+     "source": "GitHub (253 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/HyunSeob/droidpod",
+     "why": "Gives agents a real device to operate, useful for testing mobile tool use."
+    },
+    {
+     "title": "Cohere Transcribe 2.0",
+     "summary": "A speech recognition model from Cohere with over 1,000 likes and about 30,000 downloads on Hugging Face.",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "source": "Hugging Face trending (1022 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
+     "why": "A trending open option for adding transcription to voice or meeting-data pipelines."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija shines again, but Portland loses its third straight",
+     "summary": "Deni Avdija scored 25 with 11 assists in a 121-114 loss to Atlanta, Portland's third consecutive defeat. It was his seventh double-double of the season.",
+     "url": "https://www.jpost.com/sports/article-918106",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750661",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYzZWWUhMU3U5ZFhXSV9faVU3RVdzNFlCUm9tcnV0MG0zOXRZRDB0MFo1U00zTnJFWlJNZmtoX1hrUjdhZHFxQWpWTTNSZHdVdEI5U3ln?oc=5"
+    },
+    {
+     "title": "Avdija named to NBA Cup All-Tournament Team",
+     "summary": "Deni Avdija was selected to the NBA Cup All-Tournament Team.",
+     "url": "https://www.jpost.com/sports/article-918111",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750669",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dXE3dmEzTGNYRDJtMnRtWnpnaWhZWGZsWWdpUXJlMmtGSUN3X2MzdS1Rd1B1cjhWbkN6eTh1RmJpb1UxUjZrUUlOUXV4U2MtWEdHS3RB?oc=5"
+    },
+    {
+     "title": "Blazers get encouraging news on Damian Lillard's return",
+     "summary": "Portland received positive news about the timeline of Damian Lillard's return.",
+     "url": "https://roundtable.io/sports/nba/trailblazers/news/trail-blazers-get-encouraging-news-about-damian-lillards-return",
+     "source": "roundtable.io",
+     "lang": "en",
+     "image": "https://deweb-519a7.b-cdn.net/post-images/32d733fb-cdb2-472c-983c-5129ce460b1f.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUhSMUJFWXQyZ0JqMW1JSTFYQkllZkJ4UU5lTzNiZm1GRTlvb004UHJ4WVN0WU5vc3lkdHQ4TGxpZ3pYaEFzM25icllnZkZqYTRRWG9GN1EyREdKajlQT05meUlRaFkyYWhUR0trakZYYl96emkwNlYxU3IxUk5aRW1aOGNmWmNLLXBJQXVuR1JnanYtYnpxczM5NVJ2d1lkb2dwajlZLXVseWVIMnhHaWhYUEo?oc=5"
+    },
+    {
+     "title": "Rockets lose to Bulls, with bad news on Sengun",
+     "summary": "Houston's seven-game winning streak ended with a loss in Chicago, and the team received bad news about Alperen Sengun.",
+     "url": "https://sports.yahoo.com/nba/articles/rockets-bad-news-alperen-sengun-222337391.html",
+     "source": "Yahoo Sports",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/60523f795cb3287e619d0e79b206d821c5528555c25af3d251a6c244fdbea559/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F04512bad1a77f7969c62beda84b04e3f.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktpR1gzc3Q1ejZVV2hJdEJBMm9FQm1NTFpWN2JQZkFLbklSYmFCTHFpV295dFczcTZWeERhVS1LcU5pU2JUSWtfaXp5dDBTM0xEckZnUFp3Z0dLZDZZeEV0LUM0QWhPOHAtT2s1X0VsM1A5VDFYUEtEclducDRLUGNCX0twRzlmeGd3LQ?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "12/14 - 8:30 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "NY",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910111",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "S&P 500 falls as Fed hikes rates and signals more",
+     "summary": "The Fed raised rates in December and signaled further increases, and the S&P 500 fell. St. Louis Fed's Musalem also said he sees a few more hikes.",
+     "url": "https://seekingalpha.com/article/4977598-sp500-falls-fed-hikes-interest-rates-signals-more-coming",
+     "source": "Seeking Alpha",
+     "lang": "en",
+     "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2269437328/image_2269437328.jpg?io=getty-c-og",
+     "why": "Higher-for-longer rates pressure growth and tech valuations across the S&P 500 and the AI names on the watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWF9ud1RVV0UySUdsSXNQNDlvQmhiNDAyTkZGMHZfUHdOSE9va1R2RTMyRWFoZUhwU2ZraVlEZVVEeTRUSmtoNjNSblc1TGhnNnV4MDVWdFlMcTZoa2ZhbFdSeldsVDFpbGNJRDFjZUdkTmdoYkFDSm5aa2tlSzJMQjBzel9zXzhxVU5DOHZ0VUlQemNqTkJrZUI0VWV1QQ?oc=5"
+    },
+    {
+     "title": "Analyst: Nvidia should cut guidance to help chip stocks bottom",
+     "summary": "An analyst told CNBC that Nvidia should lower its guidance as peers slash earnings estimates; chip stocks have lost more than a third of their value since June.",
+     "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108559262-1795616086376-gettyimages-2306584411-vcg111684387659.jpeg?v=1795616100&w=1920&h=1080",
+     "why": "Signals that NVDA guidance could be the catalyst for the semiconductor sector's direction.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5"
+    },
+    {
+     "title": "AI chips diverge: Nvidia down 8% on the week, Broadcom up 10%",
+     "summary": "Nvidia fell 8% in the week while Broadcom gained 10% after its Q4 results.",
+     "url": "https://finance.biggo.com/news/d1854748-760a-4a86-bf6b-67d27e5276dc",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/imjQIdQiTy6nOwfT2YYUvTZUVeiwAyBkiQpNhRhfaPA/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QxODU0NzQ4LTc2MGEtNGE4Ni1iZjZiLTY3ZDI3ZTUyNzZkY18xNzk3MjI2OTU3X2RlZmF1bHQuanBn.jpg",
+     "why": "Shows the market differentiating between NVDA and AVGO rather than selling AI chips as a group.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fS0UtUTI0QTB5RGI0OWZzeWxfYkRhZmh3bUhQT2JwVTh5bUxiR2EyS2VNRlI4M3lxbTVNeEFoNkZxQXFIOER4YVFxNGdaNlREX2NBN196ZnFmbmpmem9OQzB3b24yYWU0MExWVGtaTnI3SjJMeGc?oc=5"
+    },
+    {
+     "title": "JPMorgan M&A chief: AI infrastructure spending to plateau after 2027",
+     "summary": "JPMorgan's Charlie Bouckaert said AI infrastructure spending will likely hit maximum velocity in 2027 before plateauing as constraints set in.",
+     "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797266414&w=1920&h=1080",
+     "why": "A capex ceiling would matter for NVDA, AVGO and the power names POWL, NEE and CEG."
+    },
+    {
+     "title": "Week ahead: Oracle and Micron test the AI buildout",
+     "summary": "Oracle and Micron earnings, along with retail sales and the ECB, BOE and BOJ rate decisions, headline the coming week.",
+     "url": "https://seekingalpha.com/article/4977631-week-ahead-oracle-micron-test-ai-buildout",
+     "source": "Seeking Alpha",
+     "lang": "en",
+     "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2260614602/image_2260614602.jpg?io=getty-c-og",
+     "why": "Both reports are read-throughs for AI capex and chip demand, which affect NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkNfRHV5MW5ZQjVQd2VnSEt1ZHNtam81aG9qY2xlVzVRb0Z3MTByZE5yR1hvYTFkOGpaMGFYbHFjdW1Xam01RXJUT3BzMG1oY1FrLUY0blhKRi1Hd2FxSHlLY1MzV3VqTDVMbXNnaU5JUW9fWXgzMmVuNmMtMXZlbmh2ejJmUDZZOVE?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 6984.58,
+     "change_pct": -1.15,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4151.06,
+     "change_pct": 2.74,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 123.62,
+     "change_pct": -3.07,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 348.12,
+     "change_pct": -0.76,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 263.04,
+     "change_pct": -0.66,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 253.28,
+     "change_pct": 0.35,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.51,
+     "change_pct": -2.85,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 149.27,
+     "change_pct": 0.33,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 80.28,
+     "change_pct": 0.3,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 235.7,
+     "change_pct": 4.32,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
