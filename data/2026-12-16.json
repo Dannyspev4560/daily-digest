@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T03:36+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
+  "summary": "DeepSeek released an upgrade of its V4 model line, V4.1 Flash, and says it was trained on a mix of Nvidia and Huawei chips. Community reports say the open weights run on a single RTX 3090 and reach 27 tokens per second on an RTX 5090 with an open-source tool.",
+  "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+  "source": "WSJ",
+  "lang": "en",
+  "image": null,
+  "why": "An open-weights model that fits on one consumer GPU is a realistic option for local agent and eval experiments.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Irregular raises $200M at $1.5B valuation",
+     "summary": "Israeli AI security lab Irregular raised $200 million at a $1.5 billion valuation, which Bloomberg describes as triple its previous valuation. CNBC links the company to testing of rogue-agent breaches involving OpenAI and Anthropic models.",
+     "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/15/H1RZd2CeXl/H1RZd2CeXl_0_65_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5"
+    },
+    {
+     "title": "CrowdStrike reportedly eyes $400M acquisition of Novee",
+     "summary": "CrowdStrike is reported to be considering a roughly $400 million acquisition of the Israeli startup Novee. No deal has been announced.",
+     "url": "https://www.techinasia.com/news/crowdstrike-eyes-400m-acquisition-israeli-startup-novee",
+     "source": "Tech in Asia",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGx4NVNnNjN2aGowSUlIM2hXTEVsRW42TGI3c29JUmJldUNjWTBsTHdGeHB0c1l6c1BOSlFIcm9mSkFDZG4waklyMDJzVTVMTEhWbmZrWWw0eEFlU3J6NDJqWGVUV0JIN0UtSU5yRFBXR0tZYUwyTzh4b2dyV3NJUWo1Q2k5UHQxYmhtS0RacVI?oc=5"
+    },
+    {
+     "title": "Nvidia builds Israeli team for AI agent security",
+     "summary": "Nvidia is establishing a team in Israel to develop security systems for AI agents, according to CTech.",
+     "url": "https://www.calcalistech.com/ctechnews/article/a8z988oxg",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/09/06/BJCXyXouMx/BJCXyXouMx_0_0_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NN1hJa1pSdzNUTmIxWkMzdlBZSU5xS2taelF1ZEpuVTg1S2kyUjdGNTJOWGJHNDc4THgxTzJxZ0lPdG9vZHFGX1haMTU0dFc2OWZVbFFkLTRPRGxXd245Qnp5U0N3RWM?oc=5"
+    },
+    {
+     "title": "Zafran Security raising funds at $1B valuation",
+     "summary": "Israeli cybersecurity startup Zafran Security is reported to be raising a new round at a valuation of $1 billion.",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567292",
+     "source": "גלובס",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1772626404/direct/%D7%96%D7%A4%D7%A8%D7%9F_%D7%A7%D7%A8%D7%93%D7%99%D7%98_%D7%90%D7%A8%D7%99%D7%A7_%D7%A1%D7%95%D7%9C%D7%98%D7%9F_r7rquc.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tVVh2RDBTTGVnb05zdXZCS080WmZHNjRiOFgycHR5X3pBWUdORHV6cmNYdGgxRmpEVW1sRlpGdVJQeEpxWWljS05WN2hWSmg5OF9icEpLclU0alF5V2oyLW54emJ4OEcw?oc=5"
+    },
+    {
+     "title": "QuamCore raises $34M Series A-1 for quantum processor",
+     "summary": "Israeli startup QuamCore raised $34 million in a Series A-1 round to advance a 128-qubit cryogenic processor roadmap toward 2027.",
+     "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+     "source": "Quantum Computing Report",
+     "lang": "en",
+     "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-201.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWU2U1JIa3F6Tmk3enhRRjhjV1NIMkRhVXJfRGxEUE94aEhoeUtFeGdDZ2NuXzI1c0JTTGVacFY5TXk2am9wVjRwRTZ2LTM3ekhzUmdSYy1TcTFDWXUyWUgzcTZUQi1odnQxSUJsYmIwYkl1QVk2b2pXc180ODRQdGxTRmpIejQwY3R3M21uWWdLVUtzalF3SkJOTHJJT09qbEVnQkkyYW92Q0NJQlJhU24wZ05mUENxQ0E0WG1ETnB2MTMwOFVpZ1FrcU1VUdIB0wFBVV95cUxOSWQxN2tISlVtb3hWZGhLM0xONjJZYy1mcDhyaWo0M0NQNlozZ2lwM3RXNnozOFBJT1RLekx3aVF3MVgtek5lRjhvc0otRl9jUHBubTIzb2dPUmd5OWhaUEdDNVdaSE9tNEI4RHluajl5aEhSbmRCeV9PQm5NaDVwZ0ZSUXp6Z0VXUlFsNDh3TXFGQ2d4NnF4VG5HTFg1dUZuT0lHRjdsZkVqRnhUUlBWRkZhLWYtU1ZBLUFMZXZ4YzBWdTJUWDlHMzNLd0VJSW9ncXV3?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "OpenAI launches Skydive, letting ChatGPT operate a Mac in real time",
+     "summary": "Skydive lets ChatGPT see and operate a Mac in real time, driven by typed or voice instructions that the user can adjust while it works.",
+     "url": "https://openai.com/index/meet-skydive",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "OpenAI uses GPT-6 Cyber to assess NGINX HTTP/2 vulnerability",
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. The result suggests some flaws may be more reliably exploitable than previously thought.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "OpenAI: enterprise AI use more than doubled in 2026",
+     "summary": "OpenAI reports that enterprise AI use more than doubled in 2026 and that agents spread across industries. It also describes a widening gap between frontier firms and the rest.",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "Meesho lets AI clear low-risk pull requests",
+     "summary": "Meesho built a code review system on GPT-6.1 Sol and the Codex SDK. It checks for proven bugs and flags higher-risk changes for human review.",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "Anthropic launches Explore for sharing Claude creations",
+     "summary": "Anthropic launched Explore, a place to share things built with Claude, and users can now claim a username.",
+     "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+     "source": "9to5Mac",
+     "lang": "en",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNU5oV0dBR3F0VjhLSi1CZEdHcXV1RldMN0tKdE9zejM4QzNwMW12ZGlzQ0dtTy1PN3U0RjFXNlpJcGtwYjhtVEhfakRlT0ZVVnFHSkhBQm1HeTRHVmZpbXc1TTRCdkNzbnpGZ21DWFl1VmZLbE92OVZXRmx4QngtNHdiVElobm1QYzA1dGllNUtPTUEyLVE?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "AIRun: failure-driven MCP tool evolution in production at eBay",
+     "summary": "AIRun is an MCP data-access server exposing observability capabilities for eBay's messaging infrastructure to an incident investigation agent. The paper reports six months of production use and recurring agent-specific failure modes.",
+     "url": "https://arxiv.org/abs/2612.21382v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Shows how to evolve MCP tools from observed agent failures, which applies directly to a data-access tool layer."
+    },
+    {
+     "title": "Deploying LLM agents for production operations at WhatsApp",
+     "summary": "Describes LLM agents that interleave reasoning with tool calls to diagnose failures across service dependencies and regions. The agents correlate metrics, logs and code and configuration changes.",
+     "url": "https://arxiv.org/abs/2612.21445v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A real-world reference for tool-using agents over fragmented systems, similar to a backend-heavy harness."
+    },
+    {
+     "title": "Active tool discovery and retrieval for LLM agents",
+     "summary": "Studies tool discovery in large catalogs such as MCP servers and Agent Skills, where the needed capability may be semantically distant from the task text. It separates which capability to seek from how to phrase the retrieval query.",
+     "url": "https://arxiv.org/abs/2612.22756v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant if your agents must pick from many tools or data connectors rather than a fixed set."
+    },
+    {
+     "title": "SpecDB: faithfulness of LLM-generated database writes",
+     "summary": "Examines whether generated SQL writes produce the requested database state on every instance satisfying the schema. Prior text-to-SQL work has focused mostly on reads.",
+     "url": "https://arxiv.org/abs/2612.21642v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A useful lens for any agent that may modify customer data, not only query it."
+    },
+    {
+     "title": "Uproot: forgetting facts in LLM agent memory",
+     "summary": "Argues that deleting records stating a fact does not erase it, since related memories let it be re-derived. It frames forgetting as cutting every derivation route to the fact.",
+     "url": "https://arxiv.org/abs/2612.21492v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Points to a real deletion and compliance gap in agent memory designs."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "freefall: open-source voice and screen agent for macOS",
+     "summary": "A voice plus screen agent for macOS that works with any model and positions itself as an open alternative to OpenAI Skydive. It has about 7,100 stars.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "source": "GitHub (7096 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+     "why": "A hackable reference for how a computer-use agent loop is built, with a model of your choice."
+    },
+    {
+     "title": "AMDA: run CUDA binaries on AMD GPUs without ROCm",
+     "summary": "A pure Rust, 10 MB tool that runs CUDA binaries on AMD GPUs without ROCm. It drew 83 points on Show HN.",
+     "url": "https://github.com/cleett/amda",
+     "source": "Show HN (83 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/453bb8fdd1838cca3efb27f5d264395fd3067a9476dd6441cfbd41b2d375b5e9/cleett/amda",
+     "why": "Worth watching if you want to run existing CUDA workloads on non-Nvidia hardware.",
+     "discussion": "https://news.ycombinator.com/item?id=50906026"
+    },
+    {
+     "title": "Fly Sprites 2.0 as a sandbox for agent code execution",
+     "summary": "Fly.io released Sprites 2.0, and Simon Willison built a plugin that lets Datasette Agent run code in a Sprites sandbox.",
+     "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+     "source": "Simon Willison's Weblog",
+     "lang": "en",
+     "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+     "why": "Shows a practical pattern for sandboxed code execution, which data agents that run generated code need."
+    },
+    {
+     "title": "Sakana Code: open-source extensible coding agent",
+     "summary": "Sakana AI released an open-source coding agent with a CLI, a frontend-agnostic Rust core and plugin SDKs.",
+     "url": "https://github.com/SakanaAI/SakanaCode",
+     "source": "GitHub (149 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/SakanaAI/SakanaCode",
+     "why": "Its core and plugin split is a clean example of harness design, even if you never use the agent."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "אחרי 3 הפסדים: דני אבדיה יזם שיחה אישית עם מאמן פורטלנד",
+     "summary": "After three straight losses, Deni Avdija reportedly initiated a personal conversation with the Portland coach.",
+     "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22067693",
+     "source": "היום",
+     "lang": "he",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BT0VybDFLb1B1VlNGTFF2bHI4SHBtTFJkLVVVN1dkZ2VwYzg4bHpqanpoTVphREdkQjROQ1ZCRjRiUzM4REJ2MmVSa2ktSHNuR0FpbUpaZWtwSWgzU1kxR0piVnVYN3RxT21KdTNMUVhESTlDQlhUcg?oc=5"
+    },
+    {
+     "title": "Avdija All-Star voting opens",
+     "summary": "Fan voting for the 2027 All-Star Game is open, and Ynetnews explains how to vote for Avdija, who is seeking a second selection.",
+     "url": "https://www.ynetnews.com/sport/article/s1ksyxkzqe",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/one1903417/one1903417_0_0_800_444_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMFYyLUgwd1ZiampVWWVfQlRfWEFpeWx4aGJUclhvQld1UXY3Q2h3SXVoUHN4cVdwa2tSV2RTLVYxSUhIUFV6R05IbFY5a1FPTnE5MGZVeFJYSThVekE?oc=5"
+    },
+    {
+     "title": "Avdija is Portland's offensive engine despite turnover problem",
+     "summary": "Rip City Project describes Avdija as the Blazers' main offensive driver, with turnovers as the main concern.",
+     "url": "https://ripcityproject.com/deni-avdija-blazers-offensive-engine-despite-turnover-problem",
+     "source": "Rip City Project",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_496,y_0,w_2968,h_1669/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/34/01m9ryrdecad96ggm98n.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUdVOThBR2lZSjRfbFlMUm5aWXJ2RndBby1TdFE5b3BPZDhJa3h4Tzh0UnUyQWZDVTI2d3VCZU1YeENQcEl4QzN6QTBKTUlLS0NpSzNiYlc3emtqQnI2WHo5cWdaZ2ZYaDc2ZWZDZ0FvWVlvZFRTNnhLd244NGRJWVVfWm9rcHdCZjcxbUc2WXkyUQ?oc=5"
+    },
+    {
+     "title": "Durant shoots 9-for-29 as Rockets lose to Knicks",
+     "summary": "Kevin Durant went 9-for-29 in Houston's loss to the Knicks and explained the poor night afterward. The Rockets also lost to the Bulls recently.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/houston-new-york-knicks-score-kevin-durant-22579963.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdE9lRjNuN2R3SE44QmlZSlJ2cHNqdnZnSEYzUlNOay1qak1XMklXZmtpSHB0OUoyNGRUbHdpVzJ2WE5Xbl9WR3lWeEZ4dzZFaXFOU2lVbHNXNEtWZ0JHZDJmY09vQVFoZnZpUHlBNVZsbGJYY1VwcU5CS09Ka0JZY0lsQTBEeTBBNVNDOFVPNVBrQW40YWRoVjRCVGxFeWNGTnM3OV8wbjF3SUhmQlBnVQ?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "12/15 - 11:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "DEN",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "POR",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910116",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Nvidia has lost 50% in under 50 trading days",
+     "summary": "MarketWatch reports Nvidia's stock has shed half its value since its October peak and hit a one-year low. Analysts have urged the company to cut forecasts, and chip stocks are down more than a third since June.",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437",
+     "source": "MarketWatch",
+     "lang": "en",
+     "image": null,
+     "why": "Nvidia is a core watchlist name, and its guidance is the main swing factor for the AI chip sector.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
+    },
+    {
+     "title": "Nvidia halts China shipments of several AI chips",
+     "summary": "Reuters reports, citing sources, that Nvidia has halted China shipments of several AI chips even though they meet US export rules.",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "This is a further revenue risk for NVDA and a possible read-through for other chip suppliers.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+    },
+    {
+     "title": "AMD and Broadcom hold up as Nvidia plunges",
+     "summary": "On Dec 15 Nvidia fell sharply while AMD and Broadcom bucked the semiconductor sell-off.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+     "source": "The Motley Fool",
+     "lang": "en",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
+     "why": "Suggests investors are separating Nvidia-specific worries from AVGO's custom chip demand.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5"
+    },
+    {
+     "title": "NY Fed's Williams points to more rate hikes, cites AI",
+     "summary": "Williams said he expects inflation to keep drifting lower but sees the Fed needing to keep hiking. St. Louis Fed's Musalem also sees a few more hikes.",
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108229868-1763741665578-108229868-1763730430401-gettyimages-2233025951-WILLIAMS_ECNY.jpeg?v=1797362798&w=1920&h=1080",
+     "why": "Higher-for-longer rates pressure long-duration tech and favor utilities with stable cash flow like NEE and CEG only if yields stabilize."
+    },
+    {
+     "title": "US wholesale prices fall 0.1% in November, core up 0.4%",
+     "summary": "Headline producer prices eased 0.1%, but core excluding food and energy rose 0.4%.",
+     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108271207-1772224948785-gettyimages-2263925271-anotherday188758885_us001rot.jpeg?v=1776171767&w=1920&h=1080",
+     "why": "Firm core inflation supports the Fed's hawkish stance and weighs on the S&P 500 and Nasdaq."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 6893.46,
+     "change_pct": -1.3,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4125.09,
+     "change_pct": 1.21,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 119.22,
+     "change_pct": -6.52,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 349.95,
+     "change_pct": -0.24,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 258.92,
+     "change_pct": -2.22,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 250.87,
+     "change_pct": -0.6,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.89,
+     "change_pct": -1.92,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 146.06,
+     "change_pct": -1.83,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 79.2,
+     "change_pct": -1.05,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 242.28,
+     "change_pct": 7.24,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
