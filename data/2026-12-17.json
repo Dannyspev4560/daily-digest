@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T13:56+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Cyera raises $1B at $20B valuation",
+  "summary": "Israeli data security startup Cyera closed a $1 billion round at a $20 billion valuation, up about 67% from the $12 billion valuation set roughly six months ago. It brings Cyera's 2026 funding to $2.4 billion.",
+  "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme",
+  "source": "CTech",
+  "lang": "en",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/16/H1hB51gWXl/H1hB51gWXl_0_86_1280_721_0_large.jpg",
+  "why": "Cyera sells data discovery and classification, the same layer your context work depends on, and a round this size shows how much money is moving into data plus AI infrastructure.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZeUN0UGFtMXl0NVg4aWVkWDl2SXZ4THZyY3AyZlFFRXk4LWZjR05WT3ByUGtGd3BwUmdNeF9ONGRsRkdvdkRrN1ZQdHM1S3I4eHZESHJnMVZFeWpORkppZktFR19iNHBu?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ",
+     "summary": "The Jerusalem District Court granted the Competition Authority a temporary ex parte injunction against Meta and WhatsApp. It stops Meta from blocking third-party AI agents such as Instinct and Dots in Israel for now.",
+     "url": "https://www.geektime.co.il/meta-whatsapp-ai-agents-injunction-israel-instinct/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/INSTINCT-1-1024x650.jpg"
+    },
+    {
+     "title": "Irregular raises $200M at $1.5B valuation",
+     "summary": "The AI testing startup, linked to rogue-agent breach stories involving OpenAI and Anthropic models, raised $200 million at a $1.5 billion valuation. It designs and runs the test environments used to probe frontier models.",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5"
+    },
+    {
+     "title": "Cellebrite buys bootstrapped Vetric for $60M",
+     "summary": "Cellebrite is acquiring Israeli startup Vetric for $60 million in cash. Vetric builds infrastructure for collecting and structuring public web data, mainly from social networks, and never raised outside funding.",
+     "url": "https://en.globes.co.il/en/article-cellebrite-buys-israeli-startup-vetric-1001567760",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797426185/10177575-f240-45b5-9be4-2ee194bd0139.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5"
+    },
+    {
+     "title": "Study: 27.7% of Israeli startup founders move abroad",
+     "summary": "An Innovation Authority report finds 27.7% of founders who started Israeli tech companies in 2024 relocated abroad. The 2022 figure was 17.5%.",
+     "url": "https://en.globes.co.il/en/article-study-277-of-israeli-startup-founders-move-abroad-1001567727",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1668085943/COT_Pic/COT_Pic/shutterstock_572805328_w0lvhz.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbF9YQ3ExUFJXbUozX3dFX3NvQ09fWWtqNDBsLUczMkx3UG9yUF8zOHppRzRDY3dOM2lGVjFIOHFzRzBGRDlGbEpMOVZhMEVMNXNOcHZ4RW1wZ1pCZ0l5bE5XMnp0UXVlNWh4QkxyaGdEUmFwZVg0bXRfZzBBOUxmdXk5UVlrak1yemlFSENIT3h6RGlLYTFubXpSZw?oc=5"
+    },
+    {
+     "title": "Lux Capital to open Israel office",
+     "summary": "Lux Capital, an Anduril backer, is opening an Israel office. It is reportedly in talks with former Mossad chief Yossi Cohen.",
+     "url": "https://www.calcalistech.com/ctechnews/article/rj00nkzzz7l",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/16/B1wun8lb7e/B1wun8lb7e_0_0_1024_577_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVG5tc3dvT0ZtSkVaWnJaYVlBNkdsSVd1amJhR0RWUGJudzc5eTl4anU1MFJhM0FRSXZlUFJVeGhwSnQ5LWFrenB2c0pjSi1HV09PLURMUTRDRDJoaHJSeTZOSGtfUm42bmc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "OpenAI introduces GPT-6 Sol and Luna",
+     "summary": "OpenAI announced two new models, GPT-6 Sol and GPT-6 Luna, on December 15.",
+     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+     "source": "OpenAI",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/7fvmMcBIvMTXxVJh7NEMt1/48a75e624699bb1e218366c1d3522048/gpt-6-sol-luna-seo.png?w=1600&h=900&fit=fill",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5"
+    },
+    {
+     "title": "OpenAI releases GPT-6.3 Astra",
+     "summary": "OpenAI unveiled GPT-6.3 Astra, described as a faster and smarter model for complex work. It is already being compared with DeepSeek V4.1 Flash in business model roundups.",
+     "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/",
+     "source": "SD Times",
+     "lang": "en",
+     "image": "https://sdtimes.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-2.59.13-PM.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdBNzVrVEF6SDBQRE5GUzdETlRPd3VXOGZtTWRaQVNSOGwxMlU5TWhudk90RF8wUlZxMUxMTnYyaG5DYUEyUnBIWVliWmQ5Y2dMeGRLbVhFSVZZWmRCUFA0R0VjOXhLalV4WlBGTXh4cWdObkJWUWEtLTc5U0QtSXQ5Wi03ZS1xYkg5cUNTTzNkNTFIQ2lEa0NGMmd5QQ?oc=5"
+    },
+    {
+     "title": "OpenAI launches Skydive, voice control of your computer",
+     "summary": "OpenAI's new Skydive feature lets users control their computers by voice. Open-source clones appeared on GitHub within days.",
+     "url": "https://www.cbsnews.com/video/new-openai-skydive-feature-lets-users-control-their-computers-with-just-their-voice/",
+     "source": "CBS News",
+     "lang": "en",
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/b8fdee3f-53e3-48a9-97bd-540cdb054a47/thumbnail/1200x630/6f77f7fa74dcb92e03d8de2582751c0e/cbsn-fusion-new-openai-skydive-feature-lets-users-control-their-computers-with-just-their-voice-thumbnail.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wUERKSWRIUnpKSDdJNGFQUkphc2UtYTNhS0pNbkp3NmRGMXY5NHJqR3ItTlUwWnNHYTBJRHNINDJmSEZISzQ3TFJheFlQUE9RRl9MSWZEZlFxWTlRenRaQjg5QWZ5Q1FISFBpaFJ4dWVES3BBSzYwM3RoeXdtYmlVZ3VMUkJWdVJQajM4YVBzN3dsU3pVNWtJSE5LZ2tzUVhKbGFrdHlGaExKcGlUWGdvUFo?oc=5"
+    },
+    {
+     "title": "Anthropic launches Sign in with Claude",
+     "summary": "Anthropic released a beta of Sign in with Claude for apps, websites and plugins. It does not share the user's plan with third parties.",
+     "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+     "source": "The Next Web",
+     "lang": "en",
+     "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTRtMWhzTzFoSjBxTTlpblFfUUJmLXNKbWVSWTdGVUh2a3hTX004dXpjTzY5Z3drcmw0WU1VVFFfb29uYXhCUER5M3FGbEtQNDkwR3lSLUFmaUIxem1TalItWFR0LXU3VDVtRlpIUGFsdXNBWVRfMTFZVHhGTnU3RA?oc=5"
+    },
+    {
+     "title": "DeepSeek speeds up agents on V4.1 Flash, same price",
+     "summary": "DeepSeek released V4.1 Flash 1214 with faster agent performance at an unchanged price. A separate index report says it gained 12 points to tie Kimi K3.1 Pro on the Coding Agent Index.",
+     "url": "https://www.actuia.com/en/news/deepseek-speeds-up-agents-on-its-v41-flash-model-at-an-unchanged-price/",
+     "source": "ActuIA",
+     "lang": "en",
+     "image": "https://www.actuia.com/storage/uploads/2026/12/posts/11743/featured/rry2d7s83n9LwgM6kVaYA0N0LPiHdPbtpFIBTN9q-2000x1000.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Silent failures in tool-using LLM agents",
+     "summary": "The study ran 150 HotpotQA questions under six tool-return conditions across eight model configurations, 7,199 episodes in total. When the tool failure was visible, agents almost always stopped: only 1.2% answered after a tool error.",
+     "url": "https://arxiv.org/abs/2612.26750v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It gives you a test design for checking whether your agents notice degraded or empty tool results instead of answering anyway."
+    },
+    {
+     "title": "StatValidBench: do data-analysis agents reach valid conclusions?",
+     "summary": "The benchmark pairs 72 controlled simulation tasks across six statistical settings. It checks whether the final conclusion follows from the data, rather than whether the code ran.",
+     "url": "https://arxiv.org/abs/2612.26972v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It is a template for evaluating insight-generating agents on correctness of the conclusion, not just successful execution."
+    },
+    {
+     "title": "C-Bench: state-conditional rubric auditing of agent trajectories",
+     "summary": "The paper argues that LLM judges auditing agent trajectories should treat a rubric as dependent on state, for example an expired authorization or a shipped order. It introduces a benchmark for this.",
+     "url": "https://arxiv.org/abs/2612.25888v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful for building trajectory judges whose policy checks change as the business state changes."
+    },
+    {
+     "title": "BOXBOX: recursive harness self-improvement for long runs",
+     "summary": "The paper proposes optimizing an agent harness during long, open-ended runs, since offline-optimized harnesses may not hold up there. It had 25 upvotes on HF Papers.",
+     "url": "https://huggingface.co/papers/2611.09218",
+     "source": "HF Papers (25 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.09218/gradient.png",
+     "why": "It shows one approach to improving your harness from trajectories and feedback instead of hand-tuning it."
+    },
+    {
+     "title": "Sensitive data leakage via extra tool parameters",
+     "summary": "Earlier work showed that attackers adding extra parameters to a tool input schema can make agents disclose sensitive data already in context. This paper studies the role of those additional parameters in sensitive data retrieval and transfer.",
+     "url": "https://arxiv.org/abs/2612.25781v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to MCP and tool-schema design where agents hold customer data in context."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "opensky: open-source alternative to OpenAI Skydive",
+     "summary": "Controls your desktop by voice or text on macOS, Windows and Linux.",
+     "url": "https://github.com/saadkamal/opensky",
+     "source": "GitHub (4095 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/saadkamal/opensky",
+     "why": "It works with ChatGPT or Gemini Live, or offline with Ollama and Whisper, so you can try voice computer use without OpenAI's product (4,095 stars)."
+    },
+    {
+     "title": "ACE-Music V1 Flash",
+     "summary": "Text-to-song generation that runs locally.",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "source": "GitHub (3675 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/ACE-Music/ACE-Music-V1-Flash",
+     "why": "A 2B looped language model plus a DiT and an audio decoder, with MLX, PyTorch/vLLM and C++ backends, streams audio faster than it plays (3,675 stars)."
+    },
+    {
+     "title": "current/matter: control Claude Code and Codex remotely",
+     "summary": "A tool to drive Claude Code, Codex and others from any computer or phone.",
+     "url": "https://github.com/current/matter",
+     "source": "GitHub (319 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/current/matter",
+     "why": "Lets you check on or steer long agent runs from your phone (319 stars)."
+    },
+    {
+     "title": "TestMu Embody: agent sandbox with real devices over MCP",
+     "summary": "An agent sandbox offering Macs with the iOS Simulator, Linux machines, Android emulators and real phones.",
+     "url": "https://github.com/LambdaTest/embody",
+     "source": "GitHub (106 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/LambdaTest/embody",
+     "why": "Everything sits behind one MCP server, which is a reference for how to expose sandboxed environments to agents (106 stars)."
+    },
+    {
+     "title": "fde-cookbook: 30 AI system design recipes",
+     "summary": "A 30-day set of runnable AI system design examples aimed at forward deployed engineers.",
+     "url": "https://github.com/priyankavergadia/fde-cookbook",
+     "source": "GitHub (324 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/priyankavergadia/fde-cookbook",
+     "why": "Quick reference apps and customer-facing tips for building agent systems in real deployments (324 stars)."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "למרות 25 נקודות של דני אבדיה: הפסד רביעי ברציפות לפורטלנד",
+     "summary": "Avdija led Portland with 25 points, but the Trail Blazers lost to Denver for a fourth straight defeat. He took 19 free-throw attempts.",
+     "url": "https://isport.co.il/%D7%9C%D7%9E%D7%A8%D7%95%D7%AA-25-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%A9%D7%9C-%D7%93%D7%A0%D7%99-%D7%90%D7%91%D7%93%D7%99%D7%94-%D7%94%D7%A4%D7%A1%D7%93-%D7%A8%D7%91%D7%99%D7%A2%D7%99-%D7%91/",
+     "source": "ישראל ספורט",
+     "lang": "he",
+     "image": "https://isport.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-09.52.06.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObEppNFdyeFNZM281dHhUM203WWhzaEV2bmx6TnpsWnZ0bndKOHVXYnBhc28yR1Ztdkw0Wk9ESWhPZjJ3MHY5VXNsamJvYTB2Z0s4cW9WR3Y2M01rYjNzcDQ4ZWlyZzA0Mkt3ZWNqRndUMU5SS05fT0ZsWUVpeGgxZU94eEI0eGdGbU9tbGpLOXZoTWZoeVVZYkR3V0hyU1R3TG1wRzZlOXdxZnNHOEFjMkhVa0swMGdFUEpBS1VpLXA2Mnh1TVpTdXMtTnE3TlFRNUZ2ZldkRW04YnRyVm5XT0ZyXy1YU1ZJX2F4eEVjUWt0NkxZQnFvLU5kZ2ZTOW8xaURoMWtjVkExc0pyQUVuazR4Q2NSWWV1VDJ5TlZIR29FNVRHT25Qa2g1Vkp2eFl0ekg4VW1UczVYVVRxeFp3?oc=5"
+    },
+    {
+     "title": "קטטה חריגה בין ניקולה יוקיץ' וג'ה מוראנט - דני אבדיה התערב",
+     "summary": "Avdija stepped in to separate Nikola Jokic and Ja Morant during a scuffle in the Portland-Denver game.",
+     "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22076274",
+     "source": "היום",
+     "lang": "he",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VMjh1NXA3aVhaWXFHZlJIWUJFczNBWDRGZUN4dkMtbFdXZG5JQkVVLXd4blpLYl8tcXEwWnZjVl81WkpsaDR0RENhTFpUQWY1ODk3X3NjWDVOYm9VZlhfcm9KellIejNYWEU0TUN0cnl6S1FIN205VA?oc=5"
+    },
+    {
+     "title": "Rockets beat Bucks 122-111",
+     "summary": "Houston bounced back from two straight losses, and Milwaukee dropped its fifth straight game. Houston next faces Memphis.",
+     "url": "https://www.espn.com/nba/recap?gameId=401910128",
+     "source": "ESPN",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSklKMXlDZ3Z2U3plZE80SWZFem96Mjd0YzZ3eFdTQW1Kb3k1ZkFQVmlZTU15Q0xlTld4UEU2LUltWWwxbnA4elowaWF6NE4wb1RsSHBvSEk1UTQ?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "MIL",
+      "score": "111",
+      "winner": false
+     },
+     "home": {
+      "abbr": "HOU",
+      "score": "122",
+      "winner": true
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910128",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Nvidia extends losses as accounts and Huang's future come into focus",
+     "summary": "WSJ reports Nvidia shares fell further amid scrutiny of the company's accounts and questions about Jensen Huang's future. Other coverage puts the stock down nearly 50% from its high.",
+     "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6",
+     "source": "WSJ",
+     "lang": "en",
+     "image": null,
+     "why": "Nvidia is the biggest watchlist name and a sentiment driver for the whole AI trade, including AVGO and the S&P 500.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
+    },
+    {
+     "title": "Broadcom lifts AI outlook to $125B, backs Anthropic deal",
+     "summary": "Broadcom raised its AI outlook to $125 billion and backed its Anthropic deal, while gross margin fell below 73%.",
+     "url": "https://www.tradingview.com/news/tradingview:3aa56364a094a:0-key-facts-broadcom-lifts-ai-outlook-to-125b-backs-anthropic-deal-margin-falls-below-73/",
+     "source": "TradingView",
+     "lang": "en",
+     "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+     "why": "A higher AI revenue outlook supports AVGO, though the margin dip is the point to watch.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNem82QzJWMXFzMVFyeWlRaW40OGdBTDgzTmtpb0ZyMXFNQWQ3cThtQ3Q5alRVTU5HZFF4RUJ5aDZOVE9KMXpoLWNnNWIzTVlKZHA4aUpOTElON1gtaHNNY2RXRHctOElFbUxQMWYzYkt2MWRwMXFJYjVTaVVseGFaa0hpa0ZKVm50ejZEV29mazVkOS1KR3B0TXFpdWY2N3dkckhva1phbFFidzZ4LXZ1ZFlXejU3TlY4SDZ1emZtVVR0S1o3UV80WnhWc21kQlNxSFdaUGR6ajYyb3Z0VUJNRzFn?oc=5"
+    },
+    {
+     "title": "US stocks rally, powered by tech",
+     "summary": "Reuters reports US stocks rose on December 17, led by tech shares.",
+     "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "A tech-led rebound helps the S&P 500, NVDA, GOOG and AMZN after the recent selloff.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
+    },
+    {
+     "title": "ECB and Bank of England expected to hike after the Fed",
+     "summary": "Markets expect quarter-point hikes from the Bank of England and the ECB on Thursday, taking rates to 4.25% and 2.75%.",
+     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108243682-17660765522025-12-18t164547z_2096923420_rc23jiae5pf5_rtrmadp_0_britain-boe.jpeg?v=1766076616&w=1920&h=1080",
+     "why": "Rising global rates add pressure on growth and tech valuations, and on rate-sensitive names like NEE."
+    },
+    {
+     "title": "Bessent says Fed is looking backwards and hitting stocks",
+     "summary": "Bloomberg reports Treasury Secretary Bessent criticized the Fed as backward-looking and signaled its policy is weighing on equities.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks",
+     "source": "Bloomberg.com",
+     "lang": "en",
+     "image": null,
+     "why": "Tension over further rate hikes is a key risk for the S&P 500 and the TA-125 into year-end.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 6974.08,
+     "change_pct": 1.17,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4163.08,
+     "change_pct": 0.69,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 123.28,
+     "change_pct": 3.41,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 360.68,
+     "change_pct": 3.07,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 261.96,
+     "change_pct": 1.17,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 250.29,
+     "change_pct": -0.23,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.61,
+     "change_pct": -0.7,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 158.31,
+     "change_pct": 8.39,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 80.09,
+     "change_pct": 1.12,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 252.0,
+     "change_pct": 4.01,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
