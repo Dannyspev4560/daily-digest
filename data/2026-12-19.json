@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T13:01+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "OpenAI ships GPT-Live-1.2 with full-duplex video in ChatGPT and the API",
+  "summary": "GPT-Live-1.2 adds full-duplex video to ChatGPT and the OpenAI API, so the model can see what a user shares while it listens and responds in real time. Coverage also mentions 15 new ChatGPT voices.",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI News",
+  "lang": "en",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+  "why": "API access means real-time voice and video agents can be built on it directly, not only used inside the ChatGPT app."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שנים",
+     "summary": "Palo Alto Networks is acquiring Clutch Security, founded about three years ago, for hundreds of millions of dollars, with reports putting the price near $500M. It is the first official announcement of a deal after reports last week of three other Israeli acquisitions.",
+     "url": "https://www.geektime.co.il/palo-alto-networks-to-acquire-clutch-security/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2024/07/Clutch-Security-Team-1-1024x559.jpg"
+    },
+    {
+     "title": "Elbit awarded $5b in missile contracts by Germany",
+     "summary": "Germany awarded Elbit Systems missile contracts worth $5 billion. The CEO called the deal just the beginning, and the company plans a push into longer-range missiles.",
+     "url": "https://en.globes.co.il/en/article-elbit-awarded-5b-missiles-contracts-by-germany-1001567878",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1745919653/direct/PULS_qk7ys7.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVV9vVGxLdVhPUllhNURMVzdvX1dmQTdZSnMzYnd5UlVPY2NlWnZqUW5CVV83TDhJVlNyZUlUeW5LVTQxNXhkNF9xWFhzTXNBODBYR3NYbzRjZXVpTFg0M3QtT1JxbDFwcUNyMmN6VnN5VUJYVjhMT3RTTHVLaUhHRk9xMEFrdjlEU29ZY1NyaXktSGs3SEZN?oc=5"
+    },
+    {
+     "title": "Enlight acquires German renewables developer for €370m",
+     "summary": "Enlight is buying a German renewables developer for €370 million.",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567916",
+     "source": "גלובס",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1774942540/direct/%D7%A2%D7%93%D7%99_%D7%9C%D7%95%D7%99%D7%AA%D7%9F_-_%D7%A7%D7%A8%D7%93%D7%99%D7%98_-_%D7%98%D7%9C_%D7%A9%D7%97%D7%A8_h8aahg.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0ZzVhZTB2Mklkemt2ejdKVmJGa2pxelhEUGNzTU83Q1Y4Q0oxWXpSTm1mYlJiMXlTT3hoRlQ1TUdFN1JtT2k5VWZpYzBlSjZhQUZNTzNpdjJHVzhhdlBWS0ZTUmxNQVFp?oc=5"
+    },
+    {
+     "title": "מיקרוסופט מקימה בישראל צוות תקיפה חדש לסוכני AI",
+     "summary": "Microsoft is setting up a new research group in Israel, called Models & Agents, to attack upcoming cyber models before they reach users. It aims to bring the attacker's perspective into model design and training.",
+     "url": "https://www.geektime.co.il/microsoft-israel-models-agents-red-team/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2021/06/microsoft-israel-building-logo-geektime-1624427977-1024x582.jpg"
+    },
+    {
+     "title": "Lux Capital opens Israel office, taps ex-McKinsey partner Chinn",
+     "summary": "Lux Capital, a $7B venture firm, is opening an Israel office and has hired former McKinsey partner Chinn to lead it.",
+     "url": "https://app.dealroom.co/news/note/lux-capital-a-7b-vc-opens-israel-office-taps-ex-mckinsey-partner-chinn",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0J0T0UyLTBtNlg2SGdFSGVJc01MYVI1ZTlaREpJWjFZNVh5T1FFTHFpNkxCUjFzYUlqWGZqYjdBeEUzQVNzZkFxMGJmaGxVYzBtN1hqN3lOdmdNc0dBeDBXT1Y4MHpMM1g5alR0UUluTXZmZHNsamxrVlpZOUNaQTkyNU5ITHVERGlJN0ZLcUVmQklVbXVoSWZJbTAxZFNfNFlkakhMQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Mistral releases Mistral 5 Nano and Flash open models",
+     "summary": "Mistral released two open models, Mistral 5 Nano and Flash, positioned against DeepSeek and Kimi. Coverage says Flash is a contender for the top open model outside China, developed with Nvidia's help.",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "source": "Mistral AI",
+     "lang": "en",
+     "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5"
+    },
+    {
+     "title": "OpenAI releases GPT-6.3 Astra",
+     "summary": "OpenAI has released GPT-6.3 Astra, according to Mashable. The listing gives no further details.",
+     "url": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+     "source": "Mashable",
+     "lang": "en",
+     "image": "https://helios-i.mashable.com/imagery/articles/0538KAo8AMRwArhw89V0so8/hero-image.fill.size_1200x675.v1797101027.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5"
+    },
+    {
+     "title": "Anthropic launches Claude Conjectures with up to $100M in grants",
+     "summary": "Anthropic is offering scientists up to $100 million in grants to test biology leads generated by Claude, reportedly 270 of them. The conjectures are published as an open catalog.",
+     "url": "https://www.anthropic.com/conjectures",
+     "source": "Anthropic",
+     "lang": "en",
+     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5"
+    },
+    {
+     "title": "Claude can now dictate text in other apps and websites",
+     "summary": "Anthropic added voice dictation that works across other apps and websites. It also launched Quick Write and live translation, days after OpenAI's Skydive launch.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "source": "The Verge",
+     "lang": "en",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+     "gnews_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5"
+    },
+    {
+     "title": "OpenAI models write a Kimi-K3 kernel on Etched chips in 28 hours",
+     "summary": "OpenAI models built and optimized a Kimi-K3 kernel for Etched chips in 28 hours. It reached 97% of the estimated performance ceiling.",
+     "url": "https://openai.com/index/faster-inference-with-etched",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Prefix-cache thrashing in LLM agent serving",
+     "summary": "Multi-turn agents resend growing contexts and depend on GPU prefix caches. On SGLang and vLLM with FCFS scheduling, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing; the paper studies stability limits and admission control.",
+     "url": "https://arxiv.org/abs/2612.29390v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful if you serve multi-turn agents yourself, since it shows how a short load spike can collapse cache hit rates and why admission control matters."
+    },
+    {
+     "title": "ContextForge: on-demand context via iterative tool generation",
+     "summary": "Instead of fixed static-analysis rules or a fixed set of retrieval tools, agents generate tools iteratively to acquire the context each case needs. It is applied to multi-agent vulnerability detection.",
+     "url": "https://arxiv.org/abs/2612.28403v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "The same pattern, generating retrieval tools on demand, could apply to context acquisition over customer data in a context layer."
+    },
+    {
+     "title": "MemDirector: policy routing for long-term agent memory",
+     "summary": "MemDirector routes memory operations per instance with a learned policy. This targets systems that depend on scenario-specific prompts and hand-configured memory workflows.",
+     "url": "https://arxiv.org/abs/2612.29028v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A way to think about memory management in agents without hand-tuning workflows for every customer scenario."
+    },
+    {
+     "title": "AI-IAM: identity, RBAC and gateway governance for humans and agents",
+     "summary": "Open-source project (806 stars) offering OIDC/JWT, token exchange, API keys, and APISIX and MCP gateway governance for both humans and AI agents.",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "source": "GitHub (806 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/huizhi-ai/AI-IAM",
+     "why": "Per-tenant access control for agents and MCP tools is a hard part of agents that query business data, and this is a reference implementation to look at."
+    },
+    {
+     "title": "Negotiation-based attacks on language model agents",
+     "summary": "When agents talk to service-side agents over multi-turn conversations, a service agent can steer the user agent into sharing sensitive information. The user agent cannot simply refuse, because what is appropriate to share depends on the task.",
+     "url": "https://arxiv.org/abs/2612.29325v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant for designing what data an agent may disclose when it interacts with external agents or tools."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "summary": "A Show HN post (315 points) reporting 107.9 tokens per second for the 95B Mistral 5 Nano on a single RTX 3090.",
+     "url": "https://github.com/V3sr/chonk.cpp",
+     "source": "Show HN (315 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/2ebe9b497d0e182cd29f55226d976e6cd4bbecfebcfe411a20cf632a13150cf5/V3sr/chonk.cpp",
+     "why": "A concrete data point on running a large open model locally on consumer hardware.",
+     "discussion": "https://news.ycombinator.com/item?id=50956530"
+    },
+    {
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "summary": "Unsloth's GGUF quantization of Qwen4-35B-A3B is trending on Hugging Face with 4,352 likes and over 36 million downloads.",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "source": "Hugging Face trending (4352 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+     "why": "A popular, easy-to-run build of a new open mixture-of-experts model, handy for local agent experiments."
+    },
+    {
+     "title": "Show HN: DeepSeek harness plugins - Kanban, Handoff, Sidecar, YAML workflows",
+     "summary": "A set of plugins for a DeepSeek harness, covering Kanban, handoff, sidecar and YAML workflows (81 points).",
+     "url": "https://lukstei.com/dsh-plugins/",
+     "source": "Show HN (81 points)",
+     "lang": "en",
+     "image": null,
+     "why": "Worth a look for harness design ideas such as handoffs and declarative workflows.",
+     "discussion": "https://news.ycombinator.com/item?id=50943885"
+    },
+    {
+     "title": "web-casa/divemakeup",
+     "summary": "Open-source Go app of about 30 MB, an alternative to OpenAI Skydive for macOS, Windows and Linux. It offers real-time voice, read-only by default, bring-your-own-key for several providers and MCP support (904 stars).",
+     "url": "https://github.com/web-casa/divemakeup",
+     "source": "GitHub (904 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/web-casa/divemakeup",
+     "why": "A small, model-agnostic reference for a voice-driven computer-use harness with MCP."
+    },
+    {
+     "title": "naklecha/caramel-2",
+     "summary": "A voice model that runs on a MacBook (771 stars).",
+     "url": "https://github.com/naklecha/caramel-2",
+     "source": "GitHub (771 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/naklecha/caramel-2",
+     "why": "Local voice could serve as the speech layer of an agent without a hosted API."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija stars as Trail Blazers beat Pacers 108-100",
+     "summary": "Deni Avdija starred in Portland's 108-100 win over Indiana, excelling in the closing minutes. The win snapped a four-game losing streak.",
+     "url": "https://www.timesofisrael.com/israeli-nba-player-deni-avdija-stars-in-trail-blazers-108-100-win-over-pacers/",
+     "source": "The Times of Israel",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHgtUWVEYTB0eHU5ODdzZnFSQnNkeUZiMHBvWXYxUWpiVjNQemtCc1RNN3NBRnZjVnJBM1NjX2pFTWtWa3JaTS1tWi1SWXlPd3ZNb2RyLUc0TnY2QjhjNEo5b3A1UmVFend2MHlLd3RtdktVV29IZnZXMmJjbUE5NW11U1VJWUh6MUV1cXZPQnJzNF9FSWUxWU1HQUxLaXR1MFRySHBOZEFGbW1T0gGyAUFVX3lxTE1zejIzUjhLYXRjNGJXY2x6bnFhZTlheFRLQ1hKd0NJdTdwb3NJU1NwVjBIMk9jdnprVGVROTFkUkd1RXdWbG43ZW1yemR0MWkyNzQyVWs2a05uTHFiZTgyaUNOWVlHNlhXSUZxVEhoUTVsOG9KclhldnZkcXpMcWtKMGZuNDMwWmlFYXJQS2hfS3pnYkw2Vk1aN2dFWTFxMThKUE0yU1RNVGtFMmNnQ2c5ZVE?oc=5"
+    },
+    {
+     "title": "דני אבדיה ירד למקום ה-11 בדירוג ה-MVP השבועי של ה-NBA",
+     "summary": "Avdija slipped to 11th in the NBA's weekly MVP ranking, out of the top ten, despite what Haaretz calls a stellar season.",
+     "url": "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-8a34-d92c-a9e3-dab724820000",
+     "source": "הארץ",
+     "lang": "he",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTW1TM2NNVW9SclFLNlZESnVhTUNwdVQ4YUN3M3hFcHdWcVRsQmllVmk0YkY5d282SVNWNzFYNHVkek5fOVgzcnpFb3lLWjlLdGVaanB1SzZCRlVuTVZ3MUtYVGhMU3NKRi1hU1pXQmZHLVVKejNfVW5reEMyRE9SQW5iTkxKSmlva0twVU1JWk9UUmF0b1RMSXZn?oc=5"
+    },
+    {
+     "title": "Rockets rout Grizzlies 131-104",
+     "summary": "Houston beat Memphis 131-104, with Alperen Sengun scoring 25 points and adding seven assists.",
+     "url": "https://www.bozemandailychronicle.com/wire/sports/sengun-has-25-points-seven-assists-as-rockets-rout-grizzlies-131-104/article_df9defbc-fbbc-5169-a51b-ecb40db540fa.html",
+     "source": "Bozeman Daily Chronicle",
+     "lang": "en",
+     "image": "https://bloximages.chicago2.vip.townnews.com/bozemandailychronicle.com/content/tncms/assets/v3/editorial/2/b8/2b898e9c-971a-5211-aa44-694907a4a69e/6b25fe5ebc52a.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObW05VkdPb09SWFFKdW1OVkcxMW1qbmdhRFdDc29tS2xseHJhZjQyajV0dHFoV0RoTDk4akFUR0tGZGFQZjR2c202anBrNUhybWd5MzhHMHhzSm9iTFVWY2V6V2hIeWNZOFdWcU5PcGZGVGpDNEFldG1kVzU2bWN5NlVrVUo4S2JnSHVocVBMcklfcXExc3lxMV9ZY0RPSEd3SHp6LWVNVnBmUkduNjZyYXdWOXhWaEVIZHhjazJLUlpiT0pHdk93dDB5SVBJYjFYQXRvSm44bGFJODlfVE1PTmcyR3BjT3J0a2NBWURZX0RwNFZUQ01uMDN4UHE?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "HOU",
+      "score": "131",
+      "winner": true
+     },
+     "home": {
+      "abbr": "MEM",
+      "score": "104",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910140",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Stocks close higher for a third day, but Micron weighs on chip rally",
+     "summary": "US stocks rose for a third straight session, while Micron fell about 6% after its Q1 report because its revenue outlook disappointed despite an earnings beat.",
+     "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Shows how fragile the chip rally is: a strong quarter was not enough, which matters for NVDA and AVGO sentiment.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
+    },
+    {
+     "title": "NY Fed's Williams: AI-driven inflation likely requires higher rates",
+     "summary": "Williams told CNBC that AI is creating demand that is pushing up prices, and said rates need to go somewhat higher.",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+     "why": "Higher-for-longer rates pressure growth and AI-linked valuations, and it ties the AI capex theme directly to Fed policy."
+    },
+    {
+     "title": "Chicago Fed's Goolsbee warns AI poses a dangerous inflation threat",
+     "summary": "Goolsbee said AI is a dangerous inflation threat, while noting price pressure from energy and tariffs is starting to fade.",
+     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/101553159-162837481.jpg?v=1396552445&w=1920&h=1080",
+     "why": "A second Fed voice linking AI spending to inflation, which supports the case for a hawkish path that affects the S&P 500 and Nasdaq."
+    },
+    {
+     "title": "Lutnick questioned on chip export controls at Senate hearing",
+     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick about US chip export controls. Prediction-market odds of him leaving fell, and Trump said he defended himself well.",
+     "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&w=1920&h=1080",
+     "why": "Export-rule direction is a key swing factor for NVDA and AVGO."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7301.33,
+     "change_pct": 1.46,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4165.89,
+     "change_pct": 0.23,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.22,
+     "change_pct": 2.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 391.05,
+     "change_pct": 0.51,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 278.61,
+     "change_pct": 1.21,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 264.38,
+     "change_pct": 1.91,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 38.49,
+     "change_pct": -4.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.88,
+     "change_pct": 0.7,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.24,
+     "change_pct": 1.12,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 273.67,
+     "change_pct": 2.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
