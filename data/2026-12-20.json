@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T13:12+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic expands safeguards on use of Claude in AI research",
+  "summary": "Anthropic published new safeguards for AI research use of Claude. Press reports say the upcoming Claude release restricts pre-training research, and a Hacker News thread (1,502 points) says Opus 5.5 refuses 'biology-adjacent' code.",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "lang": "en",
+  "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "why": "Behavior changes in the model you build agents on can break workflows, so test your prompts and evals against Opus 5.5 refusals.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks confirms Clutch Security acquisition",
+     "summary": "Palo Alto confirmed the deal after reports of roughly $500 million in talks. Clutch is to be integrated into Prisma AIRS for non-human identity management of AI agents.",
+     "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+     "source": "SecurityWeek",
+     "lang": "en",
+     "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmp0UWJ3TXR2R1lyeEV3aW83TUlsOFVzcVkxTmRSUXJLOTNuaTRiMFp5NXFZdnZpWGd2U2tweXF1VFBocmhmWC1WcFFhX1ZnRHJ4X25FUTZKa3lReVRnck5ra0U1NGhIdmNfTFRiMHVRS3BMS3VOemJ5OV9SdWFIMzdqd2FEbjNEdEJWTURoblNIZVZwUW1icGphNkdQYlBLUThiNHVvQTAyRHpT0gGyAUFVX3lxTE5CeS1mbHlDQ1FRVnk4cjlLS0pieEFLdHJLbzQyLUszMk1Bekd1bkFZVzM2T1RGZWw1UjJnT2NnSmRRMDRZZjJQeWFLRkVfb0FuWFhmUXZIWFRsRk9OdjFZSnZlOC1DM2ZDNXRZSFBjNllDcEJqYWRzcXlwTVBIeTZXUkdnUTBuWVZzWmlrZHNidFBKcV8xR2VLeTQtZF9XOXZtbF96T0dEcnllaVZtSXpXYmc?oc=5"
+    },
+    {
+     "title": "Cyera reaches $20B valuation after back-to-back $1B rounds",
+     "summary": "The Israeli data security company hit a $20 billion valuation after two consecutive $1 billion rounds. Founder Yotam Segev became a billionaire.",
+     "url": "https://app.dealroom.co/news/note/cyera-hits-20bn-after-back-to-back-1bn-rounds-as-doug-leone-calls-the-race-to-a-100bn-cyber-platform",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUU1yLXdQTi1HZ0tvWWh0M2VaTTdmNTRHR1lkYWlOYlBQWnhhTWFERVRIRVpCRk5xbG1Yb0VPVmlFYlZnRkpqa0E3SGZEU0Ywd0xocVFaTkctY2hhQUhHem9aSmw1akNuOUdkSVE3X2JtTU1EaU5aR2VDRnk4LV9wbHNvOTZncG9pVHFRSF9rdEI3MTljNFBTQnRQZXVNRlpuWFpyTVNBYy1oM1pmUmxfaGFBbW52YlhzX0ZkaFo4MFRxNGFqdERTeGh4WndCQUU?oc=5"
+    },
+    {
+     "title": "Cognition prepares Israeli expansion",
+     "summary": "Cognition, valued at $78 billion, plans to build a local team of up to eight people in Israel.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hyyj7r4117g",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/19/S1TE4r411Xl/S1TE4r411Xl_57_0_697_392_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbkZDWWVlbzFvQ1Z6cUJNRzBZdWtjd2Rkd3FoWkpScERZUWE5N0Zpa2R6cWxHV0JrREhyWkQzZUZIOGRNT1JTaERGWWd5RVB6ZFh6UG9QM3RidmVJYk5QekE5dG5HUEE1clE?oc=5"
+    },
+    {
+     "title": "Nvidia and Sheba to build AI health research center in Sderot",
+     "summary": "Nvidia and Sheba Medical Center plan a major AI-driven health research center in Sderot.",
+     "url": "https://www.calcalistech.com/ctechnews/article/3uev3yg8z",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/09/06/BJCXyXouMx/BJCXyXouMx_0_0_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10cDZSYW1ZYVlsT182a2M2eWpaZjI1UkJfeGdBZmlSRkcwT2g0d3o1SndQOTVZVU03bUxpQm9PN3pFUWZvaFNUSDkxSE5MRm1NbEE1UTZyMVdad3loLTQzYWwzblRzRU0?oc=5"
+    },
+    {
+     "title": "Qualcomm layoffs reach Alphawave",
+     "summary": "Qualcomm's global layoffs extend to the acquired Alphawave, with cuts expected to affect about 5% of its workforce.",
+     "url": "https://www.calcalistech.com/ctechnews/article/tkq7g3za8",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/11/23/S1569t9OK/S1569t9OK_0_61_594_335_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VEU5SEVVNk9xc1M4eGJjbFdKa1NfazUwTXFvN1hGM1hqalkwaHd0UGtZYkYzbmttR1NUTXZsRE8welBuNVhuVVdXU212VXFLYmg3Um5EbEhneV84SjBRSmpEVzdGU28?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Mistral 5 Flash tops open models built outside China",
+     "summary": "Mistral 5 Flash scores 40 on the Artificial Analysis Intelligence Index, making it the top open model built outside China. Tom's Hardware notes Nvidia's help with the release.",
+     "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+     "source": "The Decoder",
+     "lang": "en",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHF1VXZvR1BBbGo4U21qNjJNQXVqNVhuR3pFcDRRTVdDdkVUM0pSMnJubXNWTHBxRnNtdDhxQ3JMWU5jYlphb0FpaHQ1Y1dfOGZHZGZROXR3SnVIVk5yUjUxcjNMWmxndWZ5Z1g4NXFSaFhEM0dSdUpyRXlnYUU5QmE3bFI3dDRNUGs1S044UlhXMUJIRHRqeWFmRTBjQ1EwU0ZkWDNUNFAtRUFFbXBEUnVKWEcyXzJkc05hVTllRmpRZzg?oc=5"
+    },
+    {
+     "title": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+     "summary": "The model brings native full-duplex live video and screen sharing to ChatGPT Voice and is also available in the API.",
+     "url": "https://aiweekly.co/alerts/openai-launches-gpt-live-12-with-native-full-duplex-video-in-chatgpt-and-api",
+     "source": "AI Weekly",
+     "lang": "en",
+     "image": "https://aiweekly.co/sites/default/files/og-cards/alert-28404-74b12e38c7.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFdrYVVYVmNNNXROQlZjbUVhRXNRTmdGSnlrUExlVFpXWFozc2pPekVJdFBnSDZkMkJPdUpCVUZtdTFiR1Y5VXdUb2tnQUFsTS0za2VvXzgtRDFHRHB3RnJxbVZwOGczS1l6ZlVFM3I5UnlOMUtySUdlNnZvelFoTU9DdFJydzNGMEszS3Bibk1qc2ZsX0o5VHlCclo2TDJrWUFJcUFR?oc=5"
+    },
+    {
+     "title": "OpenAI launches Skydive: ChatGPT controls computers via live video",
+     "summary": "Skydive lets ChatGPT operate a computer through live video. It launched on Mac and then on Windows a few days later.",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "source": "The Decoder",
+     "lang": "en",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5"
+    },
+    {
+     "title": "Anthropic releases Claude Opus 5.5",
+     "summary": "Opus 5.5 reportedly matches Claude Fable 5.1 while costing 40% less.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-drops-claude-opus-5-5-new-ai-model-matches-claude-fable-5-1-while-costing-40-percent-less/cZMPULHRB7X",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Anthropic_ec1c7b5ee9.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUFNXMXo5UlhZemlIUlVpVFdxamhWMURNcVZ2cXdvRzJXQ1ZycUQtcjItTlY5MFhCTFctR0dXV0cxdlp6dnlDWVBneWx0d1U3RHk4VHBwc3VXSjg3TnlyMTdwQy1vaVpmZ2lmOXBLMk1hVWxDeGk4T2prbUNVeEVvSGlvazdrUzhaMlFJa01TZldPTmVjOFpWWGhhTXMxQjFkbzNXQWZDU3h2cnZVcU9ueVVCQ3hNeWIxWnJ2Sm5KNXhrWEoxYXlqeHB4dmVzT01RVG9HUVBJQWRSRGFvSEd3Q0tVYnM3MDN3Ykp2MjBhaXc2eVlXYmc?oc=5"
+    },
+    {
+     "title": "Meta's Muse Glimmer 1.5 leads open-weight models in its class",
+     "summary": "Wccftech reports Muse Glimmer 1.5 passes Alibaba's Qwen 4 as the most intelligent open-weight model in its class and runs on a single gaming GPU.",
+     "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+     "source": "Wccftech",
+     "lang": "en",
+     "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Glimmer-Feature.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Self-improving search agents via policy-guided task synthesis",
+     "summary": "The paper (12 upvotes) trains search agents on tasks synthesized at the edge of their current ability. This avoids the cost of repeated searches over questions that are no longer challenging.",
+     "url": "https://huggingface.co/papers/2612.28290",
+     "source": "HF Papers (12 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28290/gradient.png",
+     "why": "A pattern for generating harder evals and training tasks for agents that search across multiple data sources."
+    },
+    {
+     "title": "Vector search isn't enough once AI agents take action",
+     "summary": "A podcast episode (Ep. 1054, Ajay Nair) argues that vector search alone falls short when agents act rather than only retrieve.",
+     "url": "https://finance.biggo.com/podcast/4daead6381cb1018",
+     "source": "finance.biggo.com",
+     "lang": "en",
+     "image": "https://img.youtube.com/vi/bqGK3vaXZ-Y/hqdefault.jpg",
+     "why": "Relevant to deciding how much structured retrieval and state your agents need beyond embeddings.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14YXBaSG1DdVVKbHExVlVGRVJ2TXBQamlyTXJ2OTlhM1hVQUlSZmhPMU0xOGl5UWVhZE5MN2o2UThfZXdvYWx4aWxUYXBtN0xsS3RyYVE1eWFlWVhTbDYw?oc=5"
+    },
+    {
+     "title": "Anthropic token guidance favors instruction files under 200 lines",
+     "summary": "Anthropic's token guidance recommends keeping agent instruction files under 200 lines.",
+     "url": "https://bitcoinfoundation.org/news/ai/anthropic-token-guidance-favors-instruction-files-under-200-lines/",
+     "source": "Bitcoin Foundation",
+     "lang": "en",
+     "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/anthropic-token-guidance-favors-instruction-files-under-200-lines.webp",
+     "why": "A concrete size budget to apply when designing context and instruction files in your harness.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXNXTzA5NndwT0tHVlNpN0kyZTZib0dDY0dnTmNhTTNmS2J0SFNkd1RVZEFaR2RsMnJ0ZHZScVU2LTBiYTJrZEFMMWtzSjlZcU5mcW9JV0tDM1IzM25DczZBbGRXNHFIakhaNmFnbmlEeVQwcGZEM2dJSnh5bEpTWmU3eWstN2VWSHZFcm9SVFNUMUpab1AyYVItRkRsc2U5OTd2U01Bcw?oc=5"
+    },
+    {
+     "title": "Agentic data engineering: how agents build, govern and repair pipelines",
+     "summary": "Snowflake describes how AI agents build, govern and repair data pipelines.",
+     "url": "https://www.snowflake.com/en/data-engineering/agentic/",
+     "source": "Snowflake",
+     "lang": "en",
+     "image": null,
+     "why": "Shows how a vendor frames governance and self-repair loops, which may carry over to your data-ingestion agents.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5"
+    },
+    {
+     "title": "FEAL: the first exam for agentic laboratories",
+     "summary": "The benchmark (52 upvotes) tests whether lab agents recognize failed measurements. For example, an agent counting cells might report zero from a blank microscope image without noticing.",
+     "url": "https://huggingface.co/papers/2612.25628",
+     "source": "HF Papers (52 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25628/gradient.png",
+     "why": "Gives an eval template for checking that agents catch bad tool outputs instead of reporting them as answers."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "freefall: open-source voice and screen agent for macOS",
+     "summary": "An open-source alternative to OpenAI Skydive with 34,932 stars. It works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "source": "GitHub (34932 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+     "why": "A fast-rising reference implementation of a voice plus screen computer-use loop that you can read and adapt."
+    },
+    {
+     "title": "Lightricks LTX-2.5 image-to-video model",
+     "summary": "Trending on Hugging Face with 16,415 likes and 3.4 million downloads.",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "source": "Hugging Face trending (16415 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Lightricks/LTX-2.5.png",
+     "why": "The most popular open image-to-video model today, if you need video generation locally."
+    },
+    {
+     "title": "Qwen4-35B-A3B GGUF quantization (GSQ-RCO)",
+     "summary": "A quantized Qwen4 35B mixture-of-experts model with 2,519 likes and 6.2 million downloads.",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "source": "Hugging Face trending (2519 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+     "why": "A small-active-parameter model (3B) that fits local runs for agent prototyping."
+    },
+    {
+     "title": "Mistral NemoChonk-Nano-95B-A7B preview",
+     "summary": "A Mistral image-text-to-text preview model with 1,843 likes and about 20,000 downloads.",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "source": "Hugging Face trending (1843 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+     "why": "A new open Mistral model with 7B active parameters to try for local multimodal work."
+    },
+    {
+     "title": "DeepSeek V4.1 Flash 1214 GGUF (Unsloth)",
+     "summary": "A GGUF build of DeepSeek V4.1 Flash with 511 likes and 1.6 million downloads.",
+     "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+     "source": "Hugging Face trending (511 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/DeepSeek-V4.1-Flash-1214-GGUF.png",
+     "why": "A ready-to-run quantized build for testing DeepSeek's latest Flash model locally."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "כמעט טריפל דאבל לאבדיה, פורטלנד ניצחה את שארלוט בהארכה",
+     "summary": "Portland beat Charlotte 119-108 in overtime. Avdija finished with 16 points, 12 rebounds and 9 assists on a poor shooting night, and Ja Morant scored 31.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/s1o00ic4b7x",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rkP009REZQe/rkP009REZQe_336_0_2207_1242_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5la2pycFFQajE0cGE4cmMxX1REMlFwRUNveG4wcS1WZU1keUd5OEtUa29CUmY5WWZXTl9tazZPbnNHeFVkb25mVVRSR0Fod3p3aTVSQWFkQ0xJWEJXX0daV2tlc2FhRVotQzhfZks1XzFkUQ?oc=5"
+    },
+    {
+     "title": "Deni Avdija slips to 11th in NBA MVP rankings",
+     "summary": "Haaretz reports Avdija dropped to 11th in the MVP rankings despite a strong season.",
+     "url": "https://www.haaretz.com/sports/2026-12-19/ty-article/.premium/deni-avdija-slips-to-11th-in-nba-mvp-rankings-despite-stellar-season/000001a2-8bf5-ddcb-adb3-ebf5d8060000",
+     "source": "Haaretz",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEl6Y1g5R200TGg5ZDNzai1UZnlLQXdVSVJSR2JtQzl5RlVoVjA3eTRUa2V6SFRNSzFoS0xuU0dGaVBnYi0td0RnYnZuWVRfTTFkSTk0TzRqSUlRN0ducU5fV0ZlZXJRbi1aa3RBWGdWLTNXUUpNbWNOcC1hVDd1eURsY3Z2X1VFenhyWjJ5SkQySGJGQ3ZWZklJTGJJWkFRQ3hEcWZPWnBiWE5ibzA4MEcwR3I1M2FWTFV2N2ItekVJRnE1MmNHUkd1a1Z1UXR5cFMyQjNkbWs5VS1WV1pfSS0zQXBaM19yNVRwRDV0eGxrM05oQ0NzU2I2MA?oc=5"
+    },
+    {
+     "title": "Rockets getting trade calls about Reed Sheppard",
+     "summary": "Houston is reportedly receiving calls about Reed Sheppard, but a major move is considered unlikely.",
+     "url": "https://www.newsbreak.com/fastbreak-journal-393541360/5080322934938-houston-rockets-reportedly-getting-trade-calls-about-reed-sheppard-but-major-move-unlikely",
+     "source": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "image": "https://img.particlenews.com/img/id/2uKMIM_1IG2Z3TK00",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOalFPTXZNa2M5eHBzWTh4dTFpdUUyTHN0bEFwdXk0cTdqa1VENkFYZk5zcnQ4YkdDR0VfZEJpTFpDemp0TXNudGNHcTlQNUJlVVFla3Q3VnlHT0xOWVV6WklRMjhrTUttT21RMnJjOE93ZnUyZjFscGhlU0oxZ09fOFN3NHd6dUU1VkRpODBYM2ZzSmdtX2lYRVd3MUI4ZmVPbU5Ldm1nN2d5d2pNZHU0c0M5NzBWc0NfZkp2OGlyeGF5QUJDLVVCSzZ1cHpCYWxmMVF0eHo0TF9qZFIxbVBnTFBrUk1UaW5sQ0lQcV9Icw?oc=5"
+    },
+    {
+     "title": "Marcus Smart scores 22 off the bench for Rockets",
+     "summary": "Coach Ime Udoka credited Smart's confidence and aggressiveness after his 22-point night against Memphis.",
+     "url": "https://www.newsbreak.com/fastbreak-journal-393541360/5080295245105-houston-rockets-coach-ime-udoka-credits-marcus-smart-s-confidence-aggressiveness-after-22-point-night-off-the-bench",
+     "source": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "image": "https://img.particlenews.com/img/id/3KaTXz_1IG0oJxA00",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaXJwb1YwM1ZEdlZIb0FlREY1NXdlbnlJMGJSTFVNZUpROWhlNy14MzVINHBOallJUXViZDRfdmVXQWlTUWk3QzJqdlhmUFZYdDF1bThOU3lFOG9mVDAtUGlsZ3prLXJwZ2R0dlUwMVRUUWNuMmxIRzIyN0s1UktHa3Y1d3ZHam1GLUlXRHRHeHdSekZmSTZsaVBNT3AtRzZ6SEQ0Q0dTNDFZZUx4MzZCTnQtVWhLUTIySElGV2xoRlhmNjNWQmtLRlA2aTd0azhBWWFkckJldXMxR2ZYOHFRSTh2TkJEbEY2QjhWVGRJUEpqMGJ6QlJYNm90TnVtLXlmR1dsaUgyNlNLRDVnZWluag?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "Final/OT",
+     "final": true,
+     "away": {
+      "abbr": "POR",
+      "score": "119",
+      "winner": true
+     },
+     "home": {
+      "abbr": "CHA",
+      "score": "108",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910145",
+     "player_line": {
+      "name": "Deni Avdija",
+      "min": "40",
+      "pts": "16",
+      "reb": "12",
+      "ast": "9",
+      "fg": "5-17",
+      "3pt": "2-9",
+      "pm": "+13"
+     }
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Nasdaq slips as Micron forecast disappoints and Fed flags AI inflation",
+     "summary": "Chip stocks fell after Micron's outlook overshadowed its first-quarter beat. The Fed also warned about AI-related inflation.",
+     "url": "https://invezz.com/news/2026/12/18/nasdaq-slips-as-micron-forecast-disappoints-and-fed-warns-on-ai-inflation/",
+     "source": "Invezz",
+     "lang": "en",
+     "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/A-7-1.png",
+     "why": "Memory-cycle worries can weigh on NVDA and AVGO even with strong AI demand, and Micron expects DRAM supply to stay tight into 2027.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDZEbFduRWgyUXk3UDctZzlfbE9rMlZQaUJjM3lOazM0YVoyVzN4UXY5RWVBNWgzeTlVbjdaWVVzY01WQVRCYVpqVXpmRXcxTGd2eUhtZmw1Mkk1NEFOdExMaU5vMGRrU3o4b3g3LUh3dmdDR2ZRQTVoUllKS0ZiRUgxQzgwR2RNbFNwS09tWEhFbjg3d2FLbmhNQzNrY0pweUZrR2V3eDBkUXlnMmc?oc=5"
+    },
+    {
+     "title": "NY Fed's Williams: rates need to go 'somewhat higher'",
+     "summary": "Williams said this as stocks extended their rally. The Fed delivered its second rate hike of 2026 this week.",
+     "url": "https://ceoeconomy.com/article/ny-feds-williams-says-rates-need-to-go-somewhat-higher-as-stocks-exten",
+     "source": "CEO Economy",
+     "lang": "en",
+     "image": "https://ceoeconomy.com/og-default.png",
+     "why": "A rising-rate path pressures long-duration tech valuations and the S&P 500 multiple.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3FjM05YdklhbFpXWVJHd3Y3TGhHMmVDMHN0Ul9lR1Jjb2gzMS01aS1xelBwcVgyemw1cUNEQTBwS2RZaF9YbFpMRzUzZEI5WFFZLS1ub3RSUnpZZkZJOGxqR3RsM1kwRF9qM2lFNEpIZUgzaHhreF9KNzhMMFkwT095TW80NmZ2UlV0SXVBdDU3SVN0YUxuY2Ftb3k2Tk92cUhz?oc=5"
+    },
+    {
+     "title": "Bank of America: semiconductors 'decelerating, not declining'",
+     "summary": "BofA sees chip stocks slowing rather than falling, names five picks for 2027 and cuts its Nvidia price target.",
+     "url": "https://finance.biggo.com/news/2471025b-a8d1-4d1b-b8c2-e2563dfd8a12",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/jlujzTBWBMs_JfkfpVCvd0oYc3M01I37bDvqGq2QLA8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzI0NzEwMjViLWE4ZDEtNGQxYi1iOGMyLWUyNTYzZGZkOGExMl8xNzk3NjQ2MzU3X2RlZmF1bHQuanBn.jpg",
+     "why": "Suggests slower but intact AI chip growth, which affects the NVDA and AVGO outlook.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMlZSM0tDRE0xOHloWEN3SzVUNkF1M3VxXzJiZ2xrZmNYb1hMZnREVVZub1lyczl1aFlpVkJxRmtpS3ZSNXAwTVR4Y2UxVjUwWVFkQTZoa21YY0ppVVdUX0hIbHpjczViWW9ZQktHLXVjNlAwNmc?oc=5"
+    },
+    {
+     "title": "JPMorgan picks Broadcom and Texas Instruments as top chip stocks for 2027",
+     "summary": "JPMorgan named Broadcom and Texas Instruments its top semiconductor stocks for 2027.",
+     "url": "https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm",
+     "source": "Seeking Alpha",
+     "lang": "en",
+     "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/494985115/image_494985115.jpg?io=getty-c-og",
+     "why": "Broadcom is on the watchlist and gets a sell-side vote of confidence.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5"
+    },
+    {
+     "title": "Wall Street week ahead: inflation data in holiday-shortened week",
+     "summary": "Investors await PCE inflation data in the holiday-shortened week and hope for a year-end rally.",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+     "source": "The Economic Times",
+     "lang": "en",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-117810,resizemode-75,msid-136868072/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally.jpg",
+     "why": "A hot PCE print would reinforce the rate-hike path and test the recent market rebound.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVZ0U1pJMjhmNWdTY0xDVzRsSU5SQUpMTGNyMVZMVXZBUlRMbGhobWlCbTVLYS1YUDJqWEhOVXF3MW9UM3lNZjE3bkpoVC1XTWVMZFZXaGRiZTJSbGt6b1g3V29QUXFwSUdUUHBWRkRxS2o4RFlidXJWRVFzRkFXdkQtYzE4VkU1dnl6N29GM2dXT3R3eHlIcjZIY2dycmVNUEs5WW9fc3JkWEplZTk3QkEtTFFmN2tBb0NiZGNUZi14WmNOZmxHYlYzYlZkRjJIQ3I5Tm5JNnVDQi1rSkJaVEk0cnlsX3hGLXFBRnRja2JHTjdvbnFGOGFNNlNOZENnekFOUXdmS3FIZjNLTmfSAZMCQVVfeXFMT0ZwWTFGVUI5Z2FlZU9ab3R2QmxSM2kzb0lJQzFsQVVoeWV1LTFwY0RPU1NLRGNmN2NCdTdlNjE0UE4weURGNWVtVThaUEdRNnVmaUVLTV9IY0Q1NWMxQzZleVpFLXVSOUU0UWNKNHVwNW05MmxPMU9ReFF2R1hkQ1M5MmRDT3dHV3FGX0F3MGpmcG1pLW82NDNfaWE0VFNETUFrYjB0TmVJR3BMcG5jMldRbWR4NG82SWVGaW1oWHlOSnVtRGlCd25xb19iSnBoQ20zWVVtWGV1M1M1dFd0RGctYVVDUkplNm45LXVJeE1xTVF0ZUJEcXpIeUxFamR3LXV1ckJDWkZWMXhQcjVOVlhmX0k?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7301.33,
+     "change_pct": 1.46,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4165.89,
+     "change_pct": 0.23,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.22,
+     "change_pct": 2.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 391.05,
+     "change_pct": 0.51,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 278.61,
+     "change_pct": 1.21,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 264.38,
+     "change_pct": 1.91,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 38.49,
+     "change_pct": -4.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.88,
+     "change_pct": 0.7,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.24,
+     "change_pct": 1.12,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 273.67,
+     "change_pct": 2.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
