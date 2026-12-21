@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T15:34+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic adds safeguards on using Claude for AI research",
+  "summary": "Anthropic is tightening how Claude can be used in AI research, including a reported restriction on its role in training large language models. Coverage points to a backlash from researchers, and a Hacker News post titled \"Goodbye, Anthropic\" passed 1,500 points.",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHNWYXJhR3EwaXhxSWQwRmdaZkJHclE2cGZVLUIwbXpnRGsyU0JDT1VOWkhYVnlULUFCX0FOMVZHdk91NFFHODVnYkRqd2FrM2g0V3hteDVYMDRnVnJxd0xBRTBETkpjLXlKT1BOYTI1ci05elhzYU5IWmY2UW1HYkx5QzZWS28zdVFxOWJYOGtfalpNNHBB?oc=5",
+  "source": "Seeking Alpha",
+  "lang": "en",
+  "image": null,
+  "why": "If your harness depends on Claude, check how the new usage terms apply to any model-training or eval-generation work."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks to acquire Clutch Security for $500 million",
+     "summary": "Palo Alto Networks is buying Clutch Security, which manages non-human identity for AI agents, in a deal reported at $500 million. It will be integrated into Prisma AIRS.",
+     "url": "https://news.lavx.hu/article/palo-alto-networks-to-acquire-clutch-security-in-500-million-deal",
+     "source": "news.lavx.hu",
+     "lang": "en",
+     "image": "https://news.lavx.hu/api/media/file/palo-alto-networks-to-acquire-clutch-security-in-500-million-deal_gen_1797750942471-1200x630.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1JtWlhwWFBfajVzY1VhSFkyTVlYZnBYVTZuMVBETzdJWEh4LWxiSExMNGZtQ2UzN3VZeFN3WWtjalJ4ck1JVExmVkx5QV9QX0o2RGs2T3pjd0ZLY0x1OURMRzI2YjNhc0xMdDdyVDlnTkxxd0lXeHJibzhBRmtvN214d3IyVXFnRTI0Uk9oeE1WdUd5cHc3cVp3?oc=5"
+    },
+    {
+     "title": "Israeli tech M&A crossed $35 billion in 2026",
+     "summary": "CTech reviews the biggest Israeli tech acquisitions of 2026, with total deal value above $35 billion.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hkh11cuibql",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/01/SJxYzKu3yXl/SJxYzKu3yXl_0_41_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nVF9kaXIwOGRZeXFDSmtpZXdKVktveFVmUFFEMjNfM2poU3N4dDRkUXdpSWRmaGFXWTJsQWFzVU5BS3ljbmVTeXR2NGlwNXFwVF9jOFppQTRQeVhBNVVXWTB3SFNGZC1LX2c?oc=5"
+    },
+    {
+     "title": "Cato Networks targets up to $9 billion valuation in 2027 IPO",
+     "summary": "Cato Networks is aiming for a valuation of up to $9 billion in an IPO planned for 2027.",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRk1MSXhmUC0xeFgyZ2lPNWFQamlETlBSRndnaHFUNDctOUxlbU9NLUxiWWRLV3l0RXBVeTBScUlYTjFyb0JaOUxBazZrVVRtQ1BHRWhqVmZ1M1FReDk3eWoyN19YUFk?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Hackers claim breach of Vast Data, leak of hundreds of thousands of records",
+     "summary": "Hackers say they breached Israeli AI company Vast Data and leaked hundreds of thousands of records. The claim has not been confirmed in the report.",
+     "url": "https://www.calcalistech.com/ctechnews/article/ozrcmahci",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/11/19/ry6Rc8jlZl/ry6Rc8jlZl_0_125_1200_676_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SzI3aEJZQ0N5Ui1lRVN2azV4QlpHbTdkRlVxUVFVU0lvYzl5eGFweThIY3M0WDlFN0FYaFVYWFBwbHc2Q192NHRSM1UtRS00UmM3a01RQkxBZE5FRmFybUF2ZWcwM0E?oc=5"
+    },
+    {
+     "title": "Harel moves to acquire fintech Cover for up to NIS 600 million",
+     "summary": "Insurer Harel is moving to acquire the fintech company Cover in a deal valued at up to NIS 600 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/4g9spy0ek",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/03/30/rJeYE9bXZ2/rJeYE9bXZ2_0_0_2000_1333_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQ1hsT3FZeHVTVGY1UHNuVkpnemU0UndEdlE4UmF3aEtvTllRTXVkVjhXOUw5RXpnMjgxcTBxZjgxRWQtX3YtS001ME5FV05aSDFBOGFSdjZEaEZyRmg5SEJCZUUxSjQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "DeepSeek V4.1 Flash logs 110 trillion tokens in first week on OpenRouter",
+     "summary": "DeepSeek's V4.1 Flash topped OpenRouter's weekly chart with 110 trillion tokens in its first week. Other reports say three DeepSeek versions took the top three spots.",
+     "url": "https://pandaily.com/deepseek-v4-1-flash-1214-openrouter-first-week-110-trillion-tokens",
+     "source": "Pandaily",
+     "lang": "en",
+     "image": "https://cms-image.pandaily.com/1/hero2_deepseek_openrouter_usage_bcb808c91c.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaENleVlqaUVMQUxWSlZQbGlSbkgyUldaSkxwTDhKZzQ0NFRNNi0tWGdaSFotSlRtbVR3TXJSQTJvT25hVUNvVWpWOHExel8xNWtwbWZ2U2wzV09KTG9kRVc4SGN2TGRiaTQyN0xOV082b3dFbFBGU3lwbEZhTTdUSTNmX2tQdTRPRFVkNG5SR2Q?oc=5"
+    },
+    {
+     "title": "OpenAI launches GPT-Live-1.2 with full-duplex video for ChatGPT Voice",
+     "summary": "OpenAI released GPT-Live-1.2, which adds full-duplex live video to ChatGPT Voice.",
+     "url": "https://www.technology.org/2026/12/21/openai-gpt-live-1-2-full-duplex-video-chatgpt-voice/",
+     "source": "Technology Org",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2lDMjBleENmMEczZ3JTVURka2Q4VUVrT0lxTnE3Q1ZHUktBWDg1NnRTY3JaTVhaMW43YTcwWmExRG11ekdRektjVmEyNFoySkp3SkR3RzF5eXVVdFJmYjNJc2YxczhpT210VTktSmpIclZiTDJXR0ZfZ2tvT2Q2dDBWS0hGakNsX3lnOUlZNVoza1Ey?oc=5"
+    },
+    {
+     "title": "Mistral 5 Flash Preview tops non-Chinese open models, with licence limit",
+     "summary": "Mistral 5 Flash Preview is reported as the top non-Chinese open model. Firms with more than $1B in revenue must buy a licence.",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPczNjOS1vbXJ5Y21GdkU2V1FzMEd4d3Z4bkpjUW52Yy1HN2F4ekpuSGp0Nm1KN3dDR2dOOEdqUktNVldDRnRBYjluMTYyVjQ5bDRfSHFmV3pXSHU5UlF2SlZkYVJPQmZPOFJmeEZjeG1JaW9ZMklKYzh1cUJFOFBacjNwSGpyTmVKY2JYWVFEbFNPQlRUbmtRaFhrSWxHb29qRUlPcFRGOHFtcXNrZ1BxcWcyNEdNTG9CUnB1Nl93RkxZS1BYczEwYXJucHFmcmtaeGtWQVI2d2ZZTDZDUm9qTQ?oc=5",
+     "source": "Tech Times",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Anthropic adds Quick Write voice input and Claude voice in 50 languages",
+     "summary": "Anthropic launched Quick Write voice input on desktop and expanded Claude voice conversations to 50 languages.",
+     "url": "https://finance.biggo.com/news/a742ae89-9ffe-424b-808a-855036338411",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/NVR_7HQmxU9TZOcJMqkI1pPuP2MqzbVCXl-OAhRzf2k/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2E3NDJhZTg5LTlmZmUtNDI0Yi04MDhhLTg1NTAzNjMzODQxMV8xNzk3NTQwMDYyX2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mN0hORjV0aC0xdjRfNGMzSnFwc2pvVDlLNWNkcTEzVE1VT3ZmRG85ZUJjeldiRlFjdUtSdHdMZ2ZQdjZIc0xQbEE0aDRlME1ocnhxaGo5MlVHMTk4Mm95Sk9ocXRpTlQ1U3BLYmc0TjBqVk9vVUE?oc=5"
+    },
+    {
+     "title": "Anthropic launches Claude Conjectures with $100 million in grants",
+     "summary": "Anthropic announced Claude Conjectures, a program with $100 million in grants for AI-driven scientific discovery.",
+     "url": "https://oncodaily.com/ai/claude-anthropic-656707",
+     "source": "Oncodaily",
+     "lang": "en",
+     "image": "https://oncodaily.com/pub/uploads/2026/12/Oncodaily-2-SatenxEro-2026-12-19T213007.361.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "vHarness: formally verifying agent harnesses with a microkernel design",
+     "summary": "A paper proposes a microkernel architecture to formally verify agent harnesses. It targets bugs such as mis-paired tool results that burn tokens, and tool calls that still modify files after the user cancels.",
+     "url": "https://huggingface.co/papers/2612.20556",
+     "source": "HF Papers (9 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20556/gradient.png",
+     "why": "Gives a concrete list of async-safety failure modes to test for in your own agent harness."
+    },
+    {
+     "title": "Versioned memory for advertiser support assistant",
+     "summary": "A deployed long-term memory system separates additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query using an old account ID still finds the right campaign.",
+     "url": "https://huggingface.co/papers/2612.30884",
+     "source": "HF Papers (1 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30884/gradient.png",
+     "why": "A practical pattern for agent memory over entity data that changes, such as renamed or replaced customer records."
+    },
+    {
+     "title": "TwinEnv-Bench: testing agents beyond uniform sandboxes",
+     "summary": "A counterfactual benchmark of 93 scripting, systems and data-engineering tasks, each paired across baseline and altered host environments, to test whether agents adapt to heterogeneous hosts.",
+     "url": "https://huggingface.co/papers/2612.28863",
+     "source": "HF Papers (33 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28863/gradient.png",
+     "why": "Useful for designing evals that check whether data agents survive messy customer environments rather than clean containers."
+    },
+    {
+     "title": "TurboReflect: cheaper agentic reflection",
+     "summary": "Agentic reflection chains generation, feedback and refinement over a shared context, and inference engines redundantly prefill that context for each stage. TurboReflect optimizes the infrastructure to remove that redundancy.",
+     "url": "https://huggingface.co/papers/2612.27680",
+     "source": "HF Papers (1 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27680/gradient.png",
+     "why": "Relevant if your agents use self-critique loops and you want to cut their inference cost."
+    },
+    {
+     "title": "Prime Intellect releases INTELLECT-4, a 284B open-weight agent model",
+     "summary": "Prime Intellect released INTELLECT-4, an open-weight agent model with 284B parameters.",
+     "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+     "source": "MarkTechPost",
+     "lang": "en",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-4-scaled.png",
+     "why": "A possible self-hostable backbone to compare against closed models in agent evals.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUFyeVFsV0NrWkRKN3JsTkt1YktUclgyNkVITHRLcFNDT0xPZGtaYURfLXNtZy03QkVsTHAzaHpNamhfMkc1SHY3Rjl2anNtQXZld3NibGRlLWNNc2k5NHF0THpaSmVTdV91MENhTFY4UmNKTkJDR1hZNXVPNmM4RVN30gGCAUFVX3lxTFBVQXJ5UWxXQ2taREo3cmxOS3ViS1RyWDI2RUhMdEtwU0NPTE9ka1phRF8tc21nLTdCRWxMcDNoek1qaF8yRzVIdjdGOXZqc21BdmV3c2JsZGUtY01zaTk0cXRMelpKZVN1X3UwQ2FMVjhSY0pOQkNHWFk1dU82YzhFU3c?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "anthropics/rattle",
+     "summary": "An Anthropic repository with about 28,000 stars. Another repo describes building a native binary with no dependencies in \"Anthropic's Rattle\".",
+     "url": "https://github.com/anthropics/rattle",
+     "source": "GitHub (28141 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/anthropics/rattle",
+     "why": "Very high traction and from Anthropic itself, so worth a look to see what it is and whether it fits your tooling."
+    },
+    {
+     "title": "icode-dive: open-source voice-first computer-use harness",
+     "summary": "A local-first harness that adds agent voice to Claude Code, Codex, Gemini CLI, Cursor, Copilot and others, positioned as an open alternative to OpenAI Skydive. It has about 576 stars.",
+     "url": "https://github.com/icodehq/icode-dive",
+     "source": "GitHub (576 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/icodehq/icode-dive",
+     "why": "A single voice layer across many coding agents, handy to try if you switch between them."
+    },
+    {
+     "title": "current/matter: control Claude Code and Codex from any device",
+     "summary": "A tool for controlling Claude Code, Codex and other coding agents from any computer or phone. It has about 333 stars.",
+     "url": "https://github.com/current/matter",
+     "source": "GitHub (333 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/current/matter",
+     "why": "Lets you steer long-running agent sessions from your phone."
+    },
+    {
+     "title": "Muse-Glimmer-1.5-30B from Meta, trending on Hugging Face",
+     "summary": "A 30B image-text-to-text model with about 1,200 likes and 24,000 downloads. A GGUF build from Unsloth has 1.5 million downloads.",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "source": "Hugging Face trending (1213 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+     "why": "A trending multimodal open model with ready quantized builds for local testing."
+    },
+    {
+     "title": "Nvidia Nemotron-Labs-Cascade-3-30B-A3B",
+     "summary": "A 30B text-generation model with 3B active parameters, with about 600 likes on Hugging Face.",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "source": "Hugging Face trending (597 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
+     "why": "A small-active-parameter model that is cheap to serve, worth benchmarking for agent workloads."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija posts 16/12/9 in Portland's overtime win over Charlotte",
+     "summary": "Deni Avdija had 16 points, 12 rebounds and 9 assists as the Trail Blazers beat the Hornets in overtime, just short of a triple-double.",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/deni-avdija-got-himself-16-12-9-in-win-over-cha",
+     "source": "NBC Sports",
+     "lang": "en",
+     "image": "https://nbcsports.brightspotcdn.com/dims4/default/2ed6cd9/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F9a%2Faefb429d4f70823e95d5f1a058ee%2Fdeni-avdija-800-1080-7e77363c954adb7f.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQlljZkZwVkxxSkpaM3UwSEhMRzJFN1I1QlNUc0FLa2xRWmpwbndmQTNvcmNsN0w2NWdjMTUxUmRON19Lekp6ODlJdDdTak1Lck12bmEzTVVQOHJvdGxIc2pVVFd1eUZTcUQxakNEN2J0a2gya3VBRldwZGlZU1dRaUxtM1FOSGdRTGxIMk9vc2QwR2VDUUFwREZCcW4zVEZ1ZlI5Z1ZtSkx3dERCa253WGc3OGtVZw?oc=5"
+    },
+    {
+     "title": "From rock bottom to a late turnaround: Avdija lifts Portland",
+     "summary": "The Jerusalem Post says Avdija helped Portland recover after a poor stretch.",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCRWRQLWVSVjdTVHoxaTRjQS1GOGNpdWxxdjVUbzZpNWNPc2FIV1lYdXRmeEJSQ0ZSdmVNOG9iaVd0elJKa2diTlNGYlJVWW8tb0dzNjNB?oc=5",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "\"לא משנה מה איזה טרייד פורטלנד תעשה – דני אבדיה לא יהיה חלק ממנו\"",
+     "summary": "Sport1 reports that whatever trade Portland makes, Avdija will not be part of it.",
+     "url": "https://sport1.maariv.co.il/world-basketball/nba/article/2027964/",
+     "source": "ספורט 1",
+     "lang": "he",
+     "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1297646",
+     "gnews_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ETENIX0RMY05oS1JqVVZtTW83TDNwQS1HMFF6VC1nTS1xUmpkZkRSbDl4bXYyMGVOcFQwdjdWUDdpNndzbW84dzVkeGFrWXZNSjJSSlkzWmtpN21FNWRTZkxxMWR2ckdfOEVtS0t4MTRYTDg?oc=5"
+    },
+    {
+     "title": "Raptors 108-106 Rockets",
+     "summary": "Houston lost a close game in Toronto, and the Rockets committed 19 turnovers.",
+     "url": "https://www.espn.com/nba/recap?gameId=401910150",
+     "source": "ESPN",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04M0Z1VHlPTjVNVGNqZTZHbkdpcl9QdmFLaDVqZ0ZDZVhOQ1V0YzVJRHlJRzI0X1NBWHA5UE5VUnJrVlRZMGtRN1pqcEZHNUt1VjFzVGloOWc3V28?oc=5"
+    },
+    {
+     "title": "Jabari Smith Jr. leaves Rockets game early with injury",
+     "summary": "Rockets forward Jabari Smith Jr. left the game against the Raptors early with an injury.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/jabari-smith-injury-22590648.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkNiaWh1UEtvUThNOVhpYWdydHBELXUtTTk0V0IxbjZDeEdzbzFERVhrRkNkaUJQRGNBei1vWGZfUko2cXdvdW14NDUwaXluZDdZXzk1WFJqeUgzalQ5d2JEYzduSEUwTFgzWndnNjFDQ1B3NkFybHRxYjRmZXlrNVYxN0ZEWHpQMkVXR3lWcjNNZw?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "12/21 - 7:30 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "POR",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "BKN",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910162",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Nvidia rises after Senate passes chip export curbs",
+     "summary": "Barron's reports Nvidia shares rose after the Senate passed chip export curbs. A separate report says the stock added $700 billion in market value in six days.",
+     "url": "https://www.barrons.com/articles/nvidia-stock-price-chip-exports-congress-7a4ad169",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Export rules and the AI-capex narrative are the main drivers for NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
+    },
+    {
+     "title": "Fed has raised rates twice and sees two more hikes",
+     "summary": "The Fed has raised rates twice despite the expectation that Kevin Warsh would cut them, and it projects two more hikes. Another report says markets price an 83% chance of a January hike.",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9370160/president-trump-picked-kevin-warsh-to-cut-interest-rates-instead-the-fed-has-raised-them-twice-and-sees-2-more-hikes-coming/",
+     "source": "The Globe and Mail",
+     "lang": "en",
+     "image": null,
+     "why": "Higher-for-longer rates pressure long-duration tech and rate-sensitive names such as NEE, while the dollar is at a 21-month high.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQV2VSVU5Fc2lrdllTNkxwa2ZPU3RBVG94ckI0WU1XU0FNWi1WR2ZhUU9CVGR0ekE3eXJjQXVjRXp2VzgyMU5HT19qUkdmcTkyeHFXWFR6SUdkUkdyXzhiUlg2X2dFVEUyVEUzekYzZWdGLS1pVl9OdkoyZnZRVUdEWTZoaUszTEwzN3psc05UY1FFczE2OWxHVlNiRy1jeTNtbFI0ck5vTVluYWFSNERhSUJVTkxVYkhVYXF3Y0ZBak1FOEYxTTdoSS0xX0VlY1FUYWFFcjhBSVBSWjE0aU9FZG5VYUdkM1JjMDJ1aUNXU2J4MnZWY2xlS1R3NGk2OGppMDctTXpuR1N1S21IT0QxbWZyUUVyUHpfZDN2TGVWeFVYbTd6cmRsaW01Z2NkTl93Wmc?oc=5"
+    },
+    {
+     "title": "Week ahead: PCE inflation test follows the stock market rebound",
+     "summary": "The holiday week centers on PCE inflation and GDP data after a rebound in US stocks.",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+     "source": "FXEmpire",
+     "lang": "en",
+     "image": null,
+     "why": "A hot PCE print would raise hike odds and could cap the S&P 500 and Nasdaq rally into year-end."
+    },
+    {
+     "title": "Stocks post gains as investors weigh AI and inflation risks",
+     "summary": "Reuters reports US stocks closed higher as investors balanced AI worries against inflation and rate risks.",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Shows the AI trade is rebounding but remains sensitive to rates, which matters for NVDA, AVGO and GOOG."
+    },
+    {
+     "title": "Micron tempers AI rally as dip-buyers return to S&P 500",
+     "summary": "Dip-buyers returned to the S&P 500, but Micron's results tempered the AI rally. Separately, Sandisk fell on a weak NAND outlook.",
+     "url": "https://www.forex.com/en/news-and-analysis/sandp-500-forecast-dip-buyers-return-but-micron-tempers-ai-rally/",
+     "source": "Forex.com",
+     "lang": "en",
+     "image": null,
+     "why": "Memory softness is a caution for the semiconductor group even as Nvidia and Broadcom rally.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkVYMkZMcHhUVnBTV0lfTmVlRGJtc1FaY2pUQk5FaVNKcUVIZ19EbkM1a1hFbjNKN1EyRGFLaDFGNXpWSXNxc1QtU2pzOXowYjBuTzY2WXV3eks1RmRPNlZINDlEUHJIcUZobVZQTzNDWENMQm9VU0dINU1CZk9UakxWa3ptX2wyTUNwTndxbjV4ZDlMVC1pX3J6NUd4NEh3alF4UUlmZHJ0dWxz?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7301.33,
+     "change_pct": 1.46,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4141.23,
+     "change_pct": -0.59,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.22,
+     "change_pct": 2.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 391.05,
+     "change_pct": 0.51,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 278.61,
+     "change_pct": 1.21,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 264.38,
+     "change_pct": 1.91,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 38.49,
+     "change_pct": -4.28,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.88,
+     "change_pct": 0.7,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.24,
+     "change_pct": 1.12,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 273.67,
+     "change_pct": 2.1,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
