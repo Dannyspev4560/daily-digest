@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T14:42+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+  "summary": "Prices match the predecessors. Opus 5.6 scores 65 on the Artificial Analysis Intelligence Index, 3 points above the previous top model, Fable 5.2, at under half the cost per task. Coverage also cites improved computer use and spatial reasoning, plus a 2x usage limit for subscribers.",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source": "Anthropic",
+  "lang": "en",
+  "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+  "why": "These are the models your agents will likely run on. Computer use and cost per task are worth re-testing against your harness.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה",
+     "summary": "The National AI Directorate and the Accountant General signed a six-year agreement with cloud infrastructure company Nebius for AI compute. The deal is worth about NIS 2.59 billion, roughly NIS 430 million a year, and includes access to advanced Nvidia GPUs.",
+     "url": "https://www.geektime.co.il/israel-nebius-nvidia-ai-compute-deal/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2021/05/imgix-pgdaAwf6IJg-unsplash-1622391837-1024x685.jpg"
+    },
+    {
+     "title": "Antitrust pressure forces Meta to unblock rival AI assistant Instinct on WhatsApp Israel",
+     "summary": "After an Israeli court ordered Meta to allow competing AI agents on WhatsApp, Meta is restoring access for Instinct, at least for now. Meta had first attacked the ruling and delayed restoring access.",
+     "url": "https://www.geektime.co.il/antitrust-pressure-forces-meta-to-unblock-rival-ai-assistant-instinct-on-whatsapp-israel/",
+     "source": "גיקטיים",
+     "lang": "en",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/brett-jordan-dMUeHGE8Dio-unsplash-1024x768.jpg"
+    },
+    {
+     "title": "2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה",
+     "summary": "Per Geektime data, Israeli tech raised $15.5 billion in 2026 and minted 8 new unicorns, with one company raising large amounts every quarter. The piece also notes less encouraging figures beneath the headline numbers.",
+     "url": "https://www.geektime.co.il/israeli-startup-ecosystem-funding-roundup-2026/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2024/12/ericsultan_0293-Edits1.jpg"
+    },
+    {
+     "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
+     "summary": "Cyber company Island, an early player in secure browsers, is giving employees a regular annual route to cash out holdings, worth about $100 million, without waiting for an exit or IPO.",
+     "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-23-at-09.51.30-1024x683.jpeg"
+    },
+    {
+     "title": "Target Global in talks to sell $400-500 million stake in Rapyd",
+     "summary": "Investor Target Global is reportedly in talks to sell a stake in Israeli fintech Rapyd valued at $400-500 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/5d4ibroot",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2022/02/01/1167650/1167650_0_0_2500_1408_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DRFFTSHRTV0lCRHBpeGYyanZsa1RUMGZYWjJIc2l3anFvUjhSSldsX1V0NnFqMWFZZm8tcWRkTkFNQjVLYXlRM1N3eVI0LU5paGF3QXFDc0kyZFBVcGVCalUtNzctOTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "OpenAI launches Voyager program for early access to its top models",
+     "summary": "Voyager gives selected companies and researchers access to OpenAI's next major capabilities, including models not yet released publicly. Access is limited to select organizations.",
+     "url": "https://openai.com/index/voyager",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+    },
+    {
+     "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the underlying bugs",
+     "summary": "The model is released to select Daybreak Red customers. One report cites 82.7% on a Chrome exploit test.",
+     "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+     "source": "SiliconANGLE",
+     "lang": "en",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/gpt62cyber.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5"
+    },
+    {
+     "title": "DeepSeek V4.1-Flash can now operate a computer",
+     "summary": "DeepSeek's new V4.1-Flash model adds computer-use ability. SCMP separately describes it as an open-weight model that beats rivals, and a Hugging Face checkpoint is available.",
+     "url": "https://www.arageek.com/en/deepseeks-new-v4-1-flash-model-can-now-use-your-computer",
+     "source": "Arageek",
+     "lang": "en",
+     "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-14-1718-deepseek-v41-flash.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5"
+    },
+    {
+     "title": "Moonshot launches Kimi K3.2 Flash, its first small model for everyday work",
+     "summary": "Moonshot AI's new model targets high-volume business workloads with lower cost and faster responses. Bloomberg frames it as a challenge to DeepSeek.",
+     "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+     "source": "SiliconANGLE",
+     "lang": "en",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2024/10/Designer-4.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlc2WmdSSzlXY3Z1VFNZMlJSUnJTY1N0RGJBVGN6R2xIaFVYN0dyNkd3U3JhRW9pZ2ZLQkFpeTdHd3h0dmdET0xzNkVXSGEtdDdUU3pNNUVXdW9PcXZjX3VXTjQ0TE1BTE1ZdTBQNW1MeFR5Q1NmWUEwaUoyTWJKSUdkU0p5cW8xbzRkZ1daTWtJLUVGSDNCZ0hXVHdnUWVRRnhlanhXa3FiVlo1LUxNUGphYlFMcEZLQS1j?oc=5"
+    },
+    {
+     "title": "Google DeepMind assesses its built-in security oversight agent for AI agents",
+     "summary": "DeepMind published an early assessment of a security oversight agent that provides real-time monitoring of other AI agents.",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "source": "Google DeepMind News",
+     "lang": "en",
+     "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "BridgeSQL: execution-grounded data curation for text-to-SQL training",
+     "summary": "Existing synthesis pipelines produce rich schemas and candidate queries but lack informative populated databases, which the authors call the Synthesis-Execution Gap. BridgeSQL is a pipeline-agnostic method that curates training data using execution results.",
+     "url": "https://arxiv.org/abs/2612.36467v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It shows how to build text-to-SQL eval and training data that is checked by running queries against populated databases."
+    },
+    {
+     "title": "Context, Not Craft: situational context outweighs prompting techniques",
+     "summary": "A fully crossed experiment with three frontier LLMs compares situational information, prompting techniques and model choice on open-ended decision support. The title's finding is that context matters more than prompting technique.",
+     "url": "https://arxiv.org/abs/2612.36623v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "This is empirical support for putting engineering effort into the context layer rather than prompt tweaking."
+    },
+    {
+     "title": "Coding agents vs purpose-built agents: an empirical comparison",
+     "summary": "The paper asks whether general-purpose coding agents are now good enough to make bespoke, purpose-built agents obsolete. It introduces an AI-assisted procedure to compare the two.",
+     "url": "https://huggingface.co/papers/2612.33016",
+     "source": "HF Papers (2 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.33016/gradient.png",
+     "why": "It informs the build-versus-generalize decision when designing agent harnesses for data tasks."
+    },
+    {
+     "title": "Decentralized agent swarms: how do agents communicate and coordinate?",
+     "summary": "The study separates communication, workspace and integration mechanisms across swarms of up to eight coding agents, using two frontier models. It asks when swarms beat single agents.",
+     "url": "https://huggingface.co/papers/2612.31265",
+     "source": "HF Papers (8 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31265/gradient.png",
+     "why": "It gives data on multi-agent coordination design before you add parallel sub-agents to a harness."
+    },
+    {
+     "title": "AGENTGUARD: authenticated delegation and just-in-time policy for LLM agents",
+     "summary": "Agents currently act under bearer credentials that impersonate the user, with no agent identity or verifiable record of delegated authority. AgentGuard proposes authenticated delegation plus just-in-time policy synthesis for task-level authorization.",
+     "url": "https://arxiv.org/abs/2612.36688v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It is relevant to tool-access and permission design when agents query customer data on a user's behalf."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Paraph: self-hosted Google Docs-style collaboration for Markdown",
+     "summary": "A Show HN project (63 points) offering real-time-style collaborative editing of Markdown documents on your own server.",
+     "url": "https://github.com/mr-karan/paraph",
+     "source": "Show HN (63 points)",
+     "lang": "en",
+     "image": "https://repository-images.githubusercontent.com/1479438553/04bc1211-cb1a-41b3-9177-aeb11810c982",
+     "why": "It is a self-hostable shared editor for Markdown notes and docs that avoids a hosted suite.",
+     "discussion": "https://news.ycombinator.com/item?id=51010129"
+    },
+    {
+     "title": "agy-fast-rs: Rust MCP server for Google Antigravity",
+     "summary": "A pure-Rust MCP server and plugin that batches searches, edits and reads into fewer calls. The README claims outlines use 93% fewer tokens than raw file reads and warm searches run 20.7x faster.",
+     "url": "https://github.com/PyModel/agy-fast-rs",
+     "source": "GitHub (130 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/PyModel/agy-fast-rs",
+     "why": "It is a concrete example of cutting token use through batched MCP tool calls, though the figures are the author's own and traction is small (130 stars)."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Portland concerned after Avdija's worst game of the season",
+     "summary": "Deni Avdija had a poor outing in the Trail Blazers' loss to Brooklyn on Monday. CBS Sports and FantasyPros also described the game as inefficient.",
+     "url": "https://www.jpost.com/sports/article-919081",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751957",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14MS1nOXh1ZmRPMEptUTNSVm55TmxRYWZJR3djdjRCeG8yUUZKVTFkTFV1ajNzVnBjQ3NqT21oay1XbUFibkU5VmFrQVR1MWZEd2NpV2V3?oc=5"
+    },
+    {
+     "title": "ESPN ranks Deni Avdija among the NBA's most underpaid players",
+     "summary": "Despite the recent slump, ESPN's ranking puts Avdija among the league's most underpaid players. Hebrew coverage says he is worth about three times his salary.",
+     "url": "https://www.ynetnews.com/sport/article/rk11a11l00w7x",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/HJ6gBQMWXl/HJ6gBQMWXl_194_63_2456_1383_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BSTdNYlhwU3BVVVprTTVUVkQ2WmhVWXhxTXVZVW1zUFVzTkd4aExabzkwdDR5SDhMaHB3SnNvdENIdEFzcExLZVduNXU4WHRaVENFOUFvRlo1WXg3WVdGSnNB?oc=5"
+    },
+    {
+     "title": "Nike terminates Kevin Durant's lifetime deal",
+     "summary": "Houston Rockets forward Kevin Durant says he is shocked and saddened that Nike has ended his lifetime contract.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/nike-kevin-durant-partnership-ends-22592348.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTcyZHh5Y0lEUElkV01GVUxBQmpxVER5MzEtWHpGenhxYzBMZkduV29wZDVaQzJySVRiVzR4UHVWVS10RmRyN1o4TkEyLXRGUjh0cWJMZE9XeDVEcUZMMHJXQ0JJS2QtU3lNZW9TcHloeHRYWEluSEtXTmVxZHVNS0pqRE9tcFE1czBoQUpEREM3WG9uQ09EUFUxNWJfeDQzOXNwbnVn?oc=5"
+    },
+    {
+     "title": "Fred VanVleet's return from torn ACL to leading the Rockets as contenders",
+     "summary": "Houston Chronicle profiles VanVleet's comeback from a torn ACL as Houston plays Philadelphia on Tuesday.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/fred-vanvleet-rockets-acl-return-22591231.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVgyNzZMWHlFYmJwZzdBc2lGaXF3Z3ZodUJpX3ZkbHpoNW40RjFFSHh3Z1BVZzhJb1NQc1JOenJNR3NJNXdrRTFuZW1Cemo4Q1dITWxMbDNMRGpTeU5KSlNHeUtzSWpvajdUSWkyakNqa3BCcjlESmdfTlZZLXAxUG1SYjJINmk0bXRPMjNZbEE4TUZoZWhzb1lnVzZCVnNWU1NV?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "New US chip export controls and a credit downgrade hit Nvidia and semiconductors",
+     "summary": "The Nasdaq closed lower on Dec 22 after the US Congress passed chip export curbs, and S&P cut Nvidia's credit rating. Nvidia alone accounted for more than half of the S&P 500's loss that day, per 24/7 Wall St.",
+     "url": "https://www.barrons.com/articles/nvidia-stock-price-threats-1920a553",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Direct pressure on NVDA and AVGO sentiment, and on the S&P 500 given Nvidia's index weight. The size of any China revenue impact is still unclear.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5"
+    },
+    {
+     "title": "Market is pricing 4-5 Fed rate hikes, 100-125 bps",
+     "summary": "SMBC's Joe Lavorgna says markets price 4-5 rate hikes totaling 100-125 bps. Reuters reports gold at a near three-week low as rate-hike bets lift yields.",
+     "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna",
+     "source": "Seeking Alpha",
+     "lang": "en",
+     "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2149589805/image_2149589805.jpg?io=getty-c-og",
+     "why": "Higher-for-longer rates pressure long-duration tech and AI infrastructure valuations, while utilities such as NEE and CEG are sensitive to yields.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVhvRUtmQjVENmxkbmxfWW5MaHBfWE9tcVJWTmNVN0Y1aHR4YjJkTVVodUQ2aWFOYk5RWHlEUkpZRmdmVVdNZzRoaUNLdGZGWVVpYndPdkc5ZkNtUnBILTdlZ0hpLW93cTkwUXVBVU92YjZUOUNpVnFXQTZKYnp0NHlkUmxQVnYzN3doS1JHalRkV19LRGdLcXpWcHcta1JneVNiUGp5b1RHaDRFMFlRaU9ERVdqWEhqU3I2dklKWXR4ZjQ?oc=5"
+    },
+    {
+     "title": "BofA sees global semiconductor sales up 41% by 2027",
+     "summary": "BofA projects global chip sales growing 41% by 2027 and is bullish on five chip stocks, including Broadcom and Micron.",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262359205-bank-of-america-2027-broadcom-five-chip-picks-tradingkey",
+     "source": "TradingKey",
+     "lang": "en",
+     "image": "https://resource.tradingkey.com/uploads/20240719/32d06907362b4a1088e51353fb15ca10chip3_100.jpg",
+     "why": "A supportive demand outlook for AVGO and AI hardware that contrasts with near-term export-control and rate worries.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWI0RUMtby1EZTI0M0JVYnlWRTJNTkNlYUg2SkZ5MXR6bDNYOEsxelQ2SXg1b2lVRlo5eXN1YVNfVXdseXhlQjV6eVBWREdONjFmeERjMktBdlk0M1Y0WE9qWGdjamN5SUxITlhpMlpxeGJ6SWNKN0FKZTNkclhpcEstMUhsc05TeUh2Nng1S2RFdU91aDZjYmRaMWFvVTJicVNJTEZ1RWZYQUhWWTZfSWM2NjY2VTVObXlV?oc=5"
+    },
+    {
+     "title": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on it",
+     "summary": "CNBC reports Nvidia invested about $70 billion in AI companies in 2026, tying their growth more closely to the chipmaker.",
+     "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
+     "why": "It raises concentration and circularity risk in AI capex for NVDA and the hyperscalers on the watchlist, GOOG and AMZN.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7318.07,
+     "change_pct": 0.23,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4147.78,
+     "change_pct": 0.49,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 134.93,
+     "change_pct": -4.45,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 388.94,
+     "change_pct": -0.54,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 286.02,
+     "change_pct": 2.66,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 272.83,
+     "change_pct": 3.2,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 38.77,
+     "change_pct": 0.73,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 165.78,
+     "change_pct": -0.66,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.04,
+     "change_pct": 0.97,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 279.81,
+     "change_pct": 2.24,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
