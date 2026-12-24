@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T14:49+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+  "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with prices unchanged from the previous generation. Opus 5.6 is billed as an improvement over Opus 5.5, and the llm-anthropic client already supports both model ids.",
+  "url": "https://andro-news.com/en/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchanged-prices/",
+  "source": "Andro-News",
+  "lang": "en",
+  "image": null,
+  "why": "A new default model tier for agent work at no extra cost, so it is worth re-running your own evals on it.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1ZhSHN6VTdmcDRNdUJLbjV6Z29lRURBeW8zZW1uXzVJbUJWNVJvLWktQ3BXWWVHRzlIc1FWM0dsajFTTk02QWdOOUpublVpZFhtSU1JOXJVdlVORHNDekxJOHYwVWRud001X2tacDk4NHhhaVpkQXNVcmdpbk1tU0NycVJWa09hWlBlMXY4MUZDYV9BS0taWkxHQWQ?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto to acquire Israeli AI cyber startup Terra for $550 million",
+     "summary": "Palo Alto Networks is buying the two-year-old Terra Security, with CTech reporting $550 million and Globes reporting $500 million. It is the fifth Israeli cyber deal in two weeks, together worth over $1 billion.",
+     "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kU2cwU2JGWDYwZnBqaUFJbHpUQ01MalM3Q2Z0cWFCdUFCd0hHdmxSZVRRX04tNndKSEx1MlR0NWdIa1FYd2JqZXZvd3ZIOWk4LUhiSHZJcjR6YkxHVVJsN1BBa2d0Q0k?oc=5"
+    },
+    {
+     "title": "Tenable leads race for 18-month-old Israeli startup Novee at $400 million",
+     "summary": "Tenable has emerged as the frontrunner to acquire Novee, an Israeli cyber startup founded 18 months ago, in a deal valued around $400 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/fqbx41ubu",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/01/14/SJJE3lSBWe/SJJE3lSBWe_0_217_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xWGFxMWNacVhMb1ByUjdaNjRPbV96bnhXcmJ6UDNIN1d4bEktU2V1cVJpMGRkOUNsREthZWtEVDJHWlRFRF84dVhYX0ZTU0dheTFyOVhiNWl1UDRmVkUwcUJ5Y2dnTkE?oc=5"
+    },
+    {
+     "title": "Varonis shareholders approve $6.3 billion Proofpoint acquisition",
+     "summary": "Varonis shareholders approved the $6.3 billion sale to Proofpoint after a challenge to the sale price.",
+     "url": "https://www.calcalistech.com/ctechnews/article/du6ey0eu9",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/02/H1011RKEcex/H1011RKEcex_1_235_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUzkwdGltMWd3YnhibEsyN19uRzRTYk83UHp3ai1FTWRVYVhtQmZoZVp6MkN5ajVRZnY4Y2JqWWhlNmdlZjdOOV9GOVAzYU5tbU1yeTktRWVJSHhNb0NxSVZmWUdqWEk?oc=5"
+    },
+    {
+     "title": "Israel signs $780 million deal with Nebius for AI computing power",
+     "summary": "Israel signed a $780 million agreement with Nebius to obtain AI computing power.",
+     "url": "https://m.economictimes.com/tech/startups/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/amp_articleshow/136953697.cms",
+     "source": "The Economic Times",
+     "lang": "en",
+     "image": "https://m.economictimes.com/thumb/width-1200,height-900,imgsize-6209075,msid-136954076/branding-for-nebius-at-the-nebius-ai-uk-data-centre-a-new-facility-hosting-nvidia-and-other-computer-firms-at-ark-data-centres-in-chertsey-britain-november-6-2025-.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1J0UmxSNUdobEFydnM2MDJ1V0tBZHJ1c1ZuV1NjSURMVEVpSEtzYUpyWmkzVnhzUnBZSVhHTTJHZzJQV0I0Uzl3aEJkLTdqVjF1RGxETDdaaW12T3lqUjdrU0hkeXZNV2pIVnBIaTRjRkxtU080bDNvMHBMYTZ3ZE8wLVpHanJKUVY2WjRPS3h5QnhPemZUb04xMENRMEkwNWRadnczTXppNzFzeVh1UHhMaFVPaTZfUVNkcEpSZWFWek0td0VMT1Vfd19XcWNrdmfSAdIBQVVfeXFMUDNSdFJsUjVHaGxBcnZzNjAydVdLQWRydXNWbldTY0lETFRFaUhLc2FKclppM1Z4c1JwWUlYR00yR2cyUFdCNFM5d2hCZC03alYxdURsREw3Wmltdk95alI3a1NIZHl2TVdqSFZwSGk0Y0ZMbVNPNGwzbzBwTGE2d2RPMC1aR2pySlFWNlo0T0t4eUJ4T3pmVG9OMTBDUTBJMDVkWnZ3M016aTcxc3lYdVB4TGhVT2k2X1FTZHBKUmVhVnpNLXdFTE9VX3dfV3Fja3Zn?oc=5"
+    },
+    {
+     "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
+     "summary": "Ethan Mechtinger argues that almost every organization now runs agents in production with access to LLMs and tools such as databases, email and cloud accounts. He says an agent is not just another microservice, since it makes runtime decisions based on input nobody fully controls, so a single prompt planted in a document or email can be a risk.",
+     "url": "https://www.geektime.co.il/securing-undiscovered-ai-agents/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/14-1024x576.jpg"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "OpenAI releases GPT-6.2 Cyber to select customers, 82.7% on Chrome exploit test",
+     "summary": "OpenAI released GPT-6.2 Cyber to select Daybreak Red customers and reports 82.7% on a Chrome exploit test. Another report names the benchmark ExploitBench Plus.",
+     "url": "https://casrai.org/news/openai-gpt-6-2-cyber-daybreak-red-launch-2026",
+     "source": "CASRAI",
+     "lang": "en",
+     "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/openai-gpt-6-2-cyber-daybreak-exploitbench-anthropic-2026-5f34.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5"
+    },
+    {
+     "title": "ChatGPT for Financial Services updated with GPT-6.3 Astra",
+     "summary": "OpenAI's financial services offering now uses GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "source": "OpenAI News",
+     "lang": "en",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "OpenAI unveils GPT-Ada chip design model",
+     "summary": "OpenAI introduced GPT-Ada, a model for chip design. Synopsys and Cadence shares fell on the news.",
+     "url": "https://finance.biggo.com/news/9e0eeb2f-b65a-4ec6-a663-2ef03d06c1af",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/Bgad_ss0o_Jr4Iz4HLHZZrWWaHal8NGnCUugouRIQ0o/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzllMGVlYjJmLWI2NWEtNGVjNi1hNjYzLTJlZjAzZDA2YzFhZl8xNzk4MDgzMzE3X2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92UlhGYjVzTnJTWkFKMWtsZkZuYTFQVFlFLVBvZWQ0Wi1jWWZ6SFJod0FfOTBvOFFBc3E2WjFEcUVLcTdmU3FGbWxQYjZoWmRQOURTY0hrdTVLQXg1MHJ6cldhX1Nab2R4YWhVa0hlam02eWVzcGc?oc=5"
+    },
+    {
+     "title": "OpenAI Skydive adds voice desktop control",
+     "summary": "OpenAI launched voice control of the desktop through Skydive, its realtime computer-use engine.",
+     "url": "https://www.briefs.co/news/openai-s-skydive-and-the-race-to-put-ai-in-your-voice/",
+     "source": "Briefs Finance",
+     "lang": "en",
+     "image": "https://www.briefs.co/wp-content/uploads/2026/12/openai-s-skydive-and-the-race-to-put-ai-in-your-voice.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHo5WTVXMVhndlYtdW1MZE5JVVRtRU5TVndrcEFLS0hINkxGbVNCQlQ4ZTIzaUI0YW8zZklqTW9DaHpSck1VWENSUWNlcmJXNlBpUVE2Yk8yTno2MjRaUXh3c2hhRUNhRl85VzM0U3RnMVF5VE9aVkFFbjl2ZEtNSTAyLW5IRUNq?oc=5"
+    },
+    {
+     "title": "Kimi K3.2 Flash matches Pro in benchmarks but uses far more tokens",
+     "summary": "Moonshot's Kimi K3.2 Flash, aimed at speed and lower cost, matches the Pro model in benchmarks according to The Decoder. It burns through considerably more tokens to get there.",
+     "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+     "source": "The Decoder",
+     "lang": "en",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnIwQ3FobGQ0RjlHdE1DaGkwYVQxdm1ZM3RoeXJnMVNwdmJ5TTRFM1p4MzNETWJTcXBBSEgxRjNDZldUYVNJeC1ybzJVeEFORFZROTZqeXFiN3A5cUsyaHFjZXZzdmQwa3dTQjQ3ano5QmV5bnRTSzEzbDNMS1VuSkh4VWxTYi1IVllWdTZ6QUprSmFiVVppSUlaTnNsT0RvaDBrQkxnT2NzSkdra0hn?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Is the model to blame? Auditing column errors in text-to-SQL",
+     "summary": "Text-to-SQL is scored against a single reference query, so any column difference counts as a model error. The paper audits cases where the cause may instead be a schema that stores the same information in two columns, or a question that allows more than one reading.",
+     "url": "https://arxiv.org/abs/2612.38201v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful for separating real model errors from schema ambiguity when evaluating your own text-to-SQL layer."
+    },
+    {
+     "title": "FRED-SemBench: semantic reliability of LLM access to macroeconomic data",
+     "summary": "A 200-question benchmark over Federal Reserve Economic Data that separates retrieval failures from semantic failures. It shows a model can retrieve a valid observation tied to the wrong series, transformation, unit or time interpretation.",
+     "url": "https://arxiv.org/abs/2612.38919v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Shows how to test for correct-looking but semantically wrong answers over structured data sources."
+    },
+    {
+     "title": "Interrogate, Then Read: selective observation access for LLM agents",
+     "summary": "Instead of reading a whole tool output, the agent sees a handle and asks a few typed questions about it. A small open-weight decision model reads the observation and returns answer probabilities to a controller.",
+     "url": "https://arxiv.org/abs/2612.38798v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A pattern for keeping large query results and tool outputs out of the agent's context."
+    },
+    {
+     "title": "Memory as Program: should agents run their experience instead of rereading it?",
+     "summary": "Argues that retrieved memories placed in context only advise the model and do not determine which actions are admissible. It proposes executing experience as a program rather than rereading it.",
+     "url": "https://arxiv.org/abs/2612.38570v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to agent memory design where past successes should constrain actions, not just inform them."
+    },
+    {
+     "title": "SteerGen: steering LLM agents with data-temporal policies",
+     "summary": "Guardrails can miss the future consequences of an action and give little guidance after a rejection. SteerGen steers agents across multiple tool calls under domain policies and shows the model a way forward instead of only flagging errors.",
+     "url": "https://arxiv.org/abs/2612.39241v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Offers a design for guardrails in an agent harness that help the model recover rather than just block it."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Inferrax: Rust and Metal LLM engine runs 95B MoE in 23 GiB",
+     "summary": "An independent Rust and Metal 4.1 inference and serving engine for Apple Silicon that runs 95B mixture-of-experts models in about 23 GiB of RAM. It scored 322 points on Show HN and has 570 GitHub stars.",
+     "url": "https://github.com/erfanzar/inferrex",
+     "source": "Show HN (322 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/6a9b27f9cf02dc101533381bb0e7f1566a0e89061fcd6e35b5e2c922935dee0c/erfanzar/inferrax",
+     "why": "A way to run large MoE models locally on a Mac for private experiments.",
+     "discussion": "https://news.ycombinator.com/item?id=51022963"
+    },
+    {
+     "title": "skyfall: local-first macOS computer-use agent on Gemma",
+     "summary": "A macOS computer-use agent powered by Gemma and Apple Core AI that understands the screen and proposes actions without sending data to the cloud. It has about 2,400 GitHub stars.",
+     "url": "https://github.com/PycKamil/skyfall",
+     "source": "GitHub (2419 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/PycKamil/skyfall",
+     "why": "A concrete reference for an on-device computer-use agent where data cannot leave the machine."
+    },
+    {
+     "title": "agentaudit: check a repo before opening it",
+     "summary": "A read-only Rust tool with no dependencies that scans a repo for hidden auto-run tasks, hooks, risky MCP servers, excessive agent permissions and exposed keys. It has 245 GitHub stars.",
+     "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+     "source": "GitHub (245 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/abdelrahmanwesamgad/agentaudit",
+     "why": "Cheap safety check before pointing a coding agent at an unfamiliar repository."
+    },
+    {
+     "title": "Show HN: tracking HN sentiment on AI labs and their models",
+     "summary": "A site that tracks how Hacker News commenters feel about AI labs and their models. It scored 454 points on Show HN.",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "source": "Show HN (454 points)",
+     "lang": "en",
+     "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+     "why": "A quick read on community reaction to new model releases before you switch to them.",
+     "discussion": "https://news.ycombinator.com/item?id=51026332"
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "דני אבדיה סיים עם 27 נק` והיה קרוב לטריפל דאבל בהפסד לבוסטון",
+     "summary": "Avdija scored 27 points and came close to a triple-double, but Portland lost 107-104 in overtime at Boston after blowing a late lead.",
+     "url": "https://m.sport5.co.il/VOD/?Vc=893&Vi=574566",
+     "source": "Sport5",
+     "lang": "he",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXX3N4TERUQV9ZbFJpZE5NTG1SWGw3M3hLT3FOTDZnMHpwbGZGZ1FJdE04SXNTU1N6VGlVanNlQzQ4bjJkUkVMcU96bFhBR3VjVjEyOFR4UQ?oc=5"
+    },
+    {
+     "title": "Rockets get Christmas-eve blowout over 76ers, 124-97",
+     "summary": "Houston beat a Philadelphia team missing LeBron James and Joel Embiid 124-97 going into the holiday break.",
+     "url": "https://www.thedreamshake.com/rockets-scores-results/43228/houston-rockets-get-xmas-blowout-over-76ers-win-124-97",
+     "source": "The Dream Shake",
+     "lang": "en",
+     "image": "https://platform.thedreamshake.com/wp-content/uploads/sites/160/2026/12/gettyimages-2310685596.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEdsQm9fNTgxUnItU3pkZkY3bjI2cU5ldGlRb1ZDS0lNYlBINU1wRzhBNUtkdGF0b0FRSXR0UENab2xmRFo5VlVIVjZ0cW9HWHZBSllXZ1dScjJOYVk5YkNKTHFPTUpwQzh4V0pNT29oenFIdHFmQVl2OVJLVE96NHlnS1hHNGIxSUUwd3hkdW80cE0wR21EVXVBVEFnVGlSUmF4RklDZHpzVTJIQnhWZENMbw?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "Final/OT",
+     "final": true,
+     "away": {
+      "abbr": "POR",
+      "score": "104",
+      "winner": false
+     },
+     "home": {
+      "abbr": "BOS",
+      "score": "107",
+      "winner": true
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910175",
+     "player_line": {
+      "name": "Deni Avdija",
+      "min": "44",
+      "pts": "27",
+      "reb": "12",
+      "ast": "9",
+      "fg": "9-21",
+      "3pt": "1-7",
+      "pm": "+10"
+     }
+    },
+    {
+     "team": "HOU",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "HOU",
+      "score": "124",
+      "winner": true
+     },
+     "home": {
+      "abbr": "PHI",
+      "score": "97",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910179",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+     "summary": "Reuters reports that persistent inflation keeps the Fed on course for rate hikes in 2027. Other coverage says markets expect two more hikes in early 2027, and core PCE hit a three-year high.",
+     "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Higher-for-longer rates pressure long-duration tech and the S&P 500 multiple, and help the shekel-dollar and TA-125 outlook less than they hurt it.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
+    },
+    {
+     "title": "Chip stocks slide as Congress passes export curbs and Nvidia faces credit downgrade",
+     "summary": "Semiconductor stocks fell after Congress passed new chip export restrictions and Nvidia faced a credit downgrade. The Nasdaq closed lower.",
+     "url": "https://www.markets.com/news/chip-stocks-fall-export-curbs-nvidia-downgrade",
+     "source": "Markets.com",
+     "lang": "en",
+     "image": "https://web-cdn.markets.com/Nvidia_Chip_Amid_Wall_Street_Slide_37ec64d503.jpg",
+     "why": "Direct negative for NVDA and AVGO sentiment and a sign that export rules remain a swing factor for AI chip demand.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU01mbTItanN1UVkwOWhjaGhMaFhRbXpoX3JuTkx2MnFGeFZIZG9VbTFfSm9NUlVoZ0xuQnROSFpFUHFYZXRBRE1idUVCWUFMcE1jMU4tOXNyMXBXQVJtNTVkZzlNS1ZibGlGVEZfM1ZnR0lXVmthelpOVVFTMnV3bw?oc=5"
+    },
+    {
+     "title": "US-China trade truce lifts stocks into Christmas",
+     "summary": "A US-China trade truce gave stocks a lift globally, keeping the year-end Santa rally on track.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/088eb5e8f9eb79a58bf3111a8976776daa3ab7afa96c3a81152a4f2862930126/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F43ed9953aed733fca92491740bc3265d.jpg_up.jpg",
+     "why": "Lower trade risk eases pressure on chip supply chains and mega-cap tech names on the watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
+    },
+    {
+     "title": "Citi sets S&P 500 target at 8,300 for end-2027",
+     "summary": "Citi expects the index to rebound to 8,300 by end-2027 despite slowing chip earnings.",
+     "url": "https://en.bloomingbit.io/feed/news/127244",
+     "source": "bloomingbit",
+     "lang": "en",
+     "image": "https://media.bloomingbit.io/news/11ff765b-8fa9-4eaa-98b6-565b5805e1bb.webp",
+     "why": "A constructive index call, but with chip earnings slowing, gains may come from outside semiconductors.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51dlVqZEhabXFSdjVKcUhfbmhIR0JjWnd2RUNGeTZQM0I0TEJ1OFYwWHJMMUVzcThZRWRIblUyM001Z2EwTUVxNGFDWGF2bzBSNTRhbA?oc=5"
+    },
+    {
+     "title": "Citi turns defensive on semiconductors as cycle enters late innings",
+     "summary": "Citi has turned defensive on semiconductors, saying the cycle is in its late stages.",
+     "url": "https://www.tradingview.com/news/seekingalpha:e58dda29e094b:0-citi-turns-defensive-on-semiconductors-as-cycle-enters-late-innings/",
+     "source": "TradingView",
+     "lang": "en",
+     "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+     "why": "A cautious view on the sector that matters for NVDA and AVGO positioning.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONmZaTWk3VDA2RDdIZVZhUHg3M3dQeTFqd0dOR09yd19reU5oZGlCRVhxenFDZnRaY2ZvRDFnaWFmNVpLTFptVU5jSVREOFJDZjFBQ2RHNE1yeXVKbXhhdHZsSVpMOUg2UHB2NnlxWC0zNWhtRFZsdUhlRGhaemE1WTJnTWxiNkRnem84NE1nMm5fb3RQd0wzdVNFbkFORVR1ZFV1bzRaNEJBaTlvQVBFNnhRZ3p6a2VpUmZad1ZJYzZ5UW1qZlZyUGRR?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7378.44,
+     "change_pct": 0.82,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4148.48,
+     "change_pct": 0.43,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 140.81,
+     "change_pct": 4.36,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 399.65,
+     "change_pct": 2.75,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 285.5,
+     "change_pct": -0.18,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 273.24,
+     "change_pct": 0.15,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.28,
+     "change_pct": 1.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 169.16,
+     "change_pct": 2.04,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.53,
+     "change_pct": 0.59,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 281.66,
+     "change_pct": 0.66,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
