@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:39+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6",
+  "summary": "Anthropic released Claude Sonnet 5.6 and Opus 5.6, with claimed improvements over Opus 5.5. Related coverage reports a mandatory 30-day data retention on Opus 5.6 and Anthropic shares hitting an all-time high after the release.",
+  "url": "https://www.briefia.fr/en/article/anthropic-lance-claude-sonnet-5-6-et-opus-5-6",
+  "source": "Brief IA",
+  "lang": "en",
+  "image": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/anthropic-lance-claude-sonnet-5-6-et-opus-5-6.jpg",
+  "why": "These are the models most likely to sit under your agents, and the retention terms may affect enterprise deployments.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzk2bnk3Q2V5S3lJSlRUUWlSaW80VGFNbUx1YmltZk94WlBHT1dwWHYtMFNiNExwUVdCa25zWGZTWFZDa2FQa2tHUkdJSDkyR1kyaURhR0FRNVBPWkI3NkJUQWwzVWN3MkpvNnpheTI5ZG1VM244dFcwa3hBQ2pGMmRwWHdTZw?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks buys Israel's Terra Security for $500m",
+     "summary": "Palo Alto Networks is acquiring Terra Security, an Israeli AI security startup, for a reported $500m. Other outlets put the price at $450m or more, and the company has bought five Israeli cyber startups in two weeks.",
+     "url": "https://en.globes.co.il/en/article-palo-alto-networks-buys-israels-terra-security-for-500m-1001568780",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798036477/07d4471a-e710-448e-be45-ae725c0b28b8.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUdxYnRacl9SLWFMNERTQmN3WjdPNG41VTI0bFJiU2pTS2pWd0tWRkg5VGpsN1VQaW85RUpaZ1B4MjBUbDA2MTJqQ3V1VlhkNmRudDVzeTdLbTBTSU9uOFJYbUQwWVdaMWdvempLcVRVb2pVVlJnc1pWdkE5SzRpb1phZF9NYTZSd2laZ0hiLVlSQkNKVG83VnR5WUdHc2pQUGlN?oc=5"
+    },
+    {
+     "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
+     "summary": "The creator of CAPTCHA argues that agents have made the \"are you a robot\" test obsolete, and he is reinventing it. He predicts that in five years very few sites will be built for humans.",
+     "url": "https://www.geektime.co.il/israeli-captcha-inventor-returns-with-alignment-captcha/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/CAPTCHA-GEEKTIME-1024x768.jpeg"
+    },
+    {
+     "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
+     "summary": "Meta launched its Muse agent in Israel a week ago, and adoption is growing. Two users claim the agent merged their accounts on its own, which caused them real trouble.",
+     "url": "https://www.geektime.co.il/two-israelis-share-one-muse-agent/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Muse-in-Tel-Aviv-1024x576.jpg"
+    },
+    {
+     "title": "Israel's tech workforce shrinks by 12,000 in two years",
+     "summary": "Globes reports that Israel's tech workforce has shrunk by 12,000 over the past two years.",
+     "url": "https://en.globes.co.il/en/article-israels-tech-workforce-shrinks-12000-in-two-years-1001568807",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1780493857/COT_Pic/Artboard_2_rjxapj.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVJnLW9ZWHAyQjVBSFNzRVlueGJUWUtndXVtZlZLTldMcFZ3azkyeHNhY2xmekFXMXZNOVVKeG1BMHo0djg1S1FEN1pQMkx2bmdUMWN6aFhnRW1wMzFRVVE2bGE2R2Q0dF85bGFWOTd2Um1SQ3daT2VRVHk4TDUzOGpPZHBXYUhFX21USGdodjZVWUV4aFlNSGZhdw?oc=5"
+    },
+    {
+     "title": "Israel Innovation Authority hit by cyberattack",
+     "summary": "The Israel Innovation Authority was hit by a cyberattack, and sensitive data may have been exposed.",
+     "url": "https://www.calcalistech.com/ctechnews/article/ska112ukb7l",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/06/05/r1o3YIy7xe/r1o3YIy7xe_0_240_1280_721_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GWnRlRk9GRUk0eTVtdmMyWk1ZcGw4WHFhT2ZVOFBnS0xZZ1VtcGdPaVFWM3VUZUoydEZqb3NfTGFjTjJWWUt5NVlyM0tMUWpUMDJiMEJ5aklSUDhaN3pkaG4ySWlkMy1nMUE?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic mandates 30-day data retention on Claude Opus 5.6, even for ZDR customers",
+     "summary": "Notebookcheck reports that Opus 5.6 requires 30-day data retention, and that this applies to zero-data-retention customers as well.",
+     "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
+     "source": "Notebookcheck",
+     "lang": "en",
+     "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anthropics-Opus-5.6-breaking-changes-documentation-warns-that-API-calls-return-400-errors-and-Google-Cloud-requests-return-403-errors-unless-data-retention-is-enabled-or-ZDR-eligibility-is-confirmed.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUJJWnJ0MWtadm5XQUJKb2VGTk9ZUUF0Y2NpYl84U1lJVkI3WUhFNTVKSXA4QnIzcU5iQjBHY2lJNWs3STNIN0RNako4TGh1WUdHakY4dVZXb253RUV5LTNObjBOWXJXSkRuTDJ2NHpWMFhwMEU0N0w5S2dRbVMwQVpiX3pQYUhKcUNPVVdHYTVkMEFLYTRFVEFCUXN1Zm5hYWdwdkxTbFEtVk9aWnkwa0Z6WUtrWjllTGVETFozaU51QjhCVlE?oc=5"
+    },
+    {
+     "title": "OpenAI launches GPT-6.3 Astra",
+     "summary": "OpenAI released GPT-6.3 Astra. Coverage frames it as a move to keep pace with Anthropic.",
+     "url": "https://www.tovima.com/world/openai-launches-gpt-6-3-astra-to-keep-pace-with-anthropic/",
+     "source": "tovima.com",
+     "lang": "en",
+     "image": "https://www.tovima.com/wp-content/uploads/2026/12/12/0-5-ogimage.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xwbHlxWXV4aWtucHpiWnZVeEVWSUlpb2tUQmIwNlc3dWlRaW5MWWloRDNYMG1yTFc0QU9hOUE4b09xdWNjblRUR3d6cHZXVFBqRWpuT21PTDFyT2hueDY5RmkzQjFqck8xdDlvdFFzWmQ4SURkWUxzLWM0MFBRQzBuY3dHQk16QUtYY1pVS2Q?oc=5"
+    },
+    {
+     "title": "Z.ai opens GLM-5.4 weights and lowers license revenue bar to $1 billion",
+     "summary": "Z.ai released the weights of GLM-5.4 and then cut the revenue threshold in its license to $1 billion.",
+     "url": "https://startupfortune.com/zai-opens-glm-54-weights-then-cuts-its-license-revenue-bar-to-1-billion/",
+     "source": "Startup Fortune",
+     "lang": "en",
+     "image": "https://startupfortune.com/wp-content/uploads/2026/12/z-ai-glm-5-4-loop-transformer.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1hveEZQOE9BbHRqTXd1VndYOFFvZldYOU9BWFVES0VDRVFJcnYzWFlvdllIczlKWVlmMFduYnU5LXJvRTVkNWpyNnc5NTV6YmxVNFpFUk84Tnp3UmM3akExajZ3WTBzM0dPbks0NDc1ZEQ0RkNYX25mWjJFTC1pbHVqek5EWnJ0QTl6OVF5end2dm56X21BaDZvRVBZeVFk?oc=5"
+    },
+    {
+     "title": "Kimi K3.2 Flash matches Pro benchmark but uses 3.4x more output tokens",
+     "summary": "Moonshot's Kimi K3.2 Flash ties K3.1 Pro on the benchmark (43 on AA) and scores 5 points ahead of DeepSeek V4.1 Flash 1214. It uses 3.4 times more output tokens to get there.",
+     "url": "https://windowsforum.com/news/kimi-k3-2-flash-matches-pro-benchmark-but-uses-3-4-times-more-output-tokens.458363/",
+     "source": "Windows Forum",
+     "lang": "en",
+     "image": "https://windowsforum.com/attachments/windowsforum-kimi-k3-2-flash-matches-pro-benchmark-but-uses-3-4-times-more-output-tokens-webp.197930/",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1hwcVRJV1o0NVFvNEdSZGVaUW93T2VmZmc2SHpSeFhRZjFoUEJ4cW5rblR1NV9zbjNBLTlGMERWaXliYnY5WHpXSUV5T3AtbndZZHo1MW9wX1FCem5TSzZRWThoYUozNmp4MVk0ZjB1dXFycnZXREVodXpvYVFRcW9QazM2X01sSWJ5MkxiZTNvR29na25YdmV0TkJFbF8wbUg3RXBBM1BPQ1UtOGNRelRnSQ?oc=5"
+    },
+    {
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "summary": "Nvidia's CEO said the company will now build frontier AI models, not only the chips they run on. The story reached 1,230 points on Hacker News.",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "source": "Hacker News (1230 points)",
+     "lang": "en",
+     "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+     "discussion": "https://news.ycombinator.com/item?id=51036170"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Testing text-to-SQL filters by recombining observed column values",
+     "summary": "A text-to-SQL query can omit a condition and still return exactly the right rows. The paper builds test rows by recombining values already observed in each column, so a benchmark designer can catch the omission before seeing any predictions.",
+     "url": "https://arxiv.org/abs/2612.41206v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It gives a cheap way to build evals that catch silently wrong filters in your text-to-SQL agents."
+    },
+    {
+     "title": "Taming topological hallucinations in text-to-SQL",
+     "summary": "The paper targets fabricated schema entities and attributes and disconnected join paths in SQL generated over complex real-world schemas. It proposes Structural Risk Preference Optimization.",
+     "url": "https://arxiv.org/abs/2612.40621v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Hallucinated tables and broken joins are a common failure on messy customer schemas, so this names the error class to measure."
+    },
+    {
+     "title": "RSI-Galaxy: evolving the harness for general agents",
+     "summary": "A framework that improves the agent harness (prompts, planning, tools, memory, context engineering) through a recursive self-improvement loop with three coupled stages: Evolve, Scale and Internalize. It drew 28 upvotes on HF Papers.",
+     "url": "https://huggingface.co/papers/2612.41368",
+     "source": "HF Papers (28 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368/gradient.png",
+     "why": "It treats the harness as the thing to optimize, which matches the layer you build."
+    },
+    {
+     "title": "Memory Is Not Permission: guarding tool calls driven by long-term memory",
+     "summary": "Poisoned, tampered or stale agent memories can steer sensitive tool arguments to unauthorized values. The authors argue the root problem is that systems conflate using memory as information with giving it authority over tool arguments.",
+     "url": "https://arxiv.org/abs/2612.40629v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It is a design principle for separating what memory may inform from what it may authorize in your agent's tool layer."
+    },
+    {
+     "title": "State in Plain Words: how language reshapes work across agent handoffs",
+     "summary": "Each handoff between agents selects, compresses and reorganizes information before it is known what will matter next. The paper studies how carrying state in natural language changes downstream work.",
+     "url": "https://huggingface.co/papers/2612.40097",
+     "source": "HF Papers (6 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40097/gradient.png",
+     "why": "It is relevant to deciding what context to pass between agents and sessions in a multi-step data agent."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "DeepSeek-V4.1-Flash-1214 trending on Hugging Face",
+     "summary": "DeepSeek's new Flash model has 5,060 likes and about 195,000 downloads on Hugging Face.",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "source": "Hugging Face trending (5060 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+     "why": "It is a fast, widely adopted open model, so it is a candidate for cheap sub-agent or routing roles."
+    },
+    {
+     "title": "Mistral NemoChonk-Nano-95B-A7B-Preview",
+     "summary": "A preview model from Mistral with 95B total parameters and 7B active, at 2,725 likes and about 38,700 downloads.",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "source": "Hugging Face trending (2725 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+     "why": "A small-active-parameter model that is worth a look for self-hosted inference."
+    },
+    {
+     "title": "yetone/alma: agent harness and GUI client",
+     "summary": "An AI agent harness with a GUI client for macOS, Windows, Linux, iPhone and Android, at 3,582 stars.",
+     "url": "https://github.com/yetone/alma",
+     "source": "GitHub (3582 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/yetone/alma",
+     "why": "It is a reference for how another team structures an agent harness and its client."
+    },
+    {
+     "title": "webxtract: 99KB model for extracting fields from HTML",
+     "summary": "A tiny ML model that extracts fields from HTML pages, at 893 stars.",
+     "url": "https://github.com/taehnkim/webxtract",
+     "source": "GitHub (893 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/taehnkim/webxtract",
+     "why": "It could replace LLM calls for structured extraction from web pages in an ingestion pipeline."
+    },
+    {
+     "title": "inferrax: Rust and Metal LLM inference engine for Apple Silicon",
+     "summary": "An independent inference and serving engine that runs 95B MoE models in about 23 GiB of RAM, at 760 stars.",
+     "url": "https://github.com/erfanzar/inferrax",
+     "source": "GitHub (760 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
+     "why": "It lets you test large MoE models locally on a Mac."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija flirts with triple-double in OT loss to Celtics",
+     "summary": "Deni Avdija scored 27 and came close to a triple-double, but Portland lost to Boston 107-104 in overtime.",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/deni-avdija-flirts-with-triple-double-in-ot-loss",
+     "source": "NBC Sports",
+     "lang": "en",
+     "image": "https://nbcsports.brightspotcdn.com/dims4/default/2ed6cd9/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F9a%2Faefb429d4f70823e95d5f1a058ee%2Fdeni-avdija-800-1080-7e77363c954adb7f.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjdKMFpXdzUtU0xuR3NHU0hkMGpqQlpsRzdWd2phd3VoZHhNd0tsX0dRemt0bThzRUZuSmJ6NlZfYmpUd3c2RlRzNmc1ZU9QN003SDNQRF9PM3N1dHFqejZaWFVySndadGRaZm5JS2J3TWVVWHBMX25VcFk2bXVuX0E5UGVzT2FkNWJXeVhlSmFXOFVNcHlacmtQcEJmTjlYRF9wc3U4Sk40WG1sU1d3Qjhma3c0WWs?oc=5"
+    },
+    {
+     "title": "המספרים חושפים: דני אבדיה ממש לא הבעיה בפורטלנד",
+     "summary": "A Walla Sport analysis argues the numbers show Avdija is not Portland's problem.",
+     "url": "https://sports.walla.co.il/item/3880620",
+     "source": "וואלה ספורט",
+     "lang": "he",
+     "image": "https://images.wcdn.co.il/f_auto,q_auto,w_1200,t_54/4/1/2/8/4128315-46.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15RGNVYkdrdUl3WEJScVhVRVY2WjlCMElKVzZ0Vkt0Y2p3QklSRWhKZzZKeWxWM3lDQlp3V2dudU5PMlVzRElLS1dQb0ZnYkZX?oc=5"
+    },
+    {
+     "title": "ממשיך לרדת: המיקום של דני אבדיה בדירוג ה-MVP הרשמי של ה-NBA",
+     "summary": "Ynet reports that Avdija has dropped again in the official NBA MVP ladder.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/sy1o8cqzml",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/HkK0IGdZmx/HkK0IGdZmx_0_0_800_451_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zVVhpeHQzX2FBRHduRlA3SlZ2WmRKZFlrVU42cTJnR1NSY1Jlb0Z0OHlscmhVRl90cXF4ZnBRWXZtRGI4REJaRF9QQ1BadFNtVDlDYTk2UDVWYW01MFBiMGJibVRRNFZnTm82Q0x3Tkg?oc=5"
+    },
+    {
+     "title": "Rockets roll into holiday break with blowout of 76ers",
+     "summary": "Houston beat Philadelphia in a blowout before the holiday break.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/houston-philadelphia-76ers-score-22594954.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2tSMkUwazdXZmtRNm1nZXBqWlNhZVpXYjFNdFBvekZCM0dtOEh2dmUwTENqS1VESDF6MTQ4SkgwdXkxSm1EOXVKQ1RxaExnVl9XLWFGWUU3MkFzMmktMzRwRnc4WXRONHZMVkQzS2JFcHd5ZFQ4WVprNmRvSloxNUhkckI0bHhjdXRZZjlsOHFPbXR3eWdmVUFRSzY0MVVLaS1N?oc=5"
+    },
+    {
+     "title": "Tari Eason is becoming an X-factor for the Rockets",
+     "summary": "Sports Illustrated says Eason is becoming an X-factor for Houston.",
+     "url": "https://www.si.com/nba/rockets/onsi/tari-eason-is-becoming-an-x-factor-for-the-houston-rockets-01mamhmqe7pq",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3970,h_2233/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01mamhq3bwy2s7wwae5z.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtTc180Qkg5dFF1M1VLR0N4NktrUEZsa2FJbTEwOTVrVVFGMF9aRDdaN2lCTmljTWxxZDJCNm1teTl6cU9HYnI5dFJmN0I2LUR5a2RHbHRHYzVKTS1tTGJuUVFZLXRtTUUxMzRWZEt2N0taLWpNLTZMSEI4Y2I2MUNLcHI0bWFFNnJMYjU3bGZhR0plc1NGTnNxbVdCOXhhNkMwT0I4S2tUVmc?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "S&P 500 and Nasdaq end lower on chip-export curbs and Nvidia downgrade",
+     "summary": "Reuters reports US indexes closed lower on new chip-export curbs and a downgrade of Nvidia.",
+     "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Export limits and analyst caution on Nvidia are pressure points for NVDA and the broader semiconductor group.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+     "title": "Core inflation hits three-year high, Fed's preferred gauge shows",
+     "summary": "Core PCE accelerated to a three-year high. Economists polled by Dow Jones expected November PCE to be flat month over month and up 3.7% year over year.",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "source": "Economy",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
+     "why": "Sticky inflation limits room for rate cuts, which weighs on high-multiple tech in the S&P 500."
+    },
+    {
+     "title": "Fed seen raising rates twice more in early 2027",
+     "summary": "The Economic Times reports that markets expect two more Fed rate hikes in early 2027 as inflation stays elevated.",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/us-fed-seen-raising-interest-rates-twice-more-in-early-2027-as-inflation-stays-elevated/articleshow/137008606.cms",
+     "source": "The Economic Times",
+     "lang": "en",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-129800,resizemode-75,msid-137008606/markets/us-stocks/news/us-fed-seen-raising-interest-rates-twice-more-in-early-2027-as-inflation-stays-elevated.jpg",
+     "why": "Higher-for-longer rates pressure long-duration growth stocks and support the dollar.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5"
+    },
+    {
+     "title": "Goldman: 2027 is the year AI must prove it; Nvidia removed from top picks",
+     "summary": "Goldman Sachs says semiconductors trade at about 15x earnings but look expensive on cash flow, and it removed Nvidia from its top picks.",
+     "url": "https://finance.biggo.com/news/3d7b1d10-b1ec-40df-9280-d02bb765b487",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": null,
+     "why": "The focus shifts from AI capex to monetization, a risk for NVDA and AVGO if cash flow lags.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pQU5VTnNoWEZUS3JrZ0pNclYxT3U4ZkhyMm1FS2dDTXhtbmxMUEVvOU02czlkVWxaYm02V2dGOHpuRVE5MnQ5aHpFUkYxQjB3aTlkdXRmUXNzMDVFY0V4eDVuanFwYTNvd2V4emM4MkZmNk5ZQ1E?oc=5"
+    },
+    {
+     "title": "Alphabet rallies off 52-week low",
+     "summary": "Barron's reports Alphabet shares rallied from a 52-week low, while another report notes the stock is down about 6% for the year despite cloud revenue doubling.",
+     "url": "https://www.barrons.com/articles/alphabet-stock-google-rally-98fc8f55",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "It is a rebound signal for GOOG, but the stock is still down for the year.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7430.93,
+     "change_pct": 0.71,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4141.21,
+     "change_pct": -0.59,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.83,
+     "change_pct": 0.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 398.38,
+     "change_pct": -0.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 289.2,
+     "change_pct": 1.3,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 274.21,
+     "change_pct": 0.36,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.61,
+     "change_pct": 0.84,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.42,
+     "change_pct": -1.62,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.95,
+     "change_pct": 0.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 280.65,
+     "change_pct": -0.36,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
