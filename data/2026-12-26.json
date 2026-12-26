@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T13:57+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+  "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6, and its shares hit an all-time high after the release. Anthropic's Sholto Douglas calls Opus 5.6 the smartest model available but says it is overly cautious about rules and guardrails.",
+  "url": "https://pasqualepillitteri.it/en/news/47021/anthropic-patent-applications-claude-conjectures",
+  "source": "Pasquale Pillitteri",
+  "lang": "en",
+  "image": null,
+  "why": "Likely your next model-selection and harness-tuning question, especially the guardrail over-caution, which affects agent behavior.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSzRYSVcwQUJabk1JYlN0SHRXRkdFTjVSdlVDb1ZpSWlHSWRvNVAxay1lV3ZlYk9VNWJLUGkxUy10QVhYSm5jZGxBNTFGa3Qyc0M3OXVSYTJqc0xEZEVJNnRrTW54eTBVaXhJTlFxQVN6SUVreTNDSS1panRrdHd6eWc3SlFfMmdaRm1MMS1UdjVQVUFaV1Fr?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks to acquire Terra Security in reported $550M deal",
+     "summary": "Palo Alto Networks is moving to acquire AI pentesting startup Terra Security in a deal reported at $550 million, aimed at countering AI-driven cyberattacks.",
+     "url": "https://www.tekedia.com/palo-alto-networks-moves-to-acquire-terra-security-in-reported-550m-deal-to-counter-ai-cyberattacks/",
+     "source": "Tekedia",
+     "lang": "en",
+     "image": "https://www.tekedia.com/wp-content/uploads/2025/07/palo-alto.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPajBvNFBoRkZFcEZfLXdReUJDbUNuODQydzhIajV1V2RXaEhlOUZnckxLMHI1S2dJdlZwVDVIakQwcDBOdVphMGwtWDBnZFZVYkx5bHRtNjRDeTlhaHl6MHFIemdqaGdZbVNUeG91cWV3bUt2WjkyT2s3cWF6NGt2ZG5rVEltaHlJRjZNYWYzMC1SMnFYTEZocnNOV0p3REYwQUE3S0dXeTFuMHVLV0E0dHI0NGVyLXM2SHlGVGJueWg1QQ?oc=5"
+    },
+    {
+     "title": "Strauss buys control of Frito-Lay Israel",
+     "summary": "Strauss has acquired control of Frito-Lay Israel, according to Globes.",
+     "url": "https://en.globes.co.il/en/article-strauss-buys-control-of-frito-lay-israel-1001568876",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1733228754/direct/Screenshot_2024-12-03_142513_ib8uj9.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMV94ZjBORE0wRnhzT0U1QlJSWC04dDdhaGJKcElfeW9kUFRoQ0VZejhJRVo0eHktWEl4Z2hzT2owaGVzZFpNb1VwQ2R0T0UyVm5MbzlYMkdtdzVqQ3hLeE9GdXZWd0RLeXBpejZlaWpXTkFMUU9pcEZXQnRCVThnWUVNNTcxLWZiUUh2ZklEQQ?oc=5"
+    },
+    {
+     "title": "Safe Superintelligence preparing a commercial launch",
+     "summary": "Ilya Sutskever's Safe Superintelligence is reportedly laying the groundwork for a commercial launch, per CTech.",
+     "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/05/24/SJaLH9leMg/SJaLH9leMg_0_55_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NZjdJQjZMaEJyQ0w0TFphSHB2a0VNLWx6T1hLb3R0MkkxWFdWdExQNW03MVlSa0lTbWZCYVEyVXdzck1TZDFzYjd4LXh1QlN1U2hGM0FoZnItOUhIcjEwYzVKTlRJeFk?oc=5"
+    },
+    {
+     "title": "מכל שבע חברות הייטק ישראליות, אחת עוסקת בסייבר",
+     "summary": "Bizportal reports that one in every seven Israeli high-tech companies works in cybersecurity.",
+     "url": "https://www.bizportal.co.il/Hi-Tech/news/article/20054986",
+     "source": "ביזפורטל",
+     "lang": "he",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16UGo1WVBOR0ZxRzEtZHBOWE1yTV8xejFLR1pLaUtrUkZkTV9yY0hZa0c3d01PZFdkWnVFZmpBNFRlX1Y4cEhnT0xaSFplQWxHQlAtd2lmOTFZOHRleEF1VkxONTVVMEhV?oc=5"
+    },
+    {
+     "title": "Israel's quantum computing push targets a commercial industry",
+     "summary": "CTech reports on an Israeli effort to turn decades of quantum computing research into a commercial industry.",
+     "url": "https://www.calcalistech.com/ctechnews/article/z9d41oee2",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/08/05/r1kRIIeUzx/r1kRIIeUzx_0_0_2000_1334_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43OUoxaEczbmtlcTJ2R3ZsdVktdV80UFhUVEw2b0VaSXBiZ2JXd05uUnhIWkFRM0pTUHRxR3JrTmxzdENoUGdQWVZCRUJMUnlrSmJxbXF2VVBkcERldmVVaEZSV1FDLTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic's Sholto Douglas: Opus 5.6 is spiky and too paranoid about guardrails",
+     "summary": "Douglas says 5.6 is the smartest model available but overly cautious about rules, laws and guardrails, which he calls the biggest thing holding back Anthropic's internal productivity. The issue is not yet fixed.",
+     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "source": "Simon Willison's Weblog",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Claude lifts open-weight agent success rate from 6.7% to 77.8% without retraining",
+     "summary": "The New Stack reports Claude raised an open-weight AI agent's success rate from 6.7% to 77.8% without retraining the agent.",
+     "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+     "source": "The New Stack",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42dDBIRlNOXzgxeVYySlBSUmFUdVQzZkpMdE9ETVNJcFhBVWpCN05ibzAwVFdyY1Y4akFvbFZCREd5SXV2VjRwbFNPWm5rMTNhZU11WXBvVEhNR2VSekFDY3hNbWFqYldUTWVR?oc=5"
+    },
+    {
+     "title": "Anthropic engineer builds playable 3D Manhattan with 100+ Opus 5.6 agents",
+     "summary": "An Anthropic engineer used a swarm of more than 100 Claude Opus 5.6 agents to build a playable 3D version of Manhattan.",
+     "url": "https://emergent.sh/news/claude-3d-builds-beta-pro-max-ultra",
+     "source": "Emergent",
+     "lang": "en",
+     "image": "https://static.emergent.sh/news/articles/claude-3d-builds-beta-pro-max-ultra-1d7e99b13e.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdEF6cEhfRjhpTVFsR2djTnIybGhWejBHS1QxbFBqdXdyc3c3alplVmJBWDM0YUhCVjA5Z1ZnbjZ4U0hvWlR1QmVkamZSb3JldDBRQ1BCVFRPWklqQ0hOd09QNlFybi1wTzJ0Mg?oc=5"
+    },
+    {
+     "title": "Kimi K3.2 Flash launches",
+     "summary": "Moonshot's Kimi K3.2 Flash has launched. OrcaRouter reports it ties K3.1 Pro at 43 on the AA index, 5 points ahead of DeepSeek V4.1 Flash.",
+     "url": "https://appdevelopermagazine.com/kimi-k3.2-flash-launches/",
+     "source": "App Developer Magazine",
+     "lang": "en",
+     "image": "https://news-cdn.moonbeam.co/stargate/?w=1200&q=72&p=/kimi-k3.2-flash-file-inputs-chat-window-photo_js02l0e5.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5"
+    },
+    {
+     "title": "Researchers strip 97% of neurons from Qwen model, reasoning core intact",
+     "summary": "Researchers removed 97% of the neurons from an Alibaba Qwen model and found its reasoning capability still intact, per The Decoder.",
+     "url": "https://felloai.com/best-open-source-ai-models/",
+     "source": "Fello AI",
+     "lang": "en",
+     "image": "https://felloai.com/wp-content/uploads/2026/06/best-ai-open-source-models-1536x864-hero.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "RSIBench: can AI agents improve their own harnesses?",
+     "summary": "The benchmark tests whether today's agents can evolve their own harnesses (context, tools, feedback handling) and whether gains generalize to unseen tasks. It has 176 upvotes on HF Papers.",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "source": "HF Papers (176 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450/gradient.png",
+     "why": "Directly relevant to how you iterate on harness design and how you would evaluate automated harness tuning."
+    },
+    {
+     "title": "Cross-carrier composition attacks on pluggable agent harnesses",
+     "summary": "Describes attacks where two modified components from different carriers (skills, memory, MCP tools) each pass their own security checks but are dangerous in combination.",
+     "url": "https://arxiv.org/abs/2612.41397v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A threat model to consider if your harness loads third-party skills, memory stores and MCP tools together."
+    },
+    {
+     "title": "Information-flow control against prompt infection in multi-agent systems",
+     "summary": "Addresses prompt infection, where one injected payload spreads through routine inter-agent messages and can cause data exfiltration or unauthorized actions. It looks beyond architecture-level defenses such as FIDES and CaMeL.",
+     "url": "https://huggingface.co/papers/2612.37946",
+     "source": "HF Papers (6 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37946/gradient.png",
+     "why": "Relevant to securing multi-agent setups that handle customer data."
+    },
+    {
+     "title": "Evolving agent expertise from conversational feedback",
+     "summary": "Studies how deployed agents can learn from interaction logs, where user feedback is free-form, weak and mixed, with no success oracle.",
+     "url": "https://arxiv.org/abs/2612.41207v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Offers ideas for turning production user feedback into agent improvements and eval data."
+    },
+    {
+     "title": "RL from outcomes underpays checking evidence in tool-using agents",
+     "summary": "Proves that when rewards only cover compliant outcomes, the violation rate on denied requests is at least the fraction of authorized requests completed without checking.",
+     "url": "https://arxiv.org/abs/2612.40924v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful when designing approval steps and rewards or evals for agents that act on tools."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Muse-Glimmer-1.5-30B on Hugging Face",
+     "summary": "An image-text-to-text model from meta-models with 1,966 likes and about 64,500 downloads.",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "source": "Hugging Face trending (1966 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+     "why": "Top trending model on Hugging Face today, a multimodal open model that may be worth a quick local test."
+    },
+    {
+     "title": "GLM-5.4 from Zhipu (zai-org)",
+     "summary": "A text-generation model with 886 likes and about 11,800 downloads on Hugging Face.",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "source": "Hugging Face trending (886 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+     "why": "A new open model from a Chinese lab you may want to compare against your current agent backbones."
+    },
+    {
+     "title": "blood-browser: headless browser with MCP support",
+     "summary": "A headless browser written from scratch in the Blood language, with HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file; 1,137 stars.",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "source": "GitHub (1137 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
+     "why": "A small browsing tool that agents can call over MCP, worth a look for web-fetching tool use."
+    },
+    {
+     "title": "skyphone: voice control of an Android phone via ChatGPT Skydive",
+     "summary": "A single-binary Rust CLI that streams a phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and runs voice or text commands; 1,192 stars.",
+     "url": "https://github.com/qybaihe/skyphone",
+     "source": "GitHub (1192 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/qybaihe/skyphone",
+     "why": "A concrete example of realtime computer-use agents driving a device end to end."
+    },
+    {
+     "title": "paywall-expert: Claude Code skill for pricing decisions",
+     "summary": "A Claude Code skill for paywall and pricing decisions that recommends ship, hold or roll back; 1,209 stars.",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "source": "GitHub (1209 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/adaptyteam/paywall-expert",
+     "why": "Shows how a domain-specific decision skill is packaged for Claude Code, even if pricing is not your area."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Celtics rally past Trail Blazers in OT, extend win streak to 10",
+     "summary": "Portland lost 107-104 in overtime to Boston on Dec 24. Deni Avdija came close to a triple-double in the loss, per FantasyPros.",
+     "url": "https://www.cbssports.com/nba/news/celtics-rally-past-trail-blazers-in-ot-to-extend-win-streak-to-10/",
+     "source": "CBS Sports",
+     "lang": "en",
+     "image": "https://sportsfly.cbsistatic.com/fly-943/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3Y5cVBuV2R0aEZuQmFoN1V2WkwwdUhaeWk5c1hzSExZY1l3N0lZNFdZQVZHOFp4Nk1aWGhXdkFLeVVmMEw4MmNVN3ZpM2x3NmlMS0p3MHVmYm1OR19XNTdtSXpIY0laV1EzV2ZNM3dWX2YxeXJjUTRlbGU0X0FmSENXVEY2SDhMenJxSHdoYU5BMDRjdW1KOHAwNGhjYkw2ek4w?oc=5"
+    },
+    {
+     "title": "ההחלטה שלא מפסידה לרדוף אותם: דני אבדיה חוזר לוושינגטון",
+     "summary": "Avdija and the Trail Blazers visit his former team, the Washington Wizards, in a non-conference game.",
+     "url": "https://sport1.maariv.co.il/world-basketball/nba/article/2031769/",
+     "source": "ספורט 1",
+     "lang": "he",
+     "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1183832",
+     "gnews_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01SXBxTWNhY3JPWUtTRnlGQ3VVYlJmc01kWDA4S3BZcy1RQWt2TnVIYzN3dUZfbDZ3ajBLMkROUjhJaFY3bjZqTTZiUGhUV0c4SlpoT0hBUmtMczhiVWFGMEpyUHNWdjVNdU5Ec3l0aUx3YU0?oc=5"
+    },
+    {
+     "title": "חבר חדש לדני אבדיה: גארי טרנט ג'וניור חתם בפורטלנד",
+     "summary": "Gary Trent Jr. has signed with Portland, according to YNET.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/hjpzph311qe",
+     "source": "YNET",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/26/BkWk0h2Wme/BkWk0h2Wme_0_79_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WYkVkai1lMmVnRTN4S3d4TFpRaFBLUEhmM0pobUFiR0FoRHEyUy1MYlJETDUwTWZOaThFdEhUOVBEWjVjeDVIY2xxVEhDcG9WcmVlVy1LR2F0S2g1YnUwcTdoa2hUOGN4VlRubGlfaUxsZw?oc=5"
+    },
+    {
+     "title": "Thunder vs. Rockets preview, Dec 27",
+     "summary": "Houston hosts Oklahoma City, which comes in on a road win streak.",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401910195",
+     "source": "ESPN",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sUTRWMjAtamh5N2h4eGhWODBqc3lsZkxZNlBwQnIwUk5iV2wwZVlLd3pkTllCN0doQjJQTkRkZkpGdThWYXdTb3VmMk1JdUJSdTdDWERzSXFCS21rdUotbA?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Investors eye Fed minutes to close out a volatile year",
+     "summary": "Wall Street heads into the final week of 2026 awaiting Fed minutes after a volatile year for US stocks.",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us",
+     "source": "Kitco",
+     "lang": "en",
+     "image": "https://images.kitco.com/img/extract_0_0_1279_720,width_1200,enlarge,format_jpeg/icms/a38de551-3f2a-4d0d-b3a0-9fa10f80323c.webp",
+     "why": "Rate expectations are the main swing factor for the S&P 500 and for long-duration names such as NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTkZuRWQxa0lUN0YyNFVYYVZvV0NUQVZDVlM4cGRaVWVFRGZ5VWFaTXpnZW5aLUNYbzJCaUJYYmY3eHAwcHFmQ3EwYXdTQmVHb05XY2YwSFUtSm85V0V6Wlp1LXh3R3ctbGJndFZJZVRheHFpSEM5eHA4c2Z1RjRWY3M1SDZwTU4xazJNc2RtVmxNVjRIakZkT1F5YkdudFJ3QWF0eHFFY3lmRWNSYWFOYXp5MkpsSVQ1?oc=5"
+    },
+    {
+     "title": "Nasdaq 100 set for weekly fall on AI financing worries",
+     "summary": "Forex.com says the Nasdaq 100 is heading for a weekly decline as concerns about AI financing hit tech stocks.",
+     "url": "https://www.forex.com/en-sg/news-and-analysis/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit/",
+     "source": "Forex.com",
+     "lang": "en",
+     "image": null,
+     "why": "AI financing doubts bear on capex-dependent names in the watchlist such as NVDA, AVGO, GOOG and AMZN.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEtHWk83WHRPcWhqSXdDOE10d3JpNVQ3U0trZ2tIdHRRRmUwd2gzd29OS3JoeHpTMDYzSGJKZW1xdUttclhTTWFFUUtpNkxfOGZtalRxN2ZCVVVSejY1OG1DLUhqNlN6bk1MQXVqUkpkMk9KWlE5eTN5WlAzc09aVU5PVXZ1Wk8wYWsyZDVMNDI5Uk9HR0VoTE1WWFhYdk9pZzdvangwbDA3TnhFLXcwTXU1SnJBSzVmRFE?oc=5"
+    },
+    {
+     "title": "China semiconductor stocks lead losses as tighter US chip curbs loom",
+     "summary": "Semiconductor stocks led losses in China on expectations of tighter US chip export restrictions.",
+     "url": "https://www.zaobao.com.sg/en/news/china/semiconductor-stocks-lead-losses-china-tighter-us-chip-curbs-loom",
+     "source": "联合早报",
+     "lang": "en",
+     "image": "https://cassette.sphdigital.com.sg/image/zaobao/a878e27f64bbbfa139c0270e76c5089309e0d36852a47dadb2ea9f1b7518a599",
+     "why": "New export curbs add China-revenue risk for NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnRhdjBySnpxV1N2RGlBMmh0NklYNUFvWThVdjZhRFhNQTNRWndaOTN3ckJVbjNlVy01Wk9QSjRJLTlqZDM4YjV2blVyUUhqU2FYR2xTbTR4S1k2dENaeWRaVjhkX3I4YUs1SzVLZDgxNUVEWXQ2cHhuZkd0YnFxSC1uTGVjUnRqeXh2NFhpaWotRnRrYmVDV1NXUEpGVTZYemFZdDJ5enc?oc=5"
+    },
+    {
+     "title": "Goldman Sachs 2027 outlook: tech cheap on earnings, expensive on cash flow",
+     "summary": "Goldman Sachs describes tech stocks as cheap by earnings but very expensive by cash flow, with AI trading shifting toward applications.",
+     "url": "https://news.futunn.com/en/post/1008258716/ai-trading-turning-to-applications-goldman-sachs-outlook-for-tech",
+     "source": "富途牛牛",
+     "lang": "en",
+     "image": null,
+     "why": "Points to valuation risk for large AI spenders such as GOOG and AMZN if capex keeps outpacing cash generation.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0xWb01kdHhCcEMxZEF4d2JmNU12R0J0QTcyRGpJNTFPWUs3RGRGMnB6bHdBWWYxZ21qWVR5cExOMi04YzU2VXJXb25uVTFBMS1YemZVMGtkZlFVc3lZOEdWZkRidHpCVFRtVGJBdWp0YWhvUDhpNUR3MzJKREhVNjFFd3lPaXlsY2RXbE80aEN5X3BrcjM2YXZfUVdMdzdpMlgzOXAzQThYNlhD?oc=5"
+    },
+    {
+     "title": "Dollar heads for best year since 2022 on Fed rate outlook",
+     "summary": "Reuters reports the dollar is on track for its best year since 2022, driven by the Fed rate outlook.",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "A strong dollar and firmer rate expectations can weigh on multinationals and affect the shekel and the TA-125.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7430.93,
+     "change_pct": 0.71,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4141.21,
+     "change_pct": -0.59,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.83,
+     "change_pct": 0.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 398.38,
+     "change_pct": -0.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 289.2,
+     "change_pct": 1.3,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 274.21,
+     "change_pct": 0.36,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.61,
+     "change_pct": 0.84,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.42,
+     "change_pct": -1.62,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.95,
+     "change_pct": 0.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 280.65,
+     "change_pct": -0.36,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
