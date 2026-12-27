@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T14:09+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Frontier AI reaches laptop-sized open models about 11 months later",
+  "summary": "A Hacker News post that drew 1,068 points argues that capabilities seen in frontier models show up in laptop-sized open models roughly 11 months afterward.",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source": "Hacker News (1068 points)",
+  "lang": "en",
+  "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "why": "If the lag holds, you can plan for local or on-prem models handling today's frontier-level agent tasks within a year.",
+  "discussion": "https://news.ycombinator.com/item?id=51062875"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks acquires Israeli startup Terra Security for up to $550M",
+     "summary": "Palo Alto Networks is buying Terra Security in a deal worth up to $550 million. Other coverage describes it as the company's 12th acquisition this year, with AI security purchases driving over half of ARR growth.",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTBvZ01aQW83X0gzMm94eDJCRDhPVUo1M2ZzUXMyQ2ljTjFINGpSaEMzNEJlMmhTbzBEY0Q5WEpPelphNVNMSHJMazJ6NGhQUDJSX0hyY2w1YTRydU9KZk1maXZ3bUMxamxYZTdZSGp2RXBaNmxrcm9uX1lUU1phZlpEZENyNjd1VFZ1Q0xRd1pMR3gxVUZtSTEweUMzM3Z4MWFNMGF0dkpJbmtwU1BVRzRSckZmUXI1V0UxX21Tcw?oc=5",
+     "source": "VINnews",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Discount Bank prepares to float Cal at NIS 4b valuation",
+     "summary": "Discount Bank is preparing to float its card company Cal at a valuation of NIS 4 billion.",
+     "url": "https://en.globes.co.il/en/article-discount-bank-prepares-to-float-cal-at-nis-4b-valuation-1001569061",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1685971360/direct/%D7%90%D7%91%D7%99_%D7%9C%D7%95%D7%99_%D7%9E%D7%95%D7%A0%D7%94_%D7%94%D7%99%D7%95%D7%9D_%D7%9C%D7%9E%D7%A0%D7%9B%D7%9C_%D7%A7%D7%91%D7%95%D7%A6%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%95%D7%A0%D7%98_jwpk5j.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2V4bVhXemxhTWdpcndrN0FRYjJndzRsTFE4aHg4c3RZVWlFQTl2NWNrOFlPb3g0YnBWTllfdy1XbUpmcHduX2JIdzdxTzdVSTQwZ0NrX0IwNnExNXhoUlE4TkNzN1k5QzlNNE9oYVBXSVNtazR5dHZHVjNkUDlzSHRvQklWS09zNXlwMlRFVWNZQkVnZHJsYzBTU2t2b1Q2a1h3?oc=5"
+    },
+    {
+     "title": "Israel invests $67M in national photonic chip manufacturing facility",
+     "summary": "Israel is putting $67 million into a national facility for manufacturing photonic chips.",
+     "url": "https://www.calcalistech.com/ctechnews/article/sylnasc117e",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/08/14/SyodBMsOgg/SyodBMsOgg_142_0_1542_868_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Da3dyY0xaenlHUjZNMkVHNnVVLUNIMHJ1YlY0SkNYNlh2WTFWOUNObUJwbWpMeWpRZ2VZZmtHaDNvRElWOS1id1lvNGUzSzFlTU1La2h3TmR4ZUFPRFQ0S0FtdUcyX3lERXc?oc=5"
+    },
+    {
+     "title": "Israel's tax authority adds AI screening for every tax return",
+     "summary": "Israel's tax inspectors are getting an AI upgrade, and every tax return will be screened.",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BT3VnWU85NXVLcEtWTGtpOWJLeDllVkZKZy1FOU5YNkZWTEprRzlhMERuVTZCMnhseW1wclgxNnpkZWFvcWIwbHVSRXdzWUQ4b0NsOXpUazFDamZqaC1vdVlLalpJSjg?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "New Era's Simha: under $200K revenue per employee is an AI-era red flag",
+     "summary": "A CTech interview with New Era's Simha says revenue per employee below $200K is a red flag for the firm in the AI era.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hfv2a2th8",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/24/Hy00NrP5bXl/Hy00NrP5bXl_0_234_2000_1126_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1SFhwdDRJRkxXTVJVaXR1RTBPMkpiZy1FZDFRYmRXaEtXdHM1S1h1azNJZGVMVm45TG0wQW1DNV9CRTlEWlpqbFBReXlIYS1HNVlMU0NBUkxvNFZYeDBrbV9GSzN5aGc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Claude 5.6 released",
+     "summary": "Anthropic has released Claude 5.6, with coverage focused on its engineering-style reasoning. Related coverage refers to the model as Opus 5.6.",
+     "url": "https://medium.com/ai-engineering-simplified/claude-5-6-is-here-ai-is-no-longer-just-writing-code-its-starting-to-think-like-an-engineer-6ca2abe057cb",
+     "source": "Medium",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaXg1ajZUTERCMVVTUXJkOHhxMWdlSEw1ZWZLcDNLc01IeWtKTk9OMHJkUi1ZbHdNblB6blFrVjdoQUZYWjQtT0JvRmNuM3FIUVEtaWhtVy13TXpuNWN6TWxLN1ByRENyeWhmbnlsZlB4OTV4QkZzck5PYkhWekxGWVU1RzRLSTAzb19HWFBrdTFRejJqRXRmYlplc0lveHpaOHpHaGZMdU82QVZDX3c1VWVXTmwtOF9DZ0xqaWlBZ3Y4Ti1vVjVGQ0RDUHhNcU1ZUFBGZXlfRVVESHNqamlVNXRPQQ?oc=5"
+    },
+    {
+     "title": "Claude can save passwords and log in to websites",
+     "summary": "Anthropic has added a saved-logins feature that lets Claude store passwords and sign in to websites. It is a beta rolling out to paid US users.",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWkdKajd4MEFHbm5vc0d4bEYxaUxwNTJsTDhMa1dXdGc0bmltQnZrX0RuNGp2R29jX1FwZXJwRDByLTd5dVRsRUdMbkFxOHB5SUh6NXhXT3dwYTAtYVItVnlUU01fWHNrWG90NXdkd0xjQU9KY3Z5UGJaSS1NQ0hiUUNYZERDZw?oc=5",
+     "source": "www.techtimes.co.uk",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "OpenAI launches ChatGPT for Financial Services",
+     "summary": "OpenAI launched ChatGPT for Financial Services in partnership with brokerages and research firms, including Morgan Stanley and S&P.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-launches-chat-gpt-for-financial-services-in-partnership-with-top-brokerages-research-firms-including-morgan-stanley-s-and-p/cZtaVvERJ6Z",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2280120668_jpg_fa8f332632.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZkN1d210V1doSllsOXg0TU1YNWhQRWQyaUp1TXR2Q3hIZHg0aGR2emhWMHdVU0NOV3VuWHdZUklvNXctMDF3cVBqQTRmZ1ZIMWVfMFRkUHRENTJfekV0N01RWVYwTDlKYWlSOU12cTBleEs4UW5DUDV1SUlveEROdHlpS1R5RmVwNzdKMjFHYU9DOURLSnBPWldZNnVpaTQ3UEJXcU5CNkxfOUJLVElzbHBDZnlUc2drUGcyaUtJdU9WMVBhVFdhWXQ2emFzaGhqX29ZOUtCTmpoLWpTc0lqaWZQbWNfTjg1MzJFWW53NVdEYWY3VTlPVWd5REMzQmw2U3Q1VHktTFRuSndBbmdFdko1cXlsRFNfY2ZNZjlhUXE?oc=5"
+    },
+    {
+     "title": "GLM 5.4 open weights released",
+     "summary": "The GLM 5.4 model has been released with open weights.",
+     "url": "https://appdevelopermagazine.com/glm-5.4-open-weights-released/",
+     "source": "App Developer Magazine",
+     "lang": "en",
+     "image": "https://news-cdn.moonbeam.co/stargate/?w=1200&q=72&p=/glm-5.4-open-weights-coding-workspace-code-monitors-photo_5ni1i2sn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S2JhajR3NE9INGpERzMxVHc3NFA5eGNKOTlDTTVhQkk4YnVwWlh5UUM2Z2VSSkxPdGd5RzhJVDdTVjF5VzVhaXZlRUthX2tqenVSWXV5WDRydUdZdmoyZlVGQlg1UEI2UkVRZ0M4U1g?oc=5"
+    },
+    {
+     "title": "DeepSeek Harness v0.4.0-rc.1 adds session search and per-task auxiliary models",
+     "summary": "DeepSeek Harness released v0.4.0-rc.1 with full-text search across sessions and per-task auxiliary models.",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVozYzRJRW9idHREdHhCWGNVOEpPZU05aWhGMlN6UjFqVVRJTkkzVWVjMWVocFF1YzdVOTY1NkhhUzZMOFZvX003bjZlaTg2Y3ZJR1drMFd2VXFNMEZLN2pqRVlGdnY0RlpseEtfaEFzOVN6RldQOHZ2ZkYxOERwbjhadjlGV2tl?oc=5",
+     "source": "Pandaily",
+     "lang": "en",
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Armin Ronacher's year-end review of agentic engineering",
+     "summary": "Armin Ronacher reviews the current state of agentic engineering and what needs to come next. Simon Willison shares the concern that people who opted out of this approach are the ones whose experience is most needed to guide it.",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "source": "Simon Willison's Weblog",
+     "lang": "en",
+     "image": null,
+     "why": "A practitioner view on where agent-based engineering stands, useful for sanity-checking your own harness practices."
+    },
+    {
+     "title": "3DGameAgentBench: evaluating coding agents under changing requirements",
+     "summary": "A benchmark that follows 65 browser-based 3D games through 529 user requests, where users add, revise and withdraw requirements across turns. It avoids both testing only the latest request and reusing every old test.",
+     "url": "https://huggingface.co/papers/2612.41291",
+     "source": "HF Papers (222 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291/gradient.png",
+     "why": "Its approach to evaluating multi-turn agents when requirements change can inform how you build evals for long agent sessions."
+    },
+    {
+     "title": "Three developer predictions for 2027: judgment, context and discipline",
+     "summary": "SD Times argues that judgment, context and discipline will matter more than hype for developers in 2027.",
+     "url": "https://sdtimes.com/agentic-ai/three-developer-predictions-for-2027-judgment-context-and-discipline-beat-the-hype/",
+     "source": "SD Times",
+     "lang": "en",
+     "image": "https://sdtimes.com/wp-content/uploads/2026/12/iStock-2306423328.jpg",
+     "why": "Its emphasis on context lines up with the context-layer work you already do.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUF8yb1FZeThXS2tsaURMbzhFV24xdmhZRG8tMUNUX1dWeWZ2Nmx3b19ocy1nUHB1TFoyenc4TXQtOTl0dVNoZ2xqZVlPVHVMbEtPQ2JPVExEcEpGNWQwLVgxVmFZcXF1SnQ5THNUXzhCaVZoc3VjSjRwMG1WcXBlWnFlWUY2RVF0Qjk2MjUtaW5QMlNhdkM3a2xENjVLdlhHWlBacXg5em95WVlzQVZoLUhjUmM?oc=5"
+    },
+    {
+     "title": "Autonomous agent project consumes 600 billion tokens in C++ rebuild",
+     "summary": "An autonomous AI agent project used 600 billion tokens to rebuild a C++ codebase, according to TechGig.",
+     "url": "https://techgig.com/news/ai/autonomous-ai-agent-project-consumes-600-billion-tokens-in-c-rebuild/137051787",
+     "source": "TechGig",
+     "lang": "en",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-137051787,imgsize-376942,width-1200,height=627,overlay-ettechmonk,resizemode-75/news/ai/autonomous-ai-agent-project-consumes-600-billion-tokens-in-c-rebuild.jpg",
+     "why": "A reference point for the token cost and scale of long-running autonomous agent runs.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVllmVExDcXZ6RDdoRkNLOFJVTmw0aEZKUTRLRFhMbEJBMHNONXQzcXVHbnVWbVVYSDZNVUhzZy1sdEFTMks2SlhSWFNkcC1reWlDUFN4a01EbklzTngzNE5xcTBlb2NtaW9CY0laT0J1SXJvYXRaQUV4VjNXTlRYZGM5dGJEZ01DdXpyeGJKMVQ4U3cyYU5yd0hPeldUUVlPZHpiamQxSFg1d9IBrwFBVV95cUxPUGhrSmQ5RlpuSkRiSWxVNmozcTlYRV9qNDBVOHpUa1phblQ1R3lyT0RYMlZ5c1JjZnVqRzRVb1hzXzRpbGhGMmQ3ekRJV1RzdnlZVDdRXzlsdE1ZRjM3WmtoWkNkTXM5cmlmNEMxQl9ncEdNU21ieHNwTEJCVDNSOHV0ZERxd1l0ekM2Vnp0YXlXekpReFZqZlkzWl9EMGVfNVFkc01CUzk0NGw2dmx3?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "pingdotgg/t3os: an OS for your agents",
+     "summary": "An early-alpha project (1,508 stars) described by its author as an OS for agents, with a warning that it is sloppy.",
+     "url": "https://github.com/pingdotgg/t3os",
+     "source": "GitHub (1508 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
+     "why": "It comes from a known developer and shows one take on an agent runtime, though the author flags it as alpha."
+    },
+    {
+     "title": "FTLC: a C and C++ compiler",
+     "summary": "A new C and C++ compiler with 1,308 stars on GitHub. A related Hacker News post drew 181 points.",
+     "url": "https://github.com/rysana-os/ftlc",
+     "source": "GitHub (1308 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/rysana-os/ftlc",
+     "why": "A fresh compiler project getting real attention, worth a look if you work with C or C++ toolchains."
+    },
+    {
+     "title": "smooth: bar, panel and window switcher for Windows 11 in Rust",
+     "summary": "A Rust-written bar, home panel, Start menu and window switcher for Windows 11, with 7,430 stars.",
+     "url": "https://github.com/fursonek/smooth",
+     "source": "GitHub (7430 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/fursonek/smooth",
+     "why": "The most-starred item today, a desktop shell replacement worth trying if you use Windows."
+    },
+    {
+     "title": "Show HN: Touch screens for Home Assistant with ESPHome and LVGL",
+     "summary": "A Show HN project (243 points) for building touch screens for Home Assistant using ESPHome and LVGL.",
+     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+     "source": "Show HN (243 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/7c123a9ef046df864aff370436322685a64741615229239f07da6ea2eb50d4e3/MaxGramser/homeassistant_espscreen",
+     "why": "A practical home-automation build with strong Hacker News traction.",
+     "discussion": "https://news.ycombinator.com/item?id=51059526"
+    },
+    {
+     "title": "open-ui: curated real-world UI interactions and motion patterns",
+     "summary": "A curated collection of UI interactions, motion patterns and design guides, with 5,172 stars.",
+     "url": "https://github.com/21ar/open-ui",
+     "source": "GitHub (5172 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/21ar/open-ui",
+     "why": "A reference library for front-end patterns when you build interfaces for agent products."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija reveals personal struggles after worst game of the season",
+     "summary": "After his worst game of the season, Deni Avdija said he is dealing with personal matters outside basketball and has no excuses.",
+     "url": "https://www.ynetnews.com/sport/article/syurqx0bqg",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/26/BJuLw5pWml/BJuLw5pWml_0_279_3000_1688_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hR3B0dnRtdThGMTU2VTZzcTU4QjlkbklHV2VnUUZjVHFlN21qOGJiTGx5OXZmZ1JiRWVhTnFVOHVaMmtsUm5ya2Y0ajJ5Qm5BbFd5dldqdVJxblFSbEE?oc=5"
+    },
+    {
+     "title": "השבוע קבע מאמנו של דני אבדיה שהוא בין 15 הטובים ב-NBA. הערב הוא השאיר אותו על הספסל בדקות ההכרעה",
+     "summary": "Avdija's coach said earlier this week that he is among the NBA's top 15 players, but kept him on the bench in the deciding minutes of the loss to Washington.",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80dV9pOWhyLUhNNVVzdTUyTi1sMUxpZjlreWx6MFNJbVBzbmNzSjlwWFhvc0VLR05XNVo5REdJMGt4NjNWYVBYNG5YTWU4aVVpMm1JNzQyb1lHVnpnRGVPZ0JCTDM?oc=5",
+     "source": "כאן 11",
+     "lang": "he",
+     "image": null
+    },
+    {
+     "title": "Avdija became a star in Portland; the debate over why not in D.C. continues",
+     "summary": "The Athletic looks at Avdija's rise in Portland and why it did not happen during his time with the Wizards.",
+     "url": "https://www.nytimes.com/athletic/7889393/2026/12/26/deni-avdija-trail-blazers-star-nba/",
+     "source": "The New York Times",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJLWGRVcFAyZHd6TXFPSG5jQThKeWxQRy10d1piVVl4c2l2OTZkaVZLY1hZSk02dWF3MlYzZVNwU1B6T21HR2RsNTF2c3Jlajlrd1E0UGZxMkVPalpib0M0ajF2RHc1UEphQjBTa0NYcHlnb1ZBZGpFakI2MGctY1BySU5wS3BqYWtyalVObXE?oc=5"
+    },
+    {
+     "title": "Udoka discusses Rockets' clutch-time struggles ahead of Thunder game",
+     "summary": "Rockets coach Ime Udoka spoke about the team's struggles in clutch time and the matchup with Oklahoma City on December 27.",
+     "url": "https://www.si.com/nba/rockets/onsi/ime-udoka-discusses-clutch-time-struggles-and-matchup-with-thunder-01masngdsdpg",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4735,h_2663/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01mat31rd77rts1wacpf.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbG9VUVlCY2pwb080NzZDek5PRVItMmlEelRMd1JXQ0NzOU9jYThlYjA5eVFNTGF1aUFTUEIzRG1lQmRHRWV3X05nWUpLOUNGa2hrYmpsWm10NGs4YnlNS2lTdlNSTG5KLWlLdHFsQnByNkowNmRnN25WZ2YzOGJmei1xMEFNOFBwaUFIRjFiNE44MTA0YWt5Z0RSMDZ5XzA0UFBteUktSGl1bGVmcnlqVjZxRGExQQ?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "POR",
+      "score": "113",
+      "winner": false
+     },
+     "home": {
+      "abbr": "WSH",
+      "score": "123",
+      "winner": true
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910187",
+     "player_line": {
+      "name": "Deni Avdija",
+      "min": "34",
+      "pts": "9",
+      "reb": "6",
+      "ast": "4",
+      "fg": "3-11",
+      "3pt": "0-3",
+      "pm": "-17"
+     }
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Week ahead: Fed December minutes due, Tesla deliveries expected at record",
+     "summary": "The final trading week of 2026 brings the Fed's December minutes and Tesla delivery numbers, expected to be a record, as US stocks wrap up the year.",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362136-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey",
+     "source": "TradingKey",
+     "lang": "en",
+     "image": "https://resource.tradingkey.com/cms_uploads/img/20231027/d57adc47e6ce0def379f5ea22be72c3b.jpg",
+     "why": "The minutes could move rate expectations that drive S&P 500 and mega-cap tech valuations, including NVDA, GOOG and AMZN.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0RSbUtmZTN4al9JdEdIYS1QakxlNVVqck41TnJEMjBkSDMyQm5kcmhPc3g0ck5jU1RyLWo5Tm1PODBwYmVFTF9BME1yQTRZb1k3ZnVlUnZlSGpsRW9IMnR5akd2TGNVVWpHMzJ3dFRjWV82LTBuM3NyOGZKcHB6cTlrVHVaQjJXdW9NQnA5cTFoVkJfbkxocFJURm5Id2p2bkdTWUppSk5wVlM4anFqRG4zSjZDdnoyNXNBVE9obmlldnc2X1NYSWFJdG1KTHozWlExQi1QQXdxa1lKNzZNRmdxY3pSdw?oc=5"
+    },
+    {
+     "title": "Wall Street braces for two potential Fed rate hikes in 2027",
+     "summary": "Coverage says investors are preparing for the possibility of two Fed rate hikes in 2027, a risk to US stocks.",
+     "url": "https://stocksdownunder.com/us-stock-market-fed-rate-hikes-2027/",
+     "source": "Stocks Down Under",
+     "lang": "en",
+     "image": null,
+     "why": "Higher rates would pressure long-duration growth names such as NVDA and AVGO, and rate-sensitive utilities like NEE and CEG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
+    },
+    {
+     "title": "10-year Treasury yield tops 5%",
+     "summary": "A Yahoo Finance piece says the 10-year Treasury yield has topped 5% and looks at US bank stocks in that context.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-focus-070727940.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/6ad9955df7384d6322796fbd2af994e4d96f46f9c99f247fd0278c04ba90e786/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe5fb49c70bbb1f4ab69554e66b369323.jpg",
+     "why": "A yield at that level raises the discount rate on tech and sets the macro backdrop for the S&P 500 in 2027.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5"
+    },
+    {
+     "title": "Tel Aviv: main indices weaken despite gains in banks",
+     "summary": "Globes reports that Tel Aviv's main indices closed Friday lower even as bank shares rose.",
+     "url": "https://en.globes.co.il/en/article-fri-main-indices-weaken-despite-rises-in-bank-stocks-1001569055",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://images.globes.co.il/images/NewGlobes/big_image_800/2018/Globes_Archive_800x392.2018729T150619.jpg",
+     "why": "Shows the TA-125 ended the week soft, with banks the main support.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWXNNZ3IxeWdadW43elR6Zi1fY3AwR2prbUtkRmFoWGV0aWY0aTB0VVlyTWJZcDA4dmJLSVBKa3R4SHJMU082NUl3cGRILUctbjgxZVVEQ3EycS1lX1dhRkl1U3Vtb0F5b1hLSmJ5YW9GVTZiQ19yM2lTV2J4eTN1WlNNV3lUNzhSMWRVRjVndWxyMHJoZm5xc2I1YTVPM3M?oc=5"
+    },
+    {
+     "title": "4 ימי מסחר לסיום 2026: הבורסה בת״א מתברגת בצמרת העולמית והשקל ממשיך להתחזק",
+     "summary": "With four trading days left in 2026, PassportNews says the Tel Aviv exchange ranks among the best globally and the shekel continues to strengthen.",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTUlRqbnQzZ1g1anVWWF9iMTU1ZWpNZFpEQzRTLThUUWRpUnpRQ2p1T0JMR0JmVzhrMGVOZW5DOE5HdnMwbTFlRTU3Y3VNYUlYbTJ3?oc=5",
+     "source": "PassportNews",
+     "lang": "he",
+     "image": null,
+     "why": "A strong TA-125 year plus a stronger shekel affects returns for local investors holding USD assets."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7430.93,
+     "change_pct": 0.71,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4141.21,
+     "change_pct": -0.59,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.83,
+     "change_pct": 0.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 398.38,
+     "change_pct": -0.32,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 289.2,
+     "change_pct": 1.3,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 274.21,
+     "change_pct": 0.36,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.61,
+     "change_pct": 0.84,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.42,
+     "change_pct": -1.62,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.95,
+     "change_pct": 0.5,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 280.65,
+     "change_pct": -0.36,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
