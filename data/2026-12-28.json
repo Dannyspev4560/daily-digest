@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T16:52+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Hidden data-collection module found in Claude Desktop, now disabled",
+  "summary": "Developers digging into the Claude desktop app found a hidden module with spyware-like features that collected data about the user's computer shortly after login. Anthropic has already disabled it.",
+  "url": "https://mezha.ua/en/news/anthropic-claude-spyware-318633/",
+  "source": "Mezha",
+  "lang": "en",
+  "image": null,
+  "why": "If your team runs Claude Desktop or builds on Anthropic tooling, this is a reminder to audit what local clients do on your machines.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pYTUwVDZ4Y1ZIT0JrQjdFV1BkZ25LZ01TZE5GaGhwU3JVZkhRZDdEX1Z3S1dFRG44enpTZ1pKSjNmaXFvQ1lobTllZlNWbTRaakhMYjY2RE1EX3hickxtanlRR3VlcDNK0gFuQVVfeXFMTVROaWdyWEdXYmNPbmsyZFFObkQ3cGMzY0VDTXFxWHh3MDBvekxnX3pMODJxXzVpaVR1b1JfUEZyZTItSmpiMzZocHdQY1ZlbHIyWUF3RnpCOFpfZm1SR3pFcGN2YnNlS0JlajB2TWc?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Palo Alto Networks to acquire Israeli startup Terra Security",
+     "summary": "Palo Alto Networks plans to acquire Terra Security, an Israeli cybersecurity startup, according to The Jerusalem Post. Channel Insider also covers the planned deal.",
+     "url": "https://www.jpost.com/business-and-innovation/article-919492",
+     "source": "The Jerusalem Post",
+     "lang": "en",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752527",
+     "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5"
+    },
+    {
+     "title": "Israel to build AI infrastructure lab in Western Negev with $12M",
+     "summary": "Israel is setting up an AI infrastructure lab in the Western Negev with a $12 million investment.",
+     "url": "https://www.calcalistech.com/ctechnews/article/v6hkextu8",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/06/02/ByINmr2efl/ByINmr2efl_0_118_1400_789_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SeDc2RzZIbUJyZkNjbnE0OWtlaEdyRTM4WFFCU3l0WXZxenFoUzJXWDNOZEQ3bWRNT1FnQlI0Ym01QzZmdGN5aDJRZjJxMmpGQVFUWXJyZkc1aVpxbm1oc3B3OW5wSTA?oc=5"
+    },
+    {
+     "title": "יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים ושמות",
+     "summary": "A study of thousands of Hebrew apps built with vibe coding tools found dozens with ineffective password screens. Hundreds of ID numbers, passports and candidate notes were left exposed.",
+     "url": "https://www.geektime.co.il/vibe-coding-israel-paperdoor/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2025/09/TZ-TEHUDAT-ZEHUT-ISRAELI-ID.jpg"
+    },
+    {
+     "title": "Up to 15,000 bank and insurance employees seen losing jobs",
+     "summary": "Globes reports that up to 15,000 bank and insurance employees are expected to lose their jobs. Separately, Hapoalim expanded its retirement plan to 1,450 employees.",
+     "url": "https://en.globes.co.il/en/article-up-to-15000-bank-and-insurance-employees-seen-losing-jobs-soon-1001569225",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798379256/P-8_d0f5pr.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFJxV3NfeXdlWEdyNENmeXlyT09jMFB0OWdTeTlJT0JFRnRoMHl3YUFxVkdZMkVLLXdIV2VtZGo0TTZnSTByMzd3Y3RoS0ItZTFhTmh0cDA0UDJJTzY0cV92YTdLX19YODdvZ0pBODBqOWV0ZW8yR2VnSFVJS2JRQTRVU2dJdjFmckZLamlqYk1NRjhwejVldXJwXzdOMkhrT2MtRFhiVnVfdWQ4?oc=5"
+    },
+    {
+     "title": "Liquidity recovers full $20m debt from OpenWeb",
+     "summary": "Liquidity has recovered the full $20 million debt owed by OpenWeb, according to Globes.",
+     "url": "https://en.globes.co.il/en/article-liquidity-recovers-full-20m-debt-from-openweb-1001569090",
+     "source": "Globes - Israel Business News",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1793900989/20261012-IMG_5030_k9nrem.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHZsUHE4c3JRbm84bzczVVZwbzc3M1V1c1ozczZUTUdUZXlKVnIzNUk0NnNzNlIyVDVlRnh2V2Y0MjNsYklxc2FzZm9hdV96ZjczWllXSk1NRlZydS03bW4wWXg3c0s1Zk9ZeVZQVVctYVozOUZ3ZWN0WEtuYlpsYnhyLXFwY0FxUFJXUDZLQzQwUVc5Umc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "Anthropic restrictions on new Claude Opus draw backlash from Nvidia, Hugging Face",
+     "summary": "Restrictions Anthropic placed on its new Claude Opus model have drawn criticism from Nvidia, Hugging Face and developers.",
+     "url": "https://ukrmedia.news/en/science-tech/anthropic-claude-opus-pretraining-block-backlash/",
+     "source": "UkrMedia News",
+     "lang": "en",
+     "image": "https://ukrmedia.news/wp-content/uploads/2026/12/anthropic-claude-opus.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkM5X1VUZXJDTGJhaXhmRVoyQlZLWUEtdmNUNEo1eTdyMVpSeURsY1Z3LV9COHozdXNwcDF5QzBQZzNiOTVmbjlKRENXQmxNVzRQMDl4V0RROGw2VGI3Uy01VjJGdFJJVVFtYmJ4UGdOb282d2RGQWROdjljcjhPemFwVmwtdFZHbDlsRUJDMXk?oc=5"
+    },
+    {
+     "title": "DeepSeek uses Huawei chips for model training for the first time",
+     "summary": "DeepSeek has used Huawei chips to train its latest model, part of China's push to reduce reliance on Nvidia. Moonshot is also reported to be adopting Huawei chips.",
+     "url": "https://finance.biggo.com/news/ea645dc4-861a-4c01-9ce9-7595e80e00f4",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/u6AOZqI9loNfkidmTW8V19nsczfVzONBiNgkCb0YLYg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2VhNjQ1ZGM0LTg2MWEtNGMwMS05Y2U5LTc1OTVlODBlMDBmNF8xNzk4NDM5Njg2X2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5"
+    },
+    {
+     "title": "Chinese models top US models in platform usage for 35th week; DeepSeek has over half of tokens",
+     "summary": "Weekly AI model platform usage rankings show Chinese models ahead of US models for the 35th straight week. DeepSeek alone accounts for over half of token volume.",
+     "url": "https://finance.biggo.com/news/1f73efb8-9596-4583-a3f3-f11c405cd781",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/xfOxQRu2LsfN0dgqqhhRB6Eol_VtyfYbtxSj83w8_QU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzFmNzNlZmI4LTk1OTYtNDU4My1hM2YzLWYxMWM0MDVjZDc4MV8xNzk4NDQxOTE1X2RlZmF1bHQuanBn.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DNTlkeS1XUzd3UWMyM0NvX0xoampBWE0zb19vczZVdm9FR1dtbUQzWVRwNkw0eGRMZWpUOTljRmdMQ0JxaDRQamtHeTVpTHAyVEJYU0FkWnpnUVVqMmtCcm4xbnNRRnlOVUNEWnFHamRPRVQxdVE?oc=5"
+    },
+    {
+     "title": "Google DeepMind adds cryptanalysis safeguards to Gemini",
+     "summary": "Google DeepMind published dedicated safeguards that limit Gemini's cryptographic hacking capabilities.",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source": "Google DeepMind News",
+     "lang": "en",
+     "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+    },
+    {
+     "title": "Anthropic's AI filed 85,077 bug reports; humans still have to fix them",
+     "summary": "PPC Land reports that Anthropic's AI filed 85,077 bug reports, and the fixing still falls to people.",
+     "url": "https://ppc.land/anthropics-ai-filed-85-077-bug-reports-someone-still-has-to-fix-them/",
+     "source": "PPC Land",
+     "lang": "en",
+     "image": "https://ppc.land/content/images/2026/12/anthropic-oss-scanner-85077-bug-reports-25-percent-patched-copier-memo-avalanche.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlg0TWpGeEFsa2c4eUd4WHNZZDJIVjQ3VU83dkxvb1VjZWF3bkZhLVVRWk43cEluZUsyakV0RVktR2NkSDlFcGJ3UkhLOVVqSTdtSmtENzJjYmQ4SFVUS2NrdFZNR2pHREtQVkpFZzRCZTc4Z0xvenBQZEFmS1ZXVzRVYjdQUzF6dGdzRVlOVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Prepare production tables before AI agents query them: catalog, semantic layer, evals",
+     "summary": "A Towards Data Science piece on getting production tables ready for agent queries using a catalog, a semantic layer and evals.",
+     "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+     "source": "Towards Data Science",
+     "lang": "en",
+     "image": null,
+     "why": "Maps directly onto building a context layer so agents answer free-form questions over customer data reliably.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmtuVnFiTFlMekRKbG9VUngwMUxXYmw4Z25MVm1VRjIxd3QycHpIUEphaWU1TmtWMDJITm52NDZqeTNaM2pheU9sTGVlRFNHaldfR1BDVHJZRUdUaHFDUmd3My0xb3hBb19JTVhibFZ1QmFraGhITGtRTDlYOE9MRUtickhpaWdGRjZaSzk5a0lqU050bEc4MHJvdmo?oc=5"
+    },
+    {
+     "title": "CLAUDE.md, skill, subagent or prompt: same rules six ways, measured",
+     "summary": "A HackerNoon author gave Claude the same rules in six different forms and measured the results.",
+     "url": "https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured",
+     "source": "HackerNoon",
+     "lang": "en",
+     "image": "https://hackernoon.imgix.net/images/R4wsbPS5sLRmPKPzOZLOzxdFQOA2-ig93bx3.png",
+     "why": "Gives empirical input for deciding where instructions and rules should live in an agent harness.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUk5vLTM2SEFMdllvSnMxTEpMMUVNSHJsdHVlejE0b2o0N0VadURGY2lEbUtCNnVZX1VWbktYY20tYjhjRlQyRTBWU3hMRnZqTTFUeFJyNDN3Z19zd1JtYlRsZ2JETWFFeDZpd1dUTmFoQlpBbXkzd1lkdF9UXzRxNGFmYmRpTzd4ME1ST28zYTNQRzk0N19iQ19yZ1RiaHdIeTVvUktwM2k?oc=5"
+    },
+    {
+     "title": "BenchSage: executable agent benchmarks from plain-language requests",
+     "summary": "BenchSage is an autonomous pipeline that turns a plain-language request into a verified agent benchmark, addressing the cost of hand-building test environments.",
+     "url": "https://huggingface.co/papers/2612.40707",
+     "source": "HF Papers (2 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40707/gradient.png",
+     "why": "Could inform how to generate and verify evals for data agents without building each environment by hand."
+    },
+    {
+     "title": "SteerGen: steering LLM agents with data-temporal policies",
+     "summary": "SteerGen guides LLM agents to follow domain policies across multiple tool calls, and gives corrective guidance after a guardrail rejection instead of only flagging the error.",
+     "url": "https://huggingface.co/papers/2612.39241",
+     "source": "HF Papers (13 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241/gradient.png",
+     "why": "A pattern for guardrails in an agent harness that help the model recover rather than just block it."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Qwen4-35B-A3B tops Hugging Face trending",
+     "summary": "Qwen's image-text-to-text model has 12,061 likes and about 583K downloads.",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "source": "Hugging Face trending (12061 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "why": "A trending small-active-parameter open model (3B active, per the name) that may be worth testing as a self-hosted option for agent workloads."
+    },
+    {
+     "title": "Lightricks LTX-2.5 image-to-video model",
+     "summary": "LTX-2.5 has 17,694 likes and about 3.8 million downloads on Hugging Face.",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "source": "Hugging Face trending (17694 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Lightricks/LTX-2.5.png",
+     "why": "The most-downloaded trending model today, useful to know about if you need open image-to-video generation."
+    },
+    {
+     "title": "NVIDIA Nemotron-Labs-Cascade-3-30B-A3B",
+     "summary": "Nvidia's text-generation model has 1,249 likes and about 23.7K downloads on Hugging Face.",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "source": "Hugging Face trending (1249 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
+     "why": "An open Nvidia model in the 30B-A3B class that could serve as another candidate for local agent inference."
+    },
+    {
+     "title": "OpenFactory: one terminal for Claude Code, Codex and Grok",
+     "summary": "OpenFactory (834 stars) connects several coding agents in one terminal, with one AI building and another reviewing while you make decisions.",
+     "url": "https://github.com/AgentlyLabs/OpenFactory",
+     "source": "GitHub (834 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/AgentlyLabs/OpenFactory",
+     "why": "A concrete multi-agent builder-reviewer setup that runs on AI plans you already pay for."
+    },
+    {
+     "title": "Claude can now save passwords and sign in automatically",
+     "summary": "Anthropic's Claude gained the ability to store passwords and sign in to sites on its own, and Mashable advises caution about allowing it.",
+     "url": "https://mashable.com/tech/claude-passwords-logins",
+     "source": "Mashable",
+     "lang": "en",
+     "image": "https://helios-i.mashable.com/imagery/articles/07y3dCpFdSoqKpPmEibN94P/hero-image.fill.size_1200x675.v1798019606.png",
+     "why": "A usable browser-agent feature today, with a credential-handling risk to weigh before enabling it.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyb0JFNXV5bWtUbkd2WGZqMEJfUTd2NllQb09SQmRRdkJTaWJfTGVQSWZ1MDJoWGNjVE5wNzFvX0lvQWJTSy1qUnYtaG9lYy1fYXhtSUxURDdkcWdUeXc?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Pistons beat slumping Trail Blazers 104-97",
+     "summary": "Reed and Thompson led a short-handed Detroit to the win. Avdija's poor efficiency continued, per CBS Sports and RotoWire.",
+     "url": "https://www.bigrapidsnews.com/sports/article/reed-and-thompson-lead-shorthanded-pistons-to-22599252.php",
+     "source": "Big Rapids Pioneer",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU5FdmQ5LVRhS1FleWtRTlZ0Skk1NUNZNk8yaWhGb0U0OGtsNU9PdUhWOW5iM051dW1mNlA0S1A2azRpRXFJeGdmMGVyYzFFRU53U2ZxRk14RTdBQ19jLXhUU1JJRHlmVE94d0NwVlJPY3ZLTUVQUVl4cVo4QVUtazZMSlpqUEQzaFZhMnF0WlNOQU9XRkxjNEpTNWp3Zlg4aEdEYm93?oc=5"
+    },
+    {
+     "title": "מה עובר על דני אבדיה? כוכב הכדורסל חשף: \"מתמודד עם דברים אישיים\"",
+     "summary": "Avdija said he is dealing with personal matters amid his slump in Portland.",
+     "url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s1/1134492/",
+     "source": "כאן 11",
+     "lang": "he",
+     "image": "https://www.kan.org.il/media/nzfny3xd/%d7%9b%d7%aa%d7%91%d7%94-3-%d7%90%d7%aa%d7%a8.jpg?rmode=pad&width=1200&height=630",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNNVowUTk4amJqSzM3ZTFZMEY3QVBnM0I3aXliXzlzTGNFT3dXSl9Odl80YVBXc3NuUHBmNU8yaVpBQzAzcEZxbkozeE5tMGRfT2JDTDRUR0hoZGp0N0x3VWlTeUxTMFhUZG1wTmlfS0hHUzhXQWc?oc=5"
+    },
+    {
+     "title": "Thunder beat Rockets 119-102 in season's largest upset",
+     "summary": "Oklahoma City, a 17.5-point underdog, beat Houston in the Rockets' worst loss of the season.",
+     "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+     "source": "ESPN",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcllUalNBWFNDeF9rZ3hyMklZZGt2YWZheG1JTDdhRUV0NFg1MEd1dlNWdDNTLVVzZllwR1J0VnRYcHJnb3Axcmc5MlFOMlZNeWFCekozaEpydnBUMXk0OUtLRUxUNUd0bEU1ajRDU084Rmp6VWt4bE1PNHFLTGJQRHZ1LVpXVXdPOWpFM2x2N2JPdkRscnVVMXUtY09rdw?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "US bull market under pressure as 2027 kicks off",
+     "summary": "Reuters reports that the US stock bull market faces pressure heading into 2027. Investors are also watching Fed minutes to close out a volatile year.",
+     "url": "https://www.reuters.com/business/finance/us-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Sets the tone for the S&P 500 and big tech positions on the watchlist going into the new year.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5"
+    },
+    {
+     "title": "Nvidia heads into new year with several bad omens",
+     "summary": "Barron's says Nvidia stock enters the new year facing a set of negative signals. Other outlets note the stock is down about 24%.",
+     "url": "https://www.barrons.com/articles/nvidia-stock-china-chip-exports-trump-3027daaf",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Direct read on NVDA sentiment, and a possible driver for AVGO and the AI chip group.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5"
+    },
+    {
+     "title": "Amazon looks like a deal even with $220 billion in AI spending",
+     "summary": "Barron's argues Amazon is attractively valued despite $220 billion in AI spending.",
+     "url": "https://www.barrons.com/articles/amazon-stock-ai-spending-474486fc",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to AMZN and to the broader AI capex debate across the watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuNGdQSHU4YkY2b1Y3UDhPTEo4bHdabDdPVUVOR3hCNzRZZ2ZQTXhBMlpORmxlemQzckREZWhqeVZpMXY0OE5IRFE5WXVrWDhHUklwTHBRWFE4YThGQ0x0ZXJzSEtqMmx6T3lSTkZ6V1BsWVJH?oc=5"
+    },
+    {
+     "title": "BoI governor's exit hits Tel Aviv shares; government said mulling VAT hike",
+     "summary": "The departure of the Bank of Israel governor sent Tel Aviv shares lower, and the government is said to be considering a VAT increase. Globes reports the shekel weakened sharply.",
+     "url": "https://www.timesofisrael.com/exit-of-top-central-banker-sends-tel-aviv-shares-sliding-government-said-mulling-vat-hike/",
+     "source": "The Times of Israel",
+     "lang": "en",
+     "image": null,
+     "why": "Affects the TA-125 and shekel exposure in the near term.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclVyRl9qM2wzUUdEVXAybDFTRUU5VVkwQmlGVmpHWkVyZWhfdHZfMWFLaU1qRnhKZHEwQ2RuYzA0M0V4X3ZIUW1SdVlxdmxDWlJSR1o0bjdCSDBVa0syQzJ4XzlHVWlLXzRzUkI2b05wVW1xM01WTFYteHJWQTNYbzEtclFJNUtnRFFxNXJhcGR3RDdBRzBVcHJOa3FMV3YydndieThEZzlDRkt2MXJEOEQteXFsMjJKYjJDZtIBwgFBVV95cUxOZkw4YXcxenQwZmpwMGdrWjA1RUtwaWpoUTZOUFBoU2I0WWVxVEJ0RkM5Y3ItaUhIRm1SQkQzaDJCcExsQkk3aVhUYWtqaHpLQnFzclozeUUzclFNU1hQelZHcFFOOTd3VHRoMmlYY1RtaDFqT294TnluNEZoNjVpUi1KYk1JNDZYNjBJTm9nVHF6d2J2Z1Nka01EdUs4RkJ4cGt4UWZhN29nYmdUT3ZIV040WU9RN3pxbmFnNG95YnJVQQ?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7391.82,
+     "change_pct": -0.53,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4095.21,
+     "change_pct": -1.05,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 139.26,
+     "change_pct": -1.81,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 397.32,
+     "change_pct": -0.26,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 284.37,
+     "change_pct": -1.67,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 273.01,
+     "change_pct": -0.44,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.01,
+     "change_pct": 1.01,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.46,
+     "change_pct": 0.02,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 84.18,
+     "change_pct": 0.27,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 277.13,
+     "change_pct": -1.26,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
