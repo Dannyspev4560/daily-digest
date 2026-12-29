@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T15:59+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic disables hidden device check in Claude Desktop after spyware accusations",
+  "summary": "Anthropic turned off a hidden device-inspection test in Claude Desktop, called Umber Finch, after developers accused it of being spyware. The component could tally keypresses, check open ports and scan hardware to detect misuse, and Anthropic has removed it.",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFlUSlVWbm96OU5lZHZNcjJkbWx2d3oxTHB6VHZpX1Q5M3dWcGs4SEdYY3RMMGt6QUQ1MWNRU3huQ2M3azk0SUlvajgwd2t0dmlIWFhOYmpEWEtpYUo0M1A4VXJ5Y1haMW9DRDF2elRMUHpBOWk4QlhnZ0NRMDhsdWtQWS1pdElqcE1FajFIQi1Vd055YVFIMWl0dGprdw?oc=5",
+  "source": "Yahoo Tech",
+  "lang": "en",
+  "image": null,
+  "why": "Claude is likely part of your own stack, so this is a concrete case of what a vendor client can collect on your machine and your users' machines."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Isracard to acquire digital bank One Zero for up to $262 million",
+     "summary": "Isracard signed a memorandum of understanding to buy One Zero for NIS 750 million, a deal that could reach NIS 870 million, with NIS 300 million in cash. This came a month after Amnon Shaashua denied reports that he was seeking a buyer.",
+     "url": "https://www.calcalistech.com/ctechnews/article/8bvcilfye",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/01/H100iXYhJ7l/H100iXYhJ7l_0_0_1800_1014_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uZkpmOUlDa0dxd01hWTluWXhtc2t1UnpqVUNmanA1SVFjNUFfQmlQUWxPRU5lYTF0UEJpWEpoal9nRVNjYVR4SUxMUXhnZUJBcFF5dzZTeEZheU5vM19FYTBwdEhoNnc?oc=5"
+    },
+    {
+     "title": "Two Koi founders leave Palo Alto eight months after $300 million acquisition",
+     "summary": "Palo Alto Networks bought Koi for $300 million, and two of its founders are already gone. A separate CTech report says the founders are preparing their next startup.",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeE9UVXB2MUFFR2FzbERIY0ZTUHFXSzV2cE55WjAtNDN4bEZoN0ROVEhUY1NvQWJLbVZ0UGFSSklzUjY3bzQ4d2FpQVlENVBkRWhhU0MtckMxaGk4NnpnTzRnSkdvLW8?oc=5",
+     "source": "CTech",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Palo Alto plans to acquire Terra Security",
+     "summary": "Channel Insider reports that Palo Alto Networks plans to acquire Terra Security, and looks at what partners can offer around the deal.",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2wtV193UkYxTzZTYWEtRDJwa3NzN0txTFVQQWlTSmpMb1pFVWNtR2xEeURpTmVjbEpEY0xwZkJQM1p2YjkxYnJfV3M5QzZDcGN5M3IzMF9Qb3FYWUE4Mk1xSkRmR1pEYVBfdnBocXplSWgwVS1idW9nS2ZwN2I5LUU4RjFVeFdSdm1CTXh3NDZLYlczZ3c?oc=5",
+     "source": "Channel Insider",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "IDF plans 10,000 ground robots and 1,000 autonomous naval vessels",
+     "summary": "The IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels, according to CTech. The plan is tied to the new robotics and autonomy branch the army announced this week.",
+     "url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/06/SJVWef7eQg/SJVWef7eQg_62_0_1517_854_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFUl9vTy1VaWJWOFRYZXJxUHBXYzV4azRaMVlyRVU4VTdjRDM1b1BhR05hcEMxYkhPMDF5VGJxcnAwN01fajNyQXdlX19LbjNwQThXTDM1WmZJYkFzdy1WczJHeGh4Z0w3?oc=5"
+    },
+    {
+     "title": "Nayax raises $90.5M in debt to refinance parking acquisition",
+     "summary": "Nayax raised $90.5 million in debt to refinance the acquisition of a parking business.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWtlUHo1SXNZUFRWakZ0S0dmSjNfWXl6ZGMzZFpneE4wZEJTeGlhNjlnTEo5WGtscUpuOXl1N2NNdjEzLTAxMEZ0SW1TN2xVNG1OQy00b1hqSUZkdHlINmt1bHJfM09yUHl6UzJMQ1p1X2tmSjd6VUlrazdmLXZCVF9CckhSOHhZS3BoU0RyelhaSWJqdV9QRw?oc=5",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "AWS and OpenAI launch managed agents service",
+     "summary": "AWS and OpenAI launched a managed agents service, according to PYMNTS.",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/",
+     "source": "PYMNTS.com",
+     "lang": "en",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Amazon-Bedrock-OpenAI-1.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEhSTGJNakM4enl0M1VOZVp1YUVIZHkwTGVBVFByQzZybFZyaC1JUUo1dkFkOWI3X29EclhiaUExMGFJY1ExUnV3cVN2XzIwYWs3OXIwLTJUcVY5cGJZOE9Uejd5cE5xMS1qcUQzeGl1SG9SMGFSMWNPSV9SWnB3emIxZGFKZGdBVTNjWE5kQkQxUW5vU2NPVDRLczkxc1J2US1hRA?oc=5"
+    },
+    {
+     "title": "OpenAI adds Codex Cloud mobile preview for building and testing iPhone apps",
+     "summary": "OpenAI launched a Codex Cloud mobile preview that lets developers build and test iPhone apps from the iPhone itself, without opening a Mac and Xcode first.",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdklTa19XZGtuSHVnTGYxaDd1YkxNVkF0aEpSbGpRNUxUZkNGeENHZ2pTSDZrT2RMOVVvb1c5c2s4V3NfV2Fac2tNUzVnbm5uS3hZczVUZEQyQl9LWVNUQmZWZ1R2OFRadnpBZER5NEoyS1lzOEE?oc=5",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "DeepSeek-V4.1-Flash ranks second on Arena Agent Arena Index",
+     "summary": "DeepSeek-V4.1-Flash placed second on Arena's Agent Arena Index with 1,154 points.",
+     "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index-2/",
+     "source": "Crypto Briefing",
+     "lang": "en",
+     "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/28124357/library-deepseek-v4-1-flash-ranks-second-on-arena-s-agent-arena-.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5"
+    },
+    {
+     "title": "Vercel offers Kimi Flash through AI Gateway with 85%-plus token discount",
+     "summary": "Vercel now serves Kimi Flash through its AI Gateway and cites a token discount of more than 85%.",
+     "url": "https://superpowerdaily.com/posts/vercel-offers-kimi-flash-through-ai-gateway-citing-an-85-plus-token-discount",
+     "source": "Superpower Daily",
+     "lang": "en",
+     "image": "https://superpowerdaily.com/api/story-images/4015c7d4-ab31-44f6-bdf4-9471be9f480a",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J?oc=5"
+    },
+    {
+     "title": "Former OpenAI and Anthropic researchers describe lowered safety standards, court documents show",
+     "summary": "Court documents show former OpenAI and Anthropic researchers detailing efforts to lower safety standards before launches. Shattered.io reports seven researchers made the claim.",
+     "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "AgentBounds: stopping out-of-scope agent actions",
+     "summary": "The paper addresses tool calls that are allowed at the capability level but violate task-specific authorization constraints. It points out that policy guards can rely on evidence the agent itself selected, which may be incomplete.",
+     "url": "https://arxiv.org/abs/2612.45306v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Directly relevant to authorization guards in a data-agent harness, where the agent should not choose the evidence that gates its own actions."
+    },
+    {
+     "title": "Path-directed testing for LLM agent execution",
+     "summary": "The paper targets verifying specific conditional paths in agents governed by natural-language directives such as skills, system prompts and SOPs. It audits traces for both path adherence and rule compliance.",
+     "url": "https://arxiv.org/abs/2612.44623v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A way to test that your agent follows the intended branch of its instructions, not only that the final answer looks right."
+    },
+    {
+     "title": "What agent benchmark scores miss when tools are repaired",
+     "summary": "Some tool-calling benchmarks run an agent's calls and reference calls through the same simulated tools. If a tool is broken, both fail identically and the agent still passes. The paper asks whether scores reveal what changes once the tool is repaired.",
+     "url": "https://arxiv.org/abs/2612.44186v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A caution for your eval design: a passing score can hide broken tools in the simulated environment."
+    },
+    {
+     "title": "Noted, Not Checked: a colleague's answer can end an agent's evidence search",
+     "summary": "The study measures whether an LLM agent fetches evidence at all when a colleague has already written down an answer. When policy allows quoting archived results, a false colleague note reduces checking.",
+     "url": "https://arxiv.org/abs/2612.43858v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Relevant to agents that reuse cached or prior answers over customer data, where verification can be skipped silently."
+    },
+    {
+     "title": "FileMem: remembering personal files at the right level of detail",
+     "summary": "FileMem is a memory system that stores observations at multiple fidelities across documents, images, audio and video. It targets the gap where a representation good for retrieval omits details needed to answer a specific question.",
+     "url": "https://huggingface.co/papers/2612.42665",
+     "source": "HF Papers (16 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42665/gradient.png",
+     "why": "The multi-fidelity idea maps onto context-layer design, where summaries must not drop details a later question needs."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "yetone/alma: agent harness and GUI client for herdr",
+     "summary": "An AI agent harness with a GUI client for herdr, covering macOS, Windows, Linux, iPhone and Android. It has 7,972 GitHub stars.",
+     "url": "https://github.com/yetone/alma",
+     "source": "GitHub (7972 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/yetone/alma",
+     "why": "A fast-rising open harness with a multi-platform client, worth reading for harness design ideas."
+    },
+    {
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "summary": "An image-text-to-text preview model from Mistral with 3,125 likes and 57,587 downloads on Hugging Face.",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "source": "Hugging Face trending (3125 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+     "why": "A trending open model from a major lab, with 95B total and 7B active parameters judging by the name, worth a look for self-hosted tests."
+    },
+    {
+     "title": "farrashaykar/AnywhereMCP: self-hosted MCP gateway in Rust",
+     "summary": "A self-hosted MCP gateway in Rust that gives AI assistants scoped access to a dev machine or server. It has 110 GitHub stars.",
+     "url": "https://github.com/farrashaykar/AnywhereMCP",
+     "source": "GitHub (110 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/farrashaykar/AnywhereMCP",
+     "why": "It adds human approvals and audit logs to MCP tool access, which is a useful pattern for governing agent tools."
+    },
+    {
+     "title": "fastestdevalive/qotion: self-hosted Notion alternative with MCP server",
+     "summary": "An open-source, self-hosted Notion alternative with databases, live co-editing and a built-in MCP server for AI agents. It has 247 GitHub stars.",
+     "url": "https://github.com/fastestdevalive/qotion",
+     "source": "GitHub (247 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/fastestdevalive/qotion",
+     "why": "Shows a workspace tool that exposes its data to agents over MCP out of the box, a pattern to borrow or test against."
+    },
+    {
+     "title": "Stem Fission: a new music source separation model",
+     "summary": "A Show HN post presenting a new music source separation model, with 134 points.",
+     "url": "https://github.com/facebookresearch/stem-fission",
+     "source": "Show HN (134 points)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/3b5e463dd5a8c0dabf800a8ceac3205028d0d32cb1a944882f073168c9d1de4d/facebookresearch/stem-fission",
+     "why": "A fresh open audio model that got traction on Hacker News, a quick one to try if you work with audio.",
+     "discussion": "https://news.ycombinator.com/item?id=51094636"
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Blazers fall 104-97 to short-handed Pistons",
+     "summary": "Portland's struggles continued with a 104-97 loss to a short-handed Detroit team.",
+     "url": "https://www.opb.org/article/2026/12/28/reed-and-thompson-lead-short-handed-pistons-to-104-97-win-over-slumping-trail-blazers/",
+     "source": "Oregon Public Broadcasting - OPB",
+     "lang": "en",
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/O7QP6F7V3BD7REOVW4USINBP6Y.jpg?auth=c731547648d3a5acc02349bf38770f0eacb8a11beaa7f052514a57977149b427&width=1200&height=675&smart=true",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSTM2NElrWm1XcnRsWnFUOGZOenVlbWRUZG5GLUFMWmFmMmxfS2Rvb1RJeElFVHRoWnhQYTJEUXdnbEJUOF9vM1RCbm93cE1wMVNueVlCcmZoMzRpNzVWQjRybFlnbVJQLXpfem5SS1FjeEh2UFdqS2NVc2piUHBuY3VZaUZfZ0lZTGpZR3NvRVJ2OF9QTV9ramZ4ekI1bE41dnNNdmpCUm5BaFFjUXV1dHdpUDQ4cDBCb3dnWThrN0NmY0k?oc=5"
+    },
+    {
+     "title": "Avdija's poor efficiency continues",
+     "summary": "CBS Sports notes Deni Avdija's poor efficiency continued in the loss. Other outlets point to a shooting slump and free-throw struggles.",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakNCQ3E3Y0JsdTR6dHJYWmg0SzItdHIwWGxTWm5kNU03RFhtRFl1eU9JWkp3T0JBWnJTeVBxUVdXc1JDYWFYaGJhMWJENWgtbUZSalNWU3FPWUZmY3FRUmI4dWg1R1dFeFNUSWZRQWlSWXFFdVM2YUJtZzBYbFk1eWNZRDZJUFk0T0JLZm5xVXp4V2thNDJEamU2VGZmWUM2YWxMVw?oc=5",
+     "source": "CBS Sports",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "NBA urged to condemn Anna Horford's attack on Avdija",
+     "summary": "Ynetnews reports demands that the NBA condemn a post by Anna Horford aimed at Deni Avdija, which critics called a blood libel.",
+     "url": "https://www.ynetnews.com/sport/article/hjmliz11g7x",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/29/H1hW3ZZMXx/H1hW3ZZMXx_0_783_1206_679_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZjk0cUVROHRQckt4MmtBcWpqeEJsay05d2JGYzhvR0ZtZmJzcUUzYXd5a1dkMnBGLWRWalNaRm81Rk9EYXVWU0cySl9SRlVpd0NYUG1IUWhfN3pSaG9F?oc=5"
+    },
+    {
+     "title": "VanVleet says Rockets were outplayed and outcoached by Thunder",
+     "summary": "Fred VanVleet said Houston was outplayed and outcoached in a 119-102 loss to a depleted Oklahoma City team.",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjNYU0ctUVFWaDBMRW05RXlKT1FJNENzc0xldzMzUXZmeHZKWGRNdTVkT3h3MlZpTmF0X1pQcGZHTDZwT1U5NkNVUDh2ZHlPNzlkSlU0N054R1BzMFFSa3pYUkF4dGVYQWpFT3VLa19LbUZEUE5wRDB3SDRMMGRHZXJ1N3hQUWlYNmgwSHgtazRmcE5nX0dEV0FRRmJNcWV6ZU1LTmx1a1lVdnd6NEhMSENR?oc=5",
+     "source": "Sports Illustrated",
+     "lang": "en",
+     "image": null
+    }
+   ],
+   "games": [
+    {
+     "team": "POR",
+     "status": "12/29 - 10:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "BKN",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "POR",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910217",
+     "player_line": null
+    },
+    {
+     "team": "HOU",
+     "status": "12/29 - 10:30 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "LAL",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910219",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Wall St week ahead: investors eye Fed minutes to close volatile year",
+     "summary": "Reuters says investors are watching the Fed minutes as US stocks close out a volatile year in a holiday-shortened week.",
+     "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Fed tone drives rate-sensitive and long-duration names across the S&P 500 and your tech watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5"
+    },
+    {
+     "title": "Semiconductor index logs 33 days of 5% swings, most since dot-com bubble",
+     "summary": "The Philadelphia Semiconductor Index had 33 days of 5% swings this year, the most since the dot-com bubble.",
+     "url": "https://finance.biggo.com/news/2819d593-2155-4d0e-a935-53d7f6d29650",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": "https://img.biggo.com/QMofpZK_jLQg_qHm2Rkr8Ny3ybmAImSbPv-LwtONHkk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzI4MTlkNTkzLTIxNTUtNGQwZS1hOTM1LTUzZDdmNmQyOTY1MF8xNzk4NTA0OTAzX2RlZmF1bHQuanBn.jpg",
+     "why": "High volatility in chips affects NVDA and AVGO directly, and raises the risk of sharp moves around AI capex news.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVRkRsQWZhelN2SzM0cWl6SXF6T2xfbUxGVjRKMTVrR3Biei1Gek1leFFGY1pyZ0NOWXkwYmRKd3J0TkNheWVYaEM5N2lZQVkxYzZDeEhXQTlia1gxUlpPdEdGMTdnSVNDOG0zcmJPTTZ3MHZHNlE?oc=5"
+    },
+    {
+     "title": "Trump calls Federal Reserve the US's biggest, most dangerous enemy",
+     "summary": "Trump said the Fed, not China or Russia, is the country's biggest and most dangerous enemy, and called for lower rates.",
+     "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/58fbacc4b8a880d6c75f1a55991e17a689eac2ce0a54c4270420102390a98b9c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5b44d61f-0d23-4c14-8911-8ff3cc553c78",
+     "why": "Pressure on the Fed raises rate-path uncertainty for the S&P 500, utilities such as NEE and CEG, and growth names.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5"
+    },
+    {
+     "title": "Treasuries fall, stocks waver as crude oil rises",
+     "summary": "Bloomberg's markets wrap reports falling Treasuries and wavering stocks as crude oil rose.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com",
+     "lang": "en",
+     "image": null,
+     "why": "Higher yields and oil pressure equity valuations and matter for the energy and utilities exposure on your watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5"
+    },
+    {
+     "title": "Nvidia's hopes for a Santa rally get a reality check",
+     "summary": "Barron's says Nvidia's hopes for a year-end rally have run into a reality check.",
+     "url": "https://www.barrons.com/articles/nvidia-stock-ai-chips-santa-rally-e0e99a4d",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Direct read on sentiment for NVDA going into 2027, a core name for the AI chip trade.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmw1eWNWdUZqUHZFdHhTdVEwUzRIRDI2ekZ2T2VmVDZ3cWVmZzdUT01PRzNNNjNkRTRTRmxGTnVDTFR3WlhlLTE4SndrVmdtcVpLeFlJblN3djZxd0l5NUJuTlRfbjd5ZXQxcE5KU2o5bmp0Z1ZFNWNVNG1XTFkxOA?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7418.97,
+     "change_pct": -0.16,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4129.27,
+     "change_pct": 0.34,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 141.85,
+     "change_pct": 0.01,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 404.12,
+     "change_pct": 1.44,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 285.76,
+     "change_pct": -1.19,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 274.04,
+     "change_pct": -0.06,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.55,
+     "change_pct": 2.37,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 166.14,
+     "change_pct": -0.17,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 84.14,
+     "change_pct": 0.23,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 275.06,
+     "change_pct": -1.99,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
