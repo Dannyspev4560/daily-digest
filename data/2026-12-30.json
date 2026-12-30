@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T15:12+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "Anthropic removes Claude app system scanner after privacy backlash",
+  "summary": "Anthropic pulled a hidden system-scanning component from its Claude apps after users objected. Follow-up coverage says the company apologized and that the mobile apps were also part of the test, and that Anthropic deleted the collected data.",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
+  "why": "If you build on Claude, this is a trust and data-handling signal worth knowing before you recommend it for customer data.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Entrust acquires Israeli startup PlainID for an estimated $250 million",
+     "summary": "US cybersecurity company Entrust bought PlainID, which builds authorization management for enterprises. The price was not disclosed; CTech estimates $250 million, while Geektime puts it near $200 million.",
+     "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+     "source": "CTech by Calcalist",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/12/21/H11oq7Jot/H11oq7Jot_0_104_2736_1541_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZkJmSktydzh3S2Zqd09ESXZpTVVfT2ZTTzFUOVNKYlRJOUQwQ0ZtdV9JeFBGLVZCbE9uMVpoakQ1Z2tYUndlT3F6cE1xazNEZlQyS2JLTEFQZDZpdDJDY1hkd2RMblNOTXc?oc=5"
+    },
+    {
+     "title": "Varonis completes $6.3 billion sale to Proofpoint",
+     "summary": "Varonis closed its sale to Proofpoint after what CTech calls a turbulent year for the company.",
+     "url": "https://www.calcalistech.com/ctechnews/article/zh71hdxhz",
+     "source": "CTech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/02/H1011RKEcex/H1011RKEcex_1_235_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jV0FfR1J4emtwZ0dNUk9PRXd0UjhKUTFXaEl6TlV2MW15OUR2X2JYSENpdVpJSkEtZ2hCMGgtSmw5dXQ5UlNuRlpDZHFfcWxzYUUzYUtPQkE0MTdzVHg5SlV5cW83T1E?oc=5"
+    },
+    {
+     "title": "ישראכרט תרכוש את ONE ZERO ב-750 מיליון שקל",
+     "summary": "Isracard signed a memorandum of understanding to buy the digital bank One Zero for NIS 750 million, with the deal potentially reaching NIS 870 million. NIS 300 million of it is cash.",
+     "url": "https://www.geektime.co.il/isracard-acquires-one-zero-bank-amnon-shashua/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2022/02/ONE-ZERO-Office-1643797009-1024x683.jpg"
+    },
+    {
+     "title": "מנכ\"ל אלביט מכר מניות בכמעט 100 מיליון דולר",
+     "summary": "Eight Elbit executives exercised options and sold shares worth about $176 million in total, per a US SEC filing. CEO Bezalel Machlis sold nearly $100 million of that.",
+     "url": "https://www.geektime.co.il/elbit-systems-ceo-bezhalel-machlis-sells-nearly100m-shares/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/ELBIT.jpg"
+    },
+    {
+     "title": "US venture capital flows into Israeli defense tech, aimed at the US military market",
+     "summary": "CTech reports that American VC money is increasingly backing Israeli defense-tech companies. The target market is the US military.",
+     "url": "https://www.calcalistech.com/ctechnews/article/thfs5h6o1",
+     "source": "CTech by Calcalist",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/28/HJa8b1Dnle/HJa8b1Dnle_0_0_2000_1333_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xN210MmFqV3BNTmhXYUs2ZGRDdEw1aVdvblNPQ204dUlDNU0wYlN3TzVDNmVJWkpBbVR2UjZLQ1gtWWRQd0tDMG1nR2JJX2o3RjBRRVl4YjJ1OWNwRE4yTWdFNXhhNFU?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "FBI probes theft of Gemini code; Alphabet stock slips",
+     "summary": "Google disclosed that a hacker stole Gemini code, and the FBI is investigating. Helen Toner noted that Google's vague announcement suggests model weights may have been taken, which would be the first known case at a leading AI lab.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTA1bVlYNjV2NHlvMzdkY3htR1c3djdCRXhCU2VEZDVnTXFpTVNqZVNDWmxyT0E5emx6Mnl3TWpMNi14eUVRZTNCSDdZZHdKd3FvbTIxRmtiSzRqQU0tby1nZ1hZdUNQMV9odHdfLUxvdkZ3RWtRbkV4RVE4TC1KX3RxZ0dsSDJ4dDg4TWJtV2JMX0Z0NEVhNklQWQ?oc=5"
+    },
+    {
+     "title": "Anthropic extends 30-day data retention to Claude Opus 5.6",
+     "summary": "Opus 5.6 is now covered by a 30-day data retention policy, which limits Zero Data Retention for the model. Explainx describes it as no automatic ZDR.",
+     "url": "https://cryptobriefing.com/anthropic-claude-opus-5-6-data-retention/",
+     "source": "Crypto Briefing",
+     "lang": "en",
+     "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/30062638/library-anthropic-extends-30-day-data-retention-to-claude-opus-5.jpg",
+     "why": "Relevant if your customers' data policies require zero retention.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mTm5PQ3c5TDFDUlpLRW9XWUtFcTduSXdkVzlKVlZOSk5CMkZiYnlwYUg1MnlGYXlfcDJRWjMwLWFRZ1Y5VHVua1YzWlFzdjd0dDdBd1lFS0pDYnJES2FLNTdSWTlXQVF0dTV0Y3E5ajEyX2c1VzNn?oc=5"
+    },
+    {
+     "title": "DeepSeek open-weight model tops hacking benchmark at 23 cents per breach",
+     "summary": "DeepSeek's latest open-weight model ranked first in a simulated hacking benchmark, with a successful attack costing $0.23. Thirteen frontier models refused to take part in the attack.",
+     "url": "https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack",
+     "source": "TechRadar",
+     "lang": "en",
+     "image": "https://cdn.mos.cms.futurecdn.net/76X9BfrdAv6tdq5QJv77CX-826-80.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5"
+    },
+    {
+     "title": "Alibaba releases Qwen-Image-3.5 for long edit chains",
+     "summary": "The image model handles 100+ consecutive edit rounds and scores 1481 on Arena. BigGo reports a price of CNY 0.08 per image.",
+     "url": "https://explainx.ai/blog/qwen-image-3-5-alibaba-100-round-image-editing-rgba-10-references-arena-1481-hosted-only-december-2026",
+     "source": "explainx.ai",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5"
+    },
+    {
+     "title": "Seven researchers say OpenAI and Anthropic lowered safety bar before launches",
+     "summary": "Former OpenAI and Anthropic researchers allege that both companies weakened safety reviews ahead of product launches.",
+     "url": "https://shattered.io/ex-openai-anthropic-researchers-seven-declarations-lowered-safety-standards-dec-29/",
+     "source": "shattered.io",
+     "lang": "en",
+     "image": "https://shattered.io/wp-content/uploads/2026/12/ex-openai-anthropic-researchers-seven-declarations-lowered-safety-standards-dec-29-img13.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2diR1hzRVVmaWtQanJHWWFjVWwzcmJuVHhTSE81YkVhOExkV2c2QXVjQlIyYUF2TDR1LTl6R1R3RVlFclB0TERMeU9BX3FLV3Y5cGhPV0RueDN0aTNXRHdzeDVtVXBUVldMMDJMbDhTVlJoaXY0bXl2Mnl2ZU44THJCV0pLWGt1aUNETWp1SzJfcW0tNU1WekxnWmluX2hVUnpINFoyVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Did my change break the agent? How often single-run testing is wrong",
+     "summary": "On tau-bench 2.0 retail, the authors ran an agent, an unchanged copy and 13 realistic changes 10 times each, repeating most of it on a second open-weight model. In all that is 28,500 graded conversations, used to measure how often one before/after run misjudges a change.",
+     "url": "https://arxiv.org/abs/2612.45641v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Gives evidence for running repeated trials in your agent eval harness instead of trusting a single benchmark run."
+    },
+    {
+     "title": "The cost of incomplete schemas in LLM-agent memory write-time reconciliation",
+     "summary": "Using the open-source memory layer Vayl, the paper studies what a declared schema must provide when code, not the model, decides which stored value a new statement replaces. The rule keeps one current value per key, so it is only as good as the keys.",
+     "url": "https://arxiv.org/abs/2612.46553v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Directly relevant to designing memory keys and update rules for a context layer."
+    },
+    {
+     "title": "Derivation-SQL: graph-based text-to-SQL framework",
+     "summary": "Proposes retrieving examples by derivation relationships among SQL queries rather than question semantics alone. It avoids the extra generation step that structure-based approaches need, lowering inference cost.",
+     "url": "https://arxiv.org/abs/2612.46600v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A possible way to improve few-shot example retrieval in a text-to-SQL pipeline at lower cost."
+    },
+    {
+     "title": "RelShield: permissive shields for tool-using agents over relational data",
+     "summary": "Targets guardrails for agents that modify relational data, noting that existing guardrails check simplified views of application state and can miss relationships needed to enforce requirements correctly.",
+     "url": "https://arxiv.org/abs/2612.45692v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Useful reference for enforcing data constraints on agent tool calls against structured customer data."
+    },
+    {
+     "title": "MISROUTE: calibrated evaluation of tool-use trajectories",
+     "summary": "An evaluation protocol for comparing tool-call routes that reach equivalent outcomes, built on an equivalence test on official reward. It accounts for the fact that an agent already varies its route when the same context is repeated.",
+     "url": "https://arxiv.org/abs/2612.45866v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Helps evaluate agent process quality without penalizing harmless route variation."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "blood-browser: headless browser written from scratch in Blood",
+     "summary": "A single-file headless browser that outputs HTML, Markdown and screenshots, and supports Playwright, Puppeteer, Selenium and MCP. It has 5,246 stars.",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "source": "GitHub (5246 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
+     "why": "A lightweight browser with MCP support could serve as a web-fetch tool for agents, though the Blood language is unfamiliar."
+    },
+    {
+     "title": "zai-org/GLM-5.4 trending on Hugging Face",
+     "summary": "New text-generation model from Zhipu's zai-org, with 1,382 likes and about 19,700 downloads.",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "source": "Hugging Face trending (1382 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+     "why": "A trending open model worth testing as an alternative backend for agent workloads."
+    },
+    {
+     "title": "Kanti TTS: 254KB CPU-only open-source neural TTS",
+     "summary": "Show HN project with 236 points: a neural text-to-speech model that runs on CPU alone.",
+     "url": "https://kantiai.com/",
+     "source": "Show HN (236 points)",
+     "lang": "en",
+     "image": "https://kantiai.com/og-image.png",
+     "why": "Tiny footprint makes it easy to try for voice output without GPU infrastructure.",
+     "discussion": "https://news.ycombinator.com/item?id=51104266"
+    },
+    {
+     "title": "BUADive: computer-use agent in Rust",
+     "summary": "Open-source computer-use agent built in Rust with 1,175 stars. You can speak to it while it works and change your mind mid-task.",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "source": "GitHub (1175 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/AliSharjeell/BUADive",
+     "why": "Worth a look as a reference for interruptible agent loops."
+    },
+    {
+     "title": "stratum: desktop inspector for AI coding agent trajectories",
+     "summary": "A Rust and Tauri app for macOS, Windows and Linux that inspects and analyzes coding agent trajectories (77 stars).",
+     "url": "https://github.com/foxn2000/stratum",
+     "source": "GitHub (77 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/foxn2000/stratum",
+     "why": "Could help with debugging and reviewing agent runs, though it is early."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija's season-high 34 points lift Blazers past Nets",
+     "summary": "Deni Avdija scored 34 points, matching his season high, with 9 rebounds in Portland's 132-118 win over Brooklyn. Damian Lillard returned to the lineup in the game.",
+     "url": "https://www.reuters.com/sports/basketball/deni-avdijas-season-high-34-points-boost-trail-blazers-past-nets--flm-2026-12-30/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaU9Sc2FCUFc2WElLc3VQMnFJeExvaXkydDZuVW8ydmdSTldTWU5UZlV5QnU5S01YWkxqaDlEdWptNWx0T1VXRWZUaUVJT3ByVDVxc1J3RVJGUjUxRlJEYndiakR3U2ZmVXk2QW1SWHRFVW4zcnd1aDJMZGtocUxVNC15Sk9fX1NsYUxwOUhlall6d1Rzc0ZSSUVaY0pZbWp3eFdVQTdkTHlZbG1Fcm1YOUYtblBoRWlSQVlYQWp4Ymc?oc=5"
+    },
+    {
+     "title": "דני אבדיה חזר לעצמו - והתייחס למה שעבר עליו: \"אני גם אנושי\"",
+     "summary": "After the Nets game, Avdija spoke openly about the difficult stretch he went through earlier this season.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/ryu1svmg7e",
+     "source": "Ynet",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/30/rJnKZ4zfXx/rJnKZ4zfXx_0_255_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTExZWVlfNUJ1emowNHRiTUMtY1h4ZFJ6Z3prRm04OWhiVE9mZ0dCUTY0VGEtYktoY3JEbjMtSkllWWcyaFhTZkJQZUN0ejFnNDNpVjhBQlZCclk1RVVIaVJqX1Q1VG16MkF6ZEkwQlE?oc=5"
+    },
+    {
+     "title": "Jewish group CEO calls on NBA to defend Avdija after online abuse",
+     "summary": "JNS reports a call for the NBA to act after antisemitic online abuse directed at Avdija.",
+     "url": "https://www.jns.org/news/u-s-news/jewish-group-ceo-calls-on-nba-to-defend-deni-avdija-following-online-abuse",
+     "source": "JNS",
+     "lang": "en",
+     "image": "https://static.jns.org/dims4/default/3132262/2147483647/strip/true/crop/4446x2501+0+232/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fbe%2F450889c84769890c9f822fc39c36%2Fgettyimages-2306092504.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVhNX1ZQWm5uMXZfX2RWQnJ3UHJIVkpJRllsNVZjU3ZZRnh1U0J0V0FFRGdYMXhvdERwTWZsSDFPX1Zob1AwaHI4a202MWtuUWJldEdES2EzODdOWnUwc3ZaUXM0ZXFpdThhTHlhQmNjME9iRGlVSF9pU3JGUTdNWWVYRFQzQUhiREptNjVLQ29melJTbnZTSVV0N0g0aVdyTDRJTTFqNUhiNXBr?oc=5"
+    },
+    {
+     "title": "Doncic scores 40 as Lakers beat Rockets",
+     "summary": "Luka Doncic scored 40 points for the 11th time this season in the Lakers' win over Houston. The Rockets next visit Golden State.",
+     "url": "https://www.latimes.com/sports/lakers/story/2026-12-29/luka-doncic-returns-scores-40-lakers-rockets",
+     "source": "Los Angeles Times",
+     "lang": "en",
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/cab3843/2147483647/strip/true/crop/3724x1955+0+0/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3d%2F9a%2Ff041aed842e286f9950f73c65e47%2F1582435-sp-nba-lakers-rockets-eat-0002.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2lmLXlwTWdaQU5IdV9FWmY2OXdjMDQxeUctSkQ0TDhMNThHbHhLa2xFUTRfbkpUZUF0Y19MTWNUbFJydDQzZzJjeHNFU2hVYWZvNVFNRk1IQXU5ODJDSVNuSWxkYWZXaWFvMENiTTBsTGhQZEc5NVlOWnhKWlF3R3pHN3FVWDk3X2lNbmxEaEptTGNVemN4VzA5dU5Nc3BF?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "12/30 - 10:00 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "GS",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910225",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Stocks drift toward year-end as Fed minutes loom",
+     "summary": "US equities traded quietly in thin year-end volume while investors waited for Wednesday's Federal Reserve minutes.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com",
+     "lang": "en",
+     "image": null,
+     "why": "The minutes could set the tone for rate expectations that drive S&P 500 and megacap tech such as NVDA, AVGO and GOOG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5"
+    },
+    {
+     "title": "How many Fed rate hikes the FOMC and markets expect in 2027",
+     "summary": "The Globe and Mail looks at forecasts from the FOMC, investors and Polymarket for Fed rate hikes in 2027.",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9475392/buckle-up-here-s-how-many-fed-rate-hikes-the-fomc-investors-and-polymarket-are-forecasting-in-2027/",
+     "source": "The Globe and Mail",
+     "lang": "en",
+     "image": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1015",
+     "why": "A hiking path would pressure long-duration growth stocks while helping the case for defensive and power names like NEE and CEG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSF9uamw1X1JjNVpRT0JvQktBbWpvSEJDV25GbGJTVEFMMTNPbVZZNk96RVFCQVVRZXFESnp0WHJrdkR2clQtMWhqV1ZlMjJ0NklhVEIyTlJlSTU3U2Z2VEFaQXBpX25vYk9qRDFxeEN0X2pMTENSb25DdlVtV1lLbGJPbzczdWV0WmxraWZEcFJ3dWU5TzZwdHhaNHVQSWhQZnFiVzJONUh2Q1JOQS1NQVlZVExQcXZVOGt2U0tkR3ZyQlNxTXZLSG9CdkJ4UTB6N1NRbjMwNlkzMEFZRjcxX2FOb216cmR0enRYOW1VbmhrSFlCU203UmJpLU1lUlE1SUZzVS1wd3BLSFF2bndOcDdWVQ?oc=5"
+    },
+    {
+     "title": "KOSPI falls as US 10-year yield breaches 5% and memory outlook is cut",
+     "summary": "South Korea's KOSPI retreated to about 5,160 as the US 10-year Treasury yield rose above 5% and the memory chip outlook weakened. Foreigners and institutions net sold 250 billion won.",
+     "url": "https://finance.biggo.com/news/17aeeb57-0595-48b6-bd9f-80f2606ce361",
+     "source": "BigGo Finance",
+     "lang": "en",
+     "image": null,
+     "why": "Weaker DRAM expectations and high yields are a risk signal for the semiconductor complex including NVDA and AVGO.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNnF6NUltSGdkeE5ZUVVDQzF0Nnh1dWZHcWtodHZ3c2E0aFQtYTdtV1VLZ09FZjE1REF0UzJkMjJoUU5nWEV4TFBXMjJFSHVsTFEwVG5VNFA2SU5OWWJlUTVxUlBxelA5emNSQnRINEoyNEdlVWc?oc=5"
+    },
+    {
+     "title": "Goldman Sachs 2027 tech outlook: cheap on earnings, expensive on cash flow",
+     "summary": "Goldman says tech looks cheap on earnings but very expensive on cash flow, and that AI trading may be shifting toward applications.",
+     "url": "https://news.futunn.com/en/post/1008258716/ai-trading-turning-to-applications-goldman-sachs-outlook-for-tech",
+     "source": "富途牛牛",
+     "lang": "en",
+     "image": null,
+     "why": "Suggests valuation sensitivity for AI hardware leaders and AI spenders like AMZN and GOOG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0xWb01kdHhCcEMxZEF4d2JmNU12R0J0QTcyRGpJNTFPWUs3RGRGMnB6bHdBWWYxZ21qWVR5cExOMi04YzU2VXJXb25uVTFBMS1YemZVMGtkZlFVc3lZOEdWZkRidHpCVFRtVGJBdWp0YWhvUDhpNUR3MzJKREhVNjFFd3lPaXlsY2RXbE80aEN5X3BrcjM2YXZfUVdMdzdpMlgzOXAzQThYNlhD?oc=5"
+    },
+    {
+     "title": "Turbulent 2026 in six charts",
+     "summary": "A record-breaking stock rally, a tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped the year.",
+     "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&w=1920&h=1080",
+     "why": "Useful context for how AI capex sentiment and rates have driven the watchlist this year."
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7393.4,
+     "change_pct": -0.34,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4120.0,
+     "change_pct": 0.02,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 140.11,
+     "change_pct": -1.23,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 397.98,
+     "change_pct": -1.52,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 281.75,
+     "change_pct": -1.4,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 273.99,
+     "change_pct": -0.02,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 40.31,
+     "change_pct": -0.59,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 161.62,
+     "change_pct": -2.72,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 84.15,
+     "change_pct": 0.01,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 278.82,
+     "change_pct": 1.37,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
