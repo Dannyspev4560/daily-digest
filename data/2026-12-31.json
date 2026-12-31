@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T15:30+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה",
+  "summary": "Google reported one of the first cases in which a hacker managed to steal Gemini code, but its announcement is vague about what exactly was taken. Helen Toner noted that if the model weights were not stolen Google should say so immediately, since the wording suggests they might have been, which would be the first known such case at a leading AI lab.",
+  "url": "https://www.geektime.co.il/google-admits-hacker-stole-gemini-4-code/",
+  "source": "גיקטיים",
+  "lang": "he",
+  "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/09/dreamstime_m_454684881-1024x683.jpg",
+  "why": "If frontier model weights can leak, vendor security and data-handling claims become a real input when choosing which models sit inside a customer-data product."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Entrust buys Israel's PlainID to secure AI agents",
+     "summary": "US cybersecurity company Entrust acquired Israeli authorization startup PlainID; terms were not disclosed, and estimates range from about $200 million to $250 million. The deal adds real-time authorization for AI agents.",
+     "url": "https://app.dealroom.co/news/note/entrust-buys-israel-s-plainid-for-an-estimated-250m-to-secure-ai-agents",
+     "source": "Dealroom",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWk9Nd0xzekxsS0tBYmJCRFpIUDloVmVYd2pVOWMta0xtUmQyZEJKTE15NG9IMTF2RnZNU3dyem0wZUxKYTlJenFMRTUzaEphR2VzWFFkS29Gdkw3UEpHRXhXZlZIZWNUY0wyVmc0OG9WQTR1T21VTVltZ195b2JramhPOTlsaXdTdVQwSDMycTJaSExkTTZtSnJsV0JoVURiZ0xMcTlTbE0?oc=5"
+    },
+    {
+     "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
+     "summary": "Palo Alto Networks announced it will acquire Terra Security, which works on agentic offensive security.",
+     "url": "https://www.msspalert.com/brief/palo-alto-networks-to-acquire-terra-security-for-agentic-offensive-security",
+     "source": "MSSP Alert",
+     "lang": "en",
+     "image": "https://files.cyberriskalliance.com/wp-content/uploads/2026/12/AdobeStock_722827766-1-scaled.jpeg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlBY1RuVFRZWDVaM2FhekMycXRjLXNXRnlaazVKaTZDNzRqOWRRZ2ZFVE93aHRrSFlBWVBOelJLSUhwQTF6MGRUY3NZdXdLMUFYcTRtV3BKckt2bzA1MTNJUXluUXhYWWV6SERtazc0T2Yzbmxqb0IzMmdYS0tDM3NKVU9fbW5mbmhYV3F6NVpVemxtSnhyTnZpeVJ6RklUYVBqSHpLekpseEk?oc=5"
+    },
+    {
+     "title": "Isracard buying One Zero Bank",
+     "summary": "Isracard is buying digital bank One Zero. A companion Globes piece describes One Zero as a costly venture for its founder Shashua.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RzBFeTV4NEJaanhwbC1aVXJPanJOV1pLd1FDdzctbmpoVW9PUkl5VUphX0xUOVk0Si1EWVBFNjVOalQ2b2ZjcnlqU3dIY3JEa09Cc1MtdEJwaEtKRFdEMHVXUVFjb3k5?oc=5",
+     "source": "גלובס",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Two Koi founders leave Palo Alto eight months after acquisition",
+     "summary": "Two founders of Koi have left Palo Alto Networks eight months after the company was acquired.",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001569369",
+     "source": "גלובס",
+     "lang": "en",
+     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1767526563/direct/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99_%D7%A7%D7%95%D7%99_ib2byk.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Na21MRTVhbWdzX2RwQUpVOVViVHZlaGo5eGJKMUt5dmdyN0FhWEN2ZlFUN0JzR2xOU3p5OS00MTVyM1U3b1IyUEZ3V3hkalFZUVVibDk2dHRLSG9CNzhKNUZmRHdyUlFN?oc=5"
+    },
+    {
+     "title": "UK tech company Circeus acquires Israeli AI startup Dondy",
+     "summary": "UK-based Circeus has acquired the Israeli AI startup Dondy.",
+     "url": "https://www.intellinews.com/uk-tech-company-circeus-acquires-israeli-ai-startup-dondy-462443/",
+     "source": "IntelliNews",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEh4WDZYTHdBX28wSllwUHRrSV9GTlZuVGs1dUtJc000ZTBPdzZSN3k1X3Q0NGg2UGtsRnlmQW9KdjVwRGVFRXluWUhCUHM5X09xeDNGS1IxRldKUmgtQ19VZWJTYkV6RXFkZ3pxTGpnSXBibHVRWTFKdG5CdEFLbmtDajRrc2hiYkpBQjhRRzZlcXNhakNhQw?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "NYT: SpaceX used Claude to train Grok for over a year",
+     "summary": "A New York Times investigation reports that SpaceX used Anthropic's Claude to train Grok for more than a year. Musk says he cut Anthropic off at SpaceX and Tesla over a 'tainted data' dispute.",
+     "url": "https://shattered.io/spacex-anthropic-claude-train-grok-nyt-more-than-a-year-dec-30/",
+     "source": "shattered.io",
+     "lang": "en",
+     "image": "https://shattered.io/wp-content/uploads/2026/12/spacex-anthropic-claude-train-grok-nyt-more-than-a-year-dec-30-img13.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJ4QjJraVgxYlNtQVFhT0c2bDVRS0xWXzNFdjQ0TVB2Z2hPcjVXZTB6ME9jTEwwb2phcEo3QWJYSS1PY3loUUIyNW5BazBRSkxiU2t0RzFTanpGX3l6UkpyOEJ5cWZ5dXRVQ21PZzdaZ1ZKemdSenRJYkwzRC0zQlBGeW9SYlNKVHBNYQ?oc=5"
+    },
+    {
+     "title": "Anthropic pulls Claude tracking tool that scanned user devices",
+     "summary": "Anthropic removed a Claude feature described as spyware that scanned user devices, ending the test after a privacy backlash and subscription cancellations.",
+     "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+     "source": "MacRumors",
+     "lang": "en",
+     "image": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wd1hySVFkNTN3dGRHX0NFOG5uX1RCSWlsWEJjU0dtRDV6M1BPNnh2LWt0RWJzdEZCRVprRVBxVlZHNXh5aDlnd1BJLThQV0tLODdHMHI3WVp4cjBKSnRheXRVU2NURHVZNDdtNi1wZ1A1TnNWc0dGYWt3?oc=5"
+    },
+    {
+     "title": "Anthropic adds 30-day data retention for Claude Opus 5.6 API users",
+     "summary": "Anthropic introduced a 30-day data retention policy for Claude Opus 5.6 API users. Separate coverage says the reversal raised enterprise trust concerns and that OpenAI is pitching an encryption offering to win customers.",
+     "url": "https://www.varindia.com/news/anthropic-introduces-30-day-data-retention-policy-for-claude-opus-5-6-api-users",
+     "source": "varindia",
+     "lang": "en",
+     "image": "https://newapi.varindia.com/storage/news/2026/12/5y1bpFwsObXdMf1gT7eSEHrFRV4eFdV4z3wy7tJG.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGNYRko4LUVEYVpoRk8xTXp5VklaVWE4QUdibVgxN0VQV1FBZVhSS1U1QUFxSHFpRzhqUjI4QnBwNmVYRnIzYm1nOGs2dS1BRGYwd3VnSExpanJfTEtRcUYyR1lIVHJaUjFGdzFzS0dnS1VlRTBUNHJhOFkwOHprMXh6NjV0RnpKOThkTWxtZDA3YWt4Ml9qbWZXYmVRVGdvQV9JZ0s5cEs3cU1MRVE?oc=5"
+    },
+    {
+     "title": "Alibaba Qwen-Image-3.5 aims to preserve details across 100+ edits",
+     "summary": "Alibaba released Qwen-Image-3.5, an image model built to keep details intact through long chains of successive edits, with the company claiming it holds up past 100 edits.",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVhiN2UxY25MVkNnX1dzVjlxeXFZNVVvQUlzRU1CTmg2WVpmVGZ4c1lQc3ROTmk4ekRXZGxIOHhyRUo1MXJQNXZwWDlWcnl6aFlyend0OHhmamFXaXZLNHlTWkxYb2I4NHlqRTl0eWViQWxyX0tqb215RFRzTTRVWF91TTlfTjVRTXEyelFSNkhHQnFZYndoclZOMXFNTHhkQUp4dl9sWFk?oc=5",
+     "source": "The Decoder",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Open-weights DeepSeek model tops hacking evaluation at 23 cents per attack",
+     "summary": "The latest open-weights DeepSeek model topped a hacking rating, with the cost of a successful attack at 23 cents. Other coverage says the fastest breach took 19 seconds.",
+     "url": "https://dev.ua/en/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629727",
+     "source": "dev.ua",
+     "lang": "en",
+     "image": "https://dev.ua/storage/images/21/40/21/16/derived/6810f63e616c64ddc78a7dcdc9acea1e.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE9ZTW5KMUlscERDYjZKN21rQk5HRDlLWnRjUXhHeWsxVEdpaTJYUlR0UVNtc3ljRjVSZGZUUnBiaTM5V1pyU25ieXIxQndaRV94QzhRRWlCOTVGbjVNMW51UnZ0VmZ0UFdiMDYyVW9vRTFGMmFLczFSWGlmdDdBaHlBQWF3b1NmbVlyYmZTZ0JLUldXc2pNQjVHSkExOE9zZ0Fz?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Learning What to Keep: online semantic retention for long-horizon contexts",
+     "summary": "Frames context compaction as bounded online retention: each new memory is rejected or admitted by evicting an incumbent under a fixed budget, without knowing what future tasks will need.",
+     "url": "https://arxiv.org/abs/2612.48925v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Directly relevant to deciding what an agent keeps in context and memory when answering long free-form questions over customer data."
+    },
+    {
+     "title": "When a second look helps tool-using agents: timing and information in pre-execution checks",
+     "summary": "Controlled experiments with five open-weight models on BFCL and tau-bench randomize when a pre-execution check happens and vary what it shows, to separate timing from information.",
+     "url": "https://arxiv.org/abs/2612.48948v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Gives an evidence-based way to decide where to put verification steps before an agent runs a query or tool call."
+    },
+    {
+     "title": "LLM agents recover from silent tool failures when told or when they know better",
+     "summary": "Using fault injection on ToolHop, the authors plant tool calls that return wrong values in normal format, and show that memorized knowledge can make agents look better at recovery than they are.",
+     "url": "https://arxiv.org/abs/2612.47719v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A useful pattern for testing how your harness handles wrong-but-plausible results from data tools, without model memory masking the failures."
+    },
+    {
+     "title": "Can small models catch LLM agent errors before they become failures?",
+     "summary": "Introduces AgentSlips, 12,000 simulated tool-agent episodes across four domains with injected errors of nine types, to test whether a small model reading only the agent's trace can flag an early misstep.",
+     "url": "https://arxiv.org/abs/2612.47830v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Points toward a cheap monitor model for agent traces, and offers a template for building error-injection evals."
+    },
+    {
+     "title": "AgentSession: a session protocol for low-overhead agent serving",
+     "summary": "Notes that harnesses resend the growing transcript each turn while gateways re-render and re-tokenize it, and proposes a session-level contract for deltas, lifetime, admission and resynchronization.",
+     "url": "https://arxiv.org/abs/2612.48137v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Addresses per-turn overhead in long agent trajectories, a cost that grows with the harness you run in production."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "meta-models/Muse-Glimmer-1.5-30B",
+     "summary": "Image-text-to-text model with 2,591 likes and over 106,000 downloads on Hugging Face trending.",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "source": "Hugging Face trending (2591 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+     "why": "A 30B multimodal open model with real download traction, worth a look if you need image understanding over documents or screenshots."
+    },
+    {
+     "title": "FermionResearch/Neutrino-2",
+     "summary": "Text-generation model with 1,212 likes and about 19,000 downloads on Hugging Face trending.",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "source": "Hugging Face trending (1212 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png",
+     "why": "A trending open text model that may be worth a quick eval as an alternative backbone for agent tasks."
+    },
+    {
+     "title": "HHAKOBIAN/claudus",
+     "summary": "Free open-source code editor and GUI for Claude Code on Mac, Windows and Linux, with 341 stars.",
+     "url": "https://github.com/HHAKOBIAN/claudus",
+     "source": "GitHub (341 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/HHAKOBIAN/claudus",
+     "why": "Lets you see each step, check every change and run several agents at once, which helps when reviewing agent-driven edits."
+    },
+    {
+     "title": "burgermato/metric-guard-agent",
+     "summary": "Agent skill and MCP server with deterministic statistical guardrails (2-sigma plus robust MAD, LMDI-I, SQL period audit) and a 33-case eval for metric anomaly analysis, with 68 stars.",
+     "url": "https://github.com/burgermato/metric-guard-agent",
+     "source": "GitHub (68 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/burgermato/metric-guard-agent",
+     "why": "Early and small, but it shows a deterministic-checks approach to metric questions that fits data agents."
+    },
+    {
+     "title": "Show HN: Picgrep, ripgrep for images",
+     "summary": "Command-line image search combining CLIP, OCR and include/exclude queries such as 'cat{2} on sofa -dog'; 87 points on Hacker News.",
+     "url": "https://github.com/sunmodza/picgrep",
+     "source": "Show HN (87 points)",
+     "lang": "en",
+     "image": "https://repository-images.githubusercontent.com/1517050653/547f5aa0-e49e-4e75-9cff-2d7275c06b06",
+     "why": "A quick local tool for searching image folders by content and text.",
+     "discussion": "https://news.ycombinator.com/item?id=51129845"
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Deni Avdija drops 34 points in win over Nets",
+     "summary": "Avdija scored 34 points with 9 rebounds as Portland beat Brooklyn 132-118 on Dec. 29, in a game where Damian Lillard also returned.",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/deni-avdija-drops-34-points-in-win-over-nets",
+     "source": "NBC Sports",
+     "lang": "en",
+     "image": "https://nbcsports.brightspotcdn.com/dims4/default/2ed6cd9/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F9a%2Faefb429d4f70823e95d5f1a058ee%2Fdeni-avdija-800-1080-7e77363c954adb7f.png",
+     "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNEhOQU5YUmZQX0ZRU09ETXUxQ2FLZHk1WEFmRTdFRUFXQnlpTTFrUlp2ZWtoNXhVMWpEaHBFS3hHeW9NcUh3TmFFMF9BQk5xU2Q1bHl0Sjl0ZWp1OW9ra3ZaTUdUU2NfQkx6UUhLOEM4UWVKN2RJSGpFNzNsS2ctOExpdmU1dWtOdkJqVGdvM2pWT080NlktWHNDcEd4QXFnNjhOVTV2M05CNFB2b05wbV9B?oc=5"
+    },
+    {
+     "title": "Lillard's return is making Avdija look like an All-Star again",
+     "summary": "Rip City Project argues that Damian Lillard's return is already restoring Avdija's All-Star-level form.",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXI4azVERlU0SnBxc0ExcXhTZERLZWhFajV6Z2hvanpDM2xsRmRmdC1scUZBQUVYOVFnV05SZENPc2N6ckV5U3FOY3lVZlM4ZlRHSENBVGhSWDhKdHNLMndIWFJVMkFsUXNQS3NXbXdKaEVjU250c1VySzdWU1c5MWdVWERsWXph?oc=5",
+     "source": "Rip City Project",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "דני אבדיה ממשיך לחשוף את הקשיים: \"גזלו לי את ההנאה, אני אנושי\"",
+     "summary": "Avdija continued to speak openly about personal difficulties, saying the enjoyment was taken from him and that he is human.",
+     "url": "https://sports.walla.co.il/item/3881026",
+     "source": "וואלה ספורט",
+     "lang": "he",
+     "image": "https://images.wcdn.co.il/f_auto,q_auto,w_1200,t_54/4/1/2/9/4129837-46.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YSUNKMlFHS2lLYnhnMzRRc01vRGhhT0ZfV0Jna0dRVkJORWsyazVHcXhsM21IckttQzByMHZ4T1BFQmFlT1RGdm5NclRxcERj?oc=5"
+    },
+    {
+     "title": "NBA player's sister sparks outrage with fresh antisemitic jab at Avdija",
+     "summary": "The Times of Israel reports a new antisemitic remark aimed at Avdija from an NBA player's sister, drawing outrage.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYm1NTTBvRGloelhmczlTVWx4aEYwVVZMUDNOYTFpMmVhQXZIcktyN29mT0R5ZjZ6TWxlRGtKSWZHaU16eTRBUmxzS1U2UFRHY1hkY1JMb1pDeU1YRkk5NmhQVDlNdWdqMzIzMzJFZlNSckptdlc1MHZ5ZkE0WGhGNFY1UXZNODE5cDM1OGpxMmhhUlBoaVFmVURnNUhpb2FvcENpSnpfZFFQZ9IBrwFBVV95cUxNZVp6al9aRmV6Z3JQQms0R1UxSl9Fd01BUXVmZXpSUU5YMHE0bXk5SmtOTVg0QzVTTXg0dk9JeDlEVWJGZUNNbWFxU25XazV0R0g1aVB3endMX3RfYlRwV1FzMjNOYWRzTlM1R2h1OG4wbjZyWHI4T2pSLXNUOEF1ZTR0MU8zQ0QwSWs5NXVJT2VKNHJmVWc1YkNuaG52UWxtcHloR2ZQeEZTRkhkdmhN?oc=5",
+     "source": "The Times of Israel",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Rockets lose third straight to Warriors",
+     "summary": "Houston lost to Golden State in a game between shorthanded teams, with Durant and VanVleet sitting out. The Rockets complained about the officiating afterward.",
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/rockets-warriors-third-straight-loss-22604046.php",
+     "source": "Houston Chronicle",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVZCTWc3bDFvQ0ZRWE5DdmhpRlo2WWRrY3A0Z2o2V0M5MHNuTU83NEtMbGkwTk9ZQ3hnRmE4cTVIdWhSUnVzdERSTU9XcG5PeGhDelBEMk1xTWtmdHJQUVRyYnNlemhLX3V1c1hseFh3M3A2ckFkLU92LVJjZ0kyNVFhWTFzVkNTWWg5VERYX1Zwa1BhY1l0RUlpVWYtOVdlYkNFREhjbmc?oc=5"
+    }
+   ],
+   "games": []
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed minutes show strong lean toward more rate hikes",
+     "summary": "Minutes from the Dec. 8-9 meeting show officials leaning toward further hikes with heightened inflation concern, and some open to bigger moves. US stocks slipped after the release.",
+     "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "Higher-for-longer rates pressure long-duration tech names like NVDA, AVGO and GOOG, and support the dollar against the shekel.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+    },
+    {
+     "title": "Wall St Week Ahead: jobs data could jolt early 2027",
+     "summary": "The December jobs report in the first trading week of 2027 is the next major data point after the hawkish minutes.",
+     "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+     "source": "Reuters",
+     "lang": "en",
+     "image": null,
+     "why": "A strong print would reinforce the hike path and weigh on the S&P 500 and Nasdaq; a weak one would ease pressure on growth stocks.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5"
+    },
+    {
+     "title": "Santa rally fails on copper tariffs, war and Fed hawks",
+     "summary": "Fortune says the year-end rally was undone by copper tariffs, war and hawkish Fed signals.",
+     "url": "https://fortune.com/2026/12/31/stocks-santa-rally-killed-by-geopolitical-drama-copper-tariffs-the-fed/",
+     "source": "Fortune",
+     "lang": "en",
+     "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2253424705.jpg?resize=1200,600",
+     "why": "Weak seasonality going into January raises the bar for the S&P 500, while tariff pressure on copper matters for power-equipment names such as POWL.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5"
+    },
+    {
+     "title": "Samsung, SK hynix face steep target price cuts as memory outlook weakens",
+     "summary": "Brokerages are cutting targets on the Korean memory makers as the outlook deteriorates. KOSPI opened down 1.49% on weaker DRAM price expectations and ended 2026 up 23%, nearly half off its peak.",
+     "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284973",
+     "source": "Businesskorea",
+     "lang": "en",
+     "image": "https://www.businesskorea.co.kr/news/thumbnail/202612/284973_293255_5053_v150.jpg",
+     "why": "Softer DRAM pricing is a warning for the AI hardware chain that NVDA and AVGO depend on.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zSW5QVloyR2MtcjNVdFNxcU50elRFOUQwZm5pUzdsZEpLNVpUNzhSZlFEcjRvZ1NCelBablE2UjQwd1BSXzJMYzVsNlBpSzhrRTlLSFJCRW1SSXFicVFJNWh6TjlINWFHUWJGZW9XM25FZm8w?oc=5"
+    },
+    {
+     "title": "Barron's: Nvidia hasn't been this unloved in years",
+     "summary": "Barron's argues Nvidia has fallen out of favor, but can have a better 2027. Other outlets note the stock is down roughly a quarter this year.",
+     "url": "https://www.barrons.com/articles/nvidia-stock-ai-chips-jensen-huang-81b71e40",
+     "source": "Barron's",
+     "lang": "en",
+     "image": null,
+     "why": "Sentiment on NVDA is at a low while AI-spending worries weigh on the market, so 2027 capex guidance will matter for the whole watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlh6RlZpLVk5SUg2Q1U5bjJ4WnJsS2hkRENuY0d1c0F5Wm5ycnJiTVphcl9uNVVKbzd3SWtraGdJMTRBV3hHY01fOUx2UEI3R2F4SzNZRmpUUzdvSTRHNlktVE9tbm5RYjZsbW9uLTNUV0xUN0NrLVVzV2ZjUGVGUjlB?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7331.44,
+     "change_pct": -0.84,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4075.55,
+     "change_pct": -1.07,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 136.67,
+     "change_pct": -2.46,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 393.69,
+     "change_pct": -1.08,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 278.39,
+     "change_pct": -1.19,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 271.84,
+     "change_pct": -0.78,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.83,
+     "change_pct": -1.19,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 157.2,
+     "change_pct": -2.73,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 83.12,
+     "change_pct": -1.22,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 270.99,
+     "change_pct": -2.81,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
