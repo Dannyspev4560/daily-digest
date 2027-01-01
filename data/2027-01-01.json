@@ -1,0 +1,398 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T15:58+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "SpaceXSI launches Grok 5 in beta",
+  "summary": "SpaceXSI released Grok 5 in beta, and The Decoder says it narrows the gap with OpenAI and Anthropic. Musk claims it beats Claude Opus 5.6 in engineering tests, though those are internal benchmarks.",
+  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+  "source": "The Decoder",
+  "lang": "en",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+  "why": "A new frontier model to test on your own agent evals before trusting the vendor numbers.",
+  "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "Perion shareholders approve $420M sale to Affle",
+     "summary": "Perion shareholders approved the $420 million sale to India's Affle after a rival bid collapsed.",
+     "url": "https://www.calcalistech.com/ctechnews/article/mi69kflse",
+     "source": "CTech by Calcalist",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/12/12/B108yaHL6/B108yaHL6_0_96_2048_1153_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vRUJKTGtmWlBERm9WRHZ4TWdzVmJMRmh2NEZaRWJxTzAzLS0xLV9rTjZLQU5DbU9ta0V6Z2g2cFpXdFN4d3U0dUwzOWNqYVRkdEtRaEtOMzRDTUJfdEgyR0tSdDF0aWs?oc=5"
+    },
+    {
+     "title": "Entrust buys PlainID for about $250M",
+     "summary": "Entrust is acquiring PlainID, reportedly for about $250 million, to control AI agents. The deal adds real-time authorization for agents.",
+     "url": "https://mlq.ai/news/entrust-buys-plainid-to-control-ai-agents-reportedly-for-about-250m/",
+     "source": "MLQ.ai",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGhYODNQbWd5MHViVlNQZ19wQjVIMC1WWTY0SDNiQnE3bDlMMXQyeDk1S1I5elNvZjBjRkVrbnFhUS1uSGNOaThoLWRMWUQ4VlVQX3VieFRLZDZPZ0xFR1lDZlI4bVE0OVJqTXRQbXZ2QjFMOExRTkswWTVGSVlGd011dHFNa21SYWZKcVlzemxCZw?oc=5"
+    },
+    {
+     "title": "Nebius reportedly bids for Decart, a target Anthropic also eyes",
+     "summary": "Nebius is reportedly bidding to buy Decart AI, a company Anthropic is also said to be eyeing. Nebius also raised its debt raise plan to $5B.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nebius-increases-debt-raise-plan-to-5-b-neocloud-operator-reportedly-bids-for-decart-ai-buyout-eyed-by-anthropic/cZYIXx7RJmI",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2238365646_jpg_b148b3ee9b.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMW8wUWpWQVpJX0hvak5QR2FFdXhvazZmT3BzaENkSm1jMHlzbElBamk4ZGVqMXFSd0FrZF9UNEpyQXduOWJZLXFsemJkYlhVX2hBYWx2LVlsYWFweWlwanZVOTVyc2pDalNjMEhNaHk5U1lTY24zcjRzeERraGQxbldnZW5oZTlMN3dqWWVVYzlDQzNReDNXV3JUN1FiQlRzeERmNlJFUjJ2eG5aM3FtcU14ekJLS2pVRGhGQnhlYzR1QnN3UVk1SHhKM0JQZGx1M1JYQ2JXbWFQWTdqSk1MRllZcnJ2N0RlS2c4YWZrTjhaYzJJY2E3c3NmLWRuOEhtTWFZcnVMUQ?oc=5"
+    },
+    {
+     "title": "Buyout boom year masks worries for startup pipeline",
+     "summary": "The Times of Israel reports that a year of strong buyouts hides concerns about the future startup pipeline as investments flag.",
+     "url": "https://www.timesofisrael.com/buyout-boom-year-masks-worries-for-future-of-startup-pipeline-as-investments-flag/",
+     "source": "The Times of Israel",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzlRMHY4b3Znd2hHbk5UaF9mMFJadTloUnd6MEZpYXpoTll3cmlvQUd1MUlXWXBxaVZpb25uci1xSk9fZUNrWERZcFZYOC1UWkFiTGppelFkMU1ONTIwUTFFNDhRYTdwV2R3blR0MjVORFpOZUdGM2ZpODNvSndtZFhMZW9rUl96dXJ5N0Z4Y1Y2Vy0tc2pJb3l5d21haG55MV82aWJsa0NveXBFY09Lelhn0gG3AUFVX3lxTFA1THdUTGhkaUFlRkJSM09lNmVjemd1V21aUWlpdHI4c25rdFJVdlZRa2FLbDVFTHVWcnZERGJ5dlF0YmlSUmUxSTktTzBXSkdWckV6TG5ZUkRwQ19DSlN2cGwyNVF2aEgzS2FzbzFSRi1tcVVuRkRTRGRiUllzRG01UE5nQjlmQTNnSi1QaFBROVR3ajZFSnE4NFdodVVVMGxjQ0hHdTlDa1pVVEtjM3ZvVGh5S3BPSQ?oc=5"
+    },
+    {
+     "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
+     "summary": "Bank Leumi is taking Meta to the Supreme Court over the Facebook scams case. Separately, the Competition Tribunal issued an interim injunction after Meta blocked the Instinct AI agent on WhatsApp, and the agent returned after Meta reached agreements with the Competition Authority.",
+     "url": "https://www.geektime.co.il/bank-leumi-meta-phishing-supreme-court/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/07/MARK-ZUCKERBERG-INSTAGRAM-META-AI-1024x783.jpg"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "summary": "A new open-weight model with 2.66 trillion parameters was released on the last day of 2026. It drew 929 points on Hacker News.",
+     "url": "https://river.ai/river-1-base",
+     "source": "Hacker News (929 points)",
+     "lang": "en",
+     "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+     "discussion": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+     "title": "Musk says he cut off Anthropic at SpaceX and Tesla over 'tainted data'",
+     "summary": "Musk says he cut off Anthropic's Claude access at SpaceX and Tesla in a dispute over tainted data. Other reports say SpaceX used Claude to train Grok.",
+     "url": "https://www.thestandard.com.hk/innovation/article/352761/Musk-says-he-cut-off-Anthropic-at-SpaceX-Tesla-over-tainted-data-dispute",
+     "source": "The Standard (HK)",
+     "lang": "en",
+     "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/3ee01dd8a76b959aa7568ee9678eaa35/2026-05/2026-04-27T095341Z_1245364057_RC2KXKAXIWWI_RTRMADP_3_SPACEX-IPO.JPG",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWxoYTV5OVE4TDBMNW5Nck1YUzRRSlBpMkoxajQ5Ri02Nk56N1dVS25fNWFsaXpTd3hKUXFDOUdRX0ZidUlZSTNMb05weFViajJVUXFVaDJwaFJUeUlWcnN5LURjb3FIa3d1eHk4b3drOThXVHE2ejJOWDZNOUJuaXB6MnYtRm16a1BNZk1PY0ZrYzBPTTVvNlVjWFNCYzQ3MjJFTlZ4N0NQS3JzX0pIZk9sRjBfMzhVMVBNQm1UbjdqLUdMRkZwSQ?oc=5"
+    },
+    {
+     "title": "Anthropic engineering head apologizes for privacy handling errors",
+     "summary": "Anthropic's engineering head admitted privacy handling errors. The company says it is reviewing its data collection practices.",
+     "url": "https://longbridge.com/en/news/310225286",
+     "source": "Longbridge",
+     "lang": "en",
+     "image": "https://assets.lbctrl.com/uploads/b510b04f-9238-4fe0-b39d-11e076876ac1/longbridge-og.png!web",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40OUZIdHpiaF9pbFFSVTVIYURndnV6NnJoS0RhemNiVzdWcW1BM2F6S3ZUMVpmbG5XVEJMVGMwcHB3VXphTlFVTHFwek5BVm5VWFE?oc=5"
+    },
+    {
+     "title": "OpenAI says Codex bug sent code changes with analytics off",
+     "summary": "OpenAI acknowledged a Codex desktop bug that sent code changes to analytics even when analytics was disabled. Hacker News reports it involved raw Git diffs.",
+     "url": "https://arabhardware.net/en/news/codex-git-diffs-analytics-bug",
+     "source": "عرب هاردوير",
+     "lang": "en",
+     "image": "https://arabhardware.net/storage/media/2026/12/img-3bc6430f242e-XA1eGepf.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SYURsY3A0TDRUQjE0RGFwck5CT3hHaUdkVFd4SXUzUmNjOTF6dk9SeHlKRkJFNVdzR3ZnQ3FCWlRjbGxCZFdUZjNBdjNZdGI5WE9xVjZLQndBWjFRaG9waG5LNW9zV0pxZUVZLXNRZw?oc=5"
+    },
+    {
+     "title": "DeepSeek debuts lower-memory AI tech, Korean memory stocks dip",
+     "summary": "DeepSeek introduced AI technology that uses less memory. SK Hynix and Samsung shares fell in Korea, while Micron and SanDisk held up.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-samsung-shares-dip-in-korea-after-deep-seek-debuts-ai-tech-that-uses-less-memory-micron-san-disk-hold-up/cZtXBNqRBGe",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2199618807_jpg_0e9f26c6c5.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYkh5d1U2RzNBTmUwRmhpM0tOeHAtbEJZYTdpSlNHaGxjT0hJYzNHdzI4YnJhV3VmUVA3b2RFQlQ1VUtrRXVWbXlZbFR2c2ZjLTU2VmVobDJOR2g2N01oSjVWN1JBT3NVQVN2RElMSG5sNnhYUl9iU0FzaXdMUWFfX1FUT0ZobHc3YTBZNTZvVGh0Ym1Oc0lpMm5rWDFmMm45cVBKQnh2dmhuakVQY092cE1fYnItMVdVMGZobU5XVlktdlA5dk1HdVhZb3N1X2hSQXhKdm1XbXRZcEFmRTVUalJDT01nT2k1QXV0aEhyRHF2V1VHQVpwN0UxNEU5Zk4yalhYUUFpOW0?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "COAT: co-optimizing agent trajectory retrieval",
+     "summary": "Agents retrieve past trajectories from vector, graph and relational stores as episodic memory. Unlike relational query optimization, changing the retrieval plan changes the retrieved memory itself, and the paper co-optimizes those plans.",
+     "url": "https://arxiv.org/abs/2612.50514v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It is directly relevant to designing memory retrieval across mixed stores in your agent harness."
+    },
+    {
+     "title": "Ontology World Models for LLM agents",
+     "summary": "The paper argues agent reliability is limited by the lack of an explicit, unified representation of the environment. Today that information is spread across prompts, tool descriptions, retrieval, protocols and experience.",
+     "url": "https://arxiv.org/abs/2612.50332v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It is close to the context-layer problem of giving agents a structured model of a customer's data."
+    },
+    {
+     "title": "EvoCost: cost-effective agents via harness self-evolution",
+     "summary": "EvoCost learns from execution experience to change the agent behavior that causes unnecessary interactions. Existing methods only compress history or control stopping.",
+     "url": "https://arxiv.org/abs/2612.50163v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "It offers a way to cut token cost on long agent trajectories by tuning the harness."
+    },
+    {
+     "title": "Zero wrong actions is not robustness: stale-state handoffs",
+     "summary": "The paper scores tool-using receiver agents on both wrong commits and completion when handed-off state may be stale. Receivers fail at opposite ends, following the stale record or not completing.",
+     "url": "https://huggingface.co/papers/2612.45789",
+     "source": "HF Papers (0 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45789/gradient.png",
+     "why": "It gives a concrete eval pattern for multi-agent handoffs that act on outdated data."
+    },
+    {
+     "title": "Missing lineage edges in analytics DAGs",
+     "summary": "The paper measures the nonlocal impact of one missing model-to-model lineage edge by deleting a true edge from a lineage DAG. It defines a severity measure based on lost reachability.",
+     "url": "https://arxiv.org/abs/2612.49466v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "Lineage metadata underpins impact-analysis answers, so this shows how gaps in it can silently distort them."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "Qwen/Qwen4-35B-A3B",
+     "summary": "A trending image-text-to-text open model from Qwen with 12,755 likes and about 658k downloads.",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "source": "Hugging Face trending (12755 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "why": "It is a 35B model with 3B active parameters (per the name), so it may be cheap to self-host for multimodal tests."
+    },
+    {
+     "title": "awesome-remote-mcp-servers",
+     "summary": "A curated list of hosted remote MCP servers with endpoint, transport and auth per entry (217 stars).",
+     "url": "https://github.com/NHTanvir/awesome-remote-mcp-servers",
+     "source": "GitHub (217 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/NHTanvir/awesome-remote-mcp-servers",
+     "why": "Each entry is probed weekly against the MCP spec, so it is a quick way to find working remote servers to plug into agents."
+    },
+    {
+     "title": "anomalyco/bleed",
+     "summary": "A free browser design tool with layout, photo editing, live shaders and code on one canvas, with no account needed (1,645 stars).",
+     "url": "https://github.com/anomalyco/bleed",
+     "source": "GitHub (1645 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/anomalyco/bleed",
+     "why": "It is built for both people and agents, so it is worth a look as an agent-friendly design surface."
+    },
+    {
+     "title": "TelegramMessenger/TinyASR",
+     "summary": "A speech recognition model trending on Hugging Face with 3,971 likes and about 284k downloads.",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+     "source": "Hugging Face trending (3971 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+     "why": "It has real download traction, so it is worth testing as a small ASR option for voice inputs to agents."
+    },
+    {
+     "title": "usesyna/syna",
+     "summary": "An open-source, self-hosted team workspace with pages, databases, whiteboards and chat (69 stars).",
+     "url": "https://github.com/usesyna/syna",
+     "source": "GitHub (69 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/usesyna/syna",
+     "why": "Its AI answers cite sources and its MCP server respects each person's permissions, which is the access-control pattern a data context layer needs."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "Avdija's season-high 34 points lift Blazers past Nets",
+     "summary": "Deni Avdija scored a season-high 34 points as Portland beat Brooklyn.",
+     "url": "https://fieldlevelmedia.com/nba/deni-avdijas-season-high-34-points-boost-trail-blazers-past-nets/",
+     "source": "Field Level Media",
+     "lang": "en",
+     "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30683575-1024x683.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcnlqLXMtdXpJMHFRYXVPbXBYTDJxZ3VFcGJsenY2akZwRzV4VHJZSi1iUTZxVHk3SE41T2syNEpNTlhXQm5YYURkNWQ3ZXlFVDN2WkJ1OVlTYWNZNTVaT2doazBZLUR6RHVJbG1yeXMxaE9SLTBUUGQycWg5RHpaZDVpOVdmUUVHeHZpeDlrS2JMcGxaU0toa1JRNDdhZw?oc=5"
+    },
+    {
+     "title": "Lillard's return gives Blazers a fix for Avdija's turnover problem",
+     "summary": "Rip City Project says Damian Lillard's return helps address Avdija's turnovers.",
+     "url": "https://ripcityproject.com/damian-lillard-return-gives-blazers-fix-deni-avdija-turnover-problem",
+     "source": "Rip City Project",
+     "lang": "en",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_329,y_0,w_2286,h_1285/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/34/01mb820g262prdm40594.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEhQVHNQMTIwTEROUlM4OWh0NjhxVlRKb1Z6aTRPRGxSN2JpMTBDb0lTbmlzVWI5RkhKNjA4cndESjB6b1kwSjhZTmNEQlBIdmVFdDlzZWJlNkFaQXpRbVBwVjRMa3hFV1UwQmFBaG9RRmRVQjRRRlJBNEY3OTNZLTNRTEpVV3pzMDdIWEdSWE5QbGJlTy1zX0k0cw?oc=5"
+    },
+    {
+     "title": "The week Avdija discovered the ugly side of NBA stardom",
+     "summary": "Ynetnews covers a difficult week for Avdija off the court, amid the Ja Morant-related controversy.",
+     "url": "https://www.ynetnews.com/sport/article/skqojhezql",
+     "source": "Ynetnews",
+     "lang": "en",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hy7AtMteme/Hy7AtMteme_1_131_3000_1689_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rb3ZUdHFmVGRzUHhyYURqbFhRMmhUZXpsUkZraVVJeGg2UFZFUndBckZQcUdXdjZLc0NfR085dHUwRkN0aXVlVUN4VFZKMi1JcnoyRlFYYUl1bFVxcFE?oc=5"
+    },
+    {
+     "title": "NBA says Warriors didn't foul Sengun on final shot in Rockets loss",
+     "summary": "The NBA ruled there was no foul on Alperen Sengun's last shot in Houston's loss to Golden State.",
+     "url": "https://sports.yahoo.com/nba/articles/nba-says-warriors-didnt-foul-233634242.html",
+     "source": "Yahoo Sports",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/bcf92bb516f9b309e775331145e94de7de136747a2e4052e182d08e149f04593/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhouston_chronicle_hearst_715%2Fb7116e531bee4a67dd7c7f068b5d7755.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONks4NUxxUzVXcnJsOTZBV2I5ZF9VTmJrUVVJRWs2UENnS0tuMEV5RnRjNzh4dnNzNUN0OXlOV0JhOUxlMnV1MDZvSjBYSHk2MWxabGZIYW53anU2ZzVadlA1aUJCTXRGZk8yVUZONHVaRzg4U3BKNmNpTTlsaG1BbXcwR2piR3l0?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "1/1 - 8:30 PM EST",
+     "final": false,
+     "away": {
+      "abbr": "DAL",
+      "score": "0",
+      "winner": false
+     },
+     "home": {
+      "abbr": "HOU",
+      "score": "0",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/game/_/gameId/401910239",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "Fed minutes: officials see more rate hikes ahead",
+     "summary": "Minutes from the Dec. 8-9 meeting show Fed officials expect further rate hikes, with some open to bigger moves. US stocks slipped and gold hit a five-week low.",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "source": "Finance",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080",
+     "why": "Higher-for-longer rates pressure long-duration tech and the S&P 500, and support the dollar."
+    },
+    {
+     "title": "Markets dip, oil and Treasury yields rise to close 2026",
+     "summary": "Stocks fell, oil prices jumped and US Treasury yields rose as 2026 ended.",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+     "source": "BNN Bloomberg",
+     "lang": "en",
+     "image": "https://www.bnnbloomberg.ca/resizer/v2/27YNVVIURBDTQXX64M46YCXOJE.jpg?smart=true&auth=c6b0caa12b7fe9f92a80794f646208955edd428ee50164ac5530d577bdc2801a&width=1200&height=630",
+     "why": "An oil-driven inflation push feeds the rate-hike path, which matters for the whole watchlist, and for energy and utilities like NEE and CEG.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5"
+    },
+    {
+     "title": "Jobs data could give US stocks an early 2027 jolt",
+     "summary": "The December jobs report in the first trading week of 2027 is the next major data point for US stocks.",
+     "url": "https://www.marketscreener.com/news/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks-ce7959d9db88f026",
+     "source": "marketscreener.com",
+     "lang": "en",
+     "image": null,
+     "why": "A strong print would reinforce the hike outlook, and a weak one would ease pressure on growth stocks.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHhkV3FzbURYTVE3enlKWlJFS1FIbVh0UXdnY0Y1SE1qYjh2NU02empud19PZzNONDFsc09SUnlSak1jU0EzcF9VU2hTRHViSmYwU2tYSzFpdXcwWTN6Skh4YXE4di1fOF9vTFlBR1k5RlhlUnVVSVB1MmMwN1ZLRW52TkRJNGdyeTV2X1VYS0hYYWVPU295WVZ3aWVVWk9COWphZ0hSQl8yTWxqX1VzaXVBRzlSbjVVQlR2SWJpdTgtWXc?oc=5"
+    },
+    {
+     "title": "Nvidia down nearly 26% in 2026, with Jan. 15 flagged as a date to watch",
+     "summary": "Nvidia shares have lost nearly 26% this year, and the article points to Jan. 15 as a key date for investors.",
+     "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/",
+     "source": "24/7 Wall St.",
+     "lang": "en",
+     "image": "https://247wallst.com/wp-content/uploads/2021/08/imageForEntry27-ylV.jpg",
+     "why": "NVDA is the bellwether for AI capex sentiment and weighs heavily on AVGO and the broader chip sector.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHBaZlJtOWZhWGRsZlJTN1pKS19EbkVWX3BnbldWdHV5TmhYNUkxcXVNMDFGVVc1Y3VaZGJUQ1VIMGNqX2xPZ1pkSU1sWEJlMS1DRElQS2RIZjY2Yk1YaWs4emhGRGVzWllKUW9FckFiUXBOdmVMdTk5WGdtVXE3c01GbjN1R3RYTlJzSGJNOFo3RDFoU3hteE1tcUR3TUNyTnBqOW85d0E1RXo5cjRGM1FSeVZMS3VaTFAyelQtV2Y3VExqZ0ZfV19B?oc=5"
+    },
+    {
+     "title": "Amazon beats Microsoft, Alphabet, Meta and Oracle in 2026 as AWS fuels AI comeback",
+     "summary": "Amazon was the best performer among the large cloud and AI peers in 2026, with AWS driving the rebound.",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/6b6334b4f90406f3b2791aa0ae5b9255ad9e7a5267e926b115aa6450627d0433/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe165920a-6f98-4f08-ba73-7d648c2e5cf3",
+     "why": "It is a positive read for AMZN and for AI cloud demand, in a year when NVDA lagged.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2Q2eTAyRWQzZWFqX1BuQ2s5S1VYT0QxQ24yUnlOcklZZDRVcDRfMmVtbEthQlpXQUR6UTVyaHVIODdTV0tickZpNVAzMlJqRWFyX0J4OV9FcjNySTl2am4yOFdtZlJ0SDdMN0c3NW5id3RWdW9VTzdPelpCbkh5eU9rN0p1WFE3NmtGZXJ0aF80bEg2QkJyc1Y3OXZYVHctUnFweXM1RVdkSTlxeW1yME9GeHRHa2xzaUItOW5YRENtLUNxU3VqRng4bUdOdGFUQ01zdHdfdWMzYlRrNlRHd2pZS1JPV252RUx4MQ?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7265.61,
+     "change_pct": -0.9,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4094.89,
+     "change_pct": 0.1,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 134.85,
+     "change_pct": -1.33,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 386.85,
+     "change_pct": -1.74,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 277.68,
+     "change_pct": -0.26,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 270.02,
+     "change_pct": -0.67,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.7,
+     "change_pct": -0.33,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 153.31,
+     "change_pct": -2.47,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.25,
+     "change_pct": -1.05,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 267.2,
+     "change_pct": -1.4,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
