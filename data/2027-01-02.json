@@ -1,0 +1,397 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T14:39+02:00",
+ "model": "anthropic/claude-sonnet-5.5",
+ "top_story": {
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "summary": "Simon Willison's year-end review says agents are now a useful category of software and that software development has changed almost beyond recognition. He notes that saying 95% of your code is AI-written is no longer surprising, and that the labs found a business model that set up an Anthropic IPO.",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "source": "Simon Willison's Weblog",
+  "lang": "en",
+  "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+  "why": "A practitioner's summary of the agent-loop pattern you build on, useful for checking your harness assumptions against the wider field."
+ },
+ "sections": [
+  {
+   "key": "israel_tech",
+   "title": "Israeli tech",
+   "items": [
+    {
+     "title": "משרד הכלכלה: ההייטק הוא \"משק חיוני\" וניתן לעבוד מהמשרדים",
+     "summary": "Economy Ministry director-general Keren Levi told tech company heads that the industry is classified as an essential economy and may operate from offices. The message followed questions about continued operations after Operation \"Brit Emet\".",
+     "url": "https://www.geektime.co.il/israel-high-tech-essential-economy-ministry-of-economy/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/10/Coral-Startup-Computer-1024x752.jpg"
+    },
+    {
+     "title": "מבצע \"ברית אמת\": מערך הסייבר מזהיר משיא במתקפות AI",
+     "summary": "After a special situation was declared on the home front, the National Cyber Directorate said this campaign in cyberspace will differ from earlier operations, mainly because of AI. It warns of a peak in AI-driven attacks.",
+     "url": "https://www.geektime.co.il/israel-national-cyber-directorate-ai-attacks-warning-brit-emet/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2027/01/IAF-IDF.jpg"
+    },
+    {
+     "title": "אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין",
+     "summary": "Geektime's year-end roundup covers a five-month-old startup sold for tens of millions of dollars, a CEO who stepped down because he did not understand AI well enough, and the year's funding, exits and layoffs.",
+     "url": "https://www.geektime.co.il/top-startups-israeli-high-tech-stories-of-2026/",
+     "source": "גיקטיים",
+     "lang": "he",
+     "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/coral.ai_.startup.meeting-1024x681.jpg"
+    },
+    {
+     "title": "Microsoft Israel R&D chief: Israel needs a national digital sovereignty plan",
+     "summary": "Microsoft's Israeli R&D head argues in Calcalist Tech that Israel needs a national plan for digital sovereignty.",
+     "url": "https://www.calcalistech.com/ctechnews/article/nf94nwt2a",
+     "source": "Calcalist Tech",
+     "lang": "en",
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/27/SJ22tu0Zmx/SJ22tu0Zmx_2_130_2499_1407_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sYXhiTEptY3Q3Uzlqd2QtOWl5LUdxYS1GdjFwM185RnVxMWUzc0MwZmk2bUJYY1dzRXhGZnRqNnZrVEtYWFozNFJPOXdncGh5RU1vMXVNQ2hZVG9FYXdvSTF3RnZ0VWs?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "frontier_ai",
+   "title": "Frontier AI",
+   "items": [
+    {
+     "title": "DeepSeek launches autonomous coding agent to rival Claude Code",
+     "summary": "DeepSeek released an autonomous coding agent aimed at Claude Code, weeks ahead of the expected Anthropic IPO, according to Stocktwits.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/deepseek-autonomous-coding-agent-anthropic-ipo-claude-code/cNGekVdR9cy",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2199618807_jpg_0e9f26c6c5.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXBscHNvYmNNV2RfZTJ0ZXlEanNzeUx6bVU1RW1UOThQcjhkRVdOMVl4bHlLZ3dDaUZFc3RiWE0xWHd0Y3RDU2ZUTVprR09fZHhheGg1Vm55NnFKYjZxeXItR2s1LVZWWVM0akEtbmNvSU9fYl9PVFpXWDc0b2o0SlkyVTd6MGRwTTd4S2RZb1loNkFuNnlUS0VDaUhtenU0R2V1cmVtUWFfbWFBem9VVmllMUxrNGlOdTMxaGs4dw?oc=5"
+    },
+    {
+     "title": "Grok 5 beta ranks fourth in AI tests, behind Anthropic and OpenAI",
+     "summary": "SpaceX Super Intelligence announced Grok 5 on the last day of 2026, citing strong internal benchmarks. The Next Web reports the beta ranks fourth in independent tests, behind Anthropic and OpenAI.",
+     "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
+     "source": "The Next Web",
+     "lang": "en",
+     "image": "https://media.thenextweb.com/2026/10/elon-musk-world-economic-forum-davos-2026-stage.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlZSWmlMbVF1TnRPNzlNNTBoWHU3SDl5SVZrd3ZETTVDcURDV2VyT1dNNS1ZVGF6SE1fM2IwR0E0S0FORzV2Rkk1V2ZoRTRpbGFDU0o4TExkSTRzd1owb2llVGFsVWxtVGtFb2NyLXZRbHY1QUJ5VXVSX0g3ekxjc2ZZN08xaVN2dEFnVw?oc=5"
+    },
+    {
+     "title": "River AI says four people built a 2.66 trillion parameter model for $7.5M",
+     "summary": "River AI claims a four-person team built a 2.66 trillion parameter model for $7.5 million. River-1-Base is on Hugging Face with about 15 downloads so far.",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3loMlYzaU9sVFp3ODNmazh3b1ZXaHBaZmZzOExCTVF2Y3ZrMGRycmZmZGtVcENKR3dSMWpmSnBNWFJ6dGRRX3FfdmhRTndpaTZfTk5VRXItbk10NDdoVTVNSGhEMnlXem5MSko4LXdHSnRTWmlULTFZLVd1dFA1QWVIY19QamNBMFA1eTU0WGRWdW5qWEhjekpDT1MzU0E?oc=5",
+     "source": "Startup Fortune",
+     "lang": "en",
+     "image": null
+    },
+    {
+     "title": "Anthropic admits Claude privacy lapse involving chat titles",
+     "summary": "Anthropic acknowledged a privacy lapse involving Claude chat titles. It follows a week of scrutiny over data collected from users' machines.",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift",
+     "source": "Interesting Engineering",
+     "lang": "en",
+     "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/claude.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUdUbGp5RnZKd1k4Tlk1eVJBWkNBNUpDVWctSHp3VndWOUtWRENfWEo2R2pqT2FyQzJyNlRPNGkxOW56cVNXczJxbkFKb196bXdUOU5KdXFFbDF2elNtdWRiaUFaN255SG5faUk3WV95RnhzX3FBVjdNb3hKNWdjMndkSTFZWkZSbTlucnRaMHFwNk1aT09nT3JR?oc=5"
+    },
+    {
+     "title": "OpenAI launches ChatGPT for Financial Services with Morgan Stanley and S&P",
+     "summary": "OpenAI launched a ChatGPT offering for financial services, in partnership with top brokerages and research firms including Morgan Stanley and S&P.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-launches-chat-gpt-for-financial-services-in-partnership-with-top-brokerages-research-firms-including-morgan-stanley-s-and-p/cZtaVvERJ6Z",
+     "source": "Stocktwits",
+     "lang": "en",
+     "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2280120668_jpg_fa8f332632.webp",
+     "gnews_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZkN1d210V1doSllsOXg0TU1YNWhQRWQyaUp1TXR2Q3hIZHg0aGR2emhWMHdVU0NOV3VuWHdZUklvNXctMDF3cVBqQTRmZ1ZIMWVfMFRkUHRENTJfekV0N01RWVYwTDlKYWlSOU12cTBleEs4UW5DUDV1SUlveEROdHlpS1R5RmVwNzdKMjFHYU9DOURLSnBPWldZNnVpaTQ3UEJXcU5CNkxfOUJLVElzbHBDZnlUc2drUGcyaUtJdU9WMVBhVFdhWXQ2emFzaGhqX29ZOUtCTmpoLWpTc0lqaWZQbWNfTjg1MzJFWW53NVdEYWY3VTlPVWd5REMzQmw2U3Q1VHktTFRuSndBbmdFdko1cXlsRFNfY2ZNZjlhUXE?oc=5"
+    }
+   ]
+  },
+  {
+   "key": "for_work",
+   "title": "For your work",
+   "items": [
+    {
+     "title": "Retrieval-induced inhibition against proactive interference in LLMs",
+     "summary": "When a fact changes within a text, models often return an older value, and the problem worsens with more changes; prompting barely helps. The paper proposes retrieval-induced inhibition, borrowed from human memory, where retrieving one memory suppresses competing ones.",
+     "url": "https://huggingface.co/papers/2612.48018",
+     "source": "HF Papers (1 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48018/gradient.png",
+     "why": "Stale-versus-current values are a real failure mode for agent memory and context over changing business data."
+    },
+    {
+     "title": "SuperMem: omni-native hypergraph memory for LLM agents",
+     "summary": "Proposes a hypergraph long-term memory that indexes text, images, audio and video for a frozen LLM agent, targeting problems such as modality collapse in existing memory designs.",
+     "url": "https://arxiv.org/abs/2612.51000v1",
+     "source": "arXiv",
+     "lang": "en",
+     "image": null,
+     "why": "A reference point for structuring long-term agent memory beyond flat stores."
+    },
+    {
+     "title": "Does a longer AGENTS.md help? Tests at 0, 12, 40 and 200 lines",
+     "summary": "A HackerNoon author tested agent instruction files of 0, 12, 40 and 200 lines to see how length affects results.",
+     "url": "https://hackernoon.com/does-a-longer-agentsmd-help-i-tested-0-12-40-and-200-lines",
+     "source": "HackerNoon",
+     "lang": "en",
+     "image": "https://hackernoon.imgix.net/images/R4wsbPS5sLRmPKPzOZLOzxdFQOA2-ma83b4t.png",
+     "why": "Concrete data for deciding how much standing instruction context your agents should carry.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQampCSWFGUWo0YUFDU0hWNlFBcGIzdUtkMW5teWFyR09zNW9kdmV4UjVEN1ZBSElKY2xZRnluN1k4ZVdqMTJRalBnUVI3ZGlyZWgtTGRkdjAwZTVpUmhFQ2RqdmF6RDFyMFVWWGlSQkNqRzhSNlVYM3Zobl9sX1o2Q0xmRWVYU24x?oc=5"
+    },
+    {
+     "title": "Agentic data engineering: how AI agents build, govern and repair pipelines",
+     "summary": "Snowflake describes how AI agents can build, govern and repair data pipelines.",
+     "url": "https://www.snowflake.com/en/data-engineering/agentic/",
+     "source": "Snowflake",
+     "lang": "en",
+     "image": null,
+     "why": "Shows a vendor's view of agents operating over data infrastructure, close to your context-layer domain.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5"
+    },
+    {
+     "title": "Asking or confirming? How people answer agents' clarifying questions",
+     "summary": "A study of 21,289 multiple-choice clarifying questions that agents put to more than 3,000 people. Agents write the options themselves, often put their favourite first and may mark it as recommended.",
+     "url": "https://huggingface.co/papers/2612.49042",
+     "source": "HF Papers (1 upvotes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49042/gradient.png",
+     "why": "Useful evidence for designing clarification steps in free-form question answering without biasing the user."
+    }
+   ]
+  },
+  {
+   "key": "new_tech",
+   "title": "New tech",
+   "items": [
+    {
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "summary": "GGUF build of a Qwen4 35B mixture-of-experts image-text-to-text model with 5,587 likes and over 53 million downloads.",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "source": "Hugging Face trending (5587 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+     "why": "A small-active-parameter open model that is easy to run locally, worth testing as a cheap backend for agent experiments."
+    },
+    {
+     "title": "DeepSeek-V4.1-Flash-1214",
+     "summary": "DeepSeek's V4.1 Flash checkpoint, trending on Hugging Face with 5,842 likes and 289,252 downloads.",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "source": "Hugging Face trending (5842 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+     "why": "A trending open model from a lab whose cheap Flash tier is commonly used for agent workloads."
+    },
+    {
+     "title": "Lightricks LTX-2.5",
+     "summary": "Image-to-video model with 18,541 likes and nearly 4 million downloads on Hugging Face.",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "source": "Hugging Face trending (18541 likes)",
+     "lang": "en",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Lightricks/LTX-2.5.png",
+     "why": "The most-liked trending model today; worth a look if you need generated video, though it is tangential to data agents."
+    },
+    {
+     "title": "SkyCUA: real-time computer use",
+     "summary": "GitHub project with 1,449 stars for computer-use agents that act quickly and think only when needed.",
+     "url": "https://github.com/Accio-org/SkyCUA",
+     "source": "GitHub (1449 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/Accio-org/SkyCUA",
+     "why": "Explores a latency-focused design for computer-use agents, relevant to harness design."
+    },
+    {
+     "title": "tinydroid: Android emulator in 50 MB of RAM",
+     "summary": "Runs Android 11 apps in a single process without a virtual machine, on Windows, Linux and in the browser; 5,921 stars.",
+     "url": "https://github.com/zhinea/tinydroid",
+     "source": "GitHub (5921 stars)",
+     "lang": "en",
+     "image": "https://opengraph.githubassets.com/1/zhinea/tinydroid",
+     "why": "A lightweight way to run Android apps in CI or browser sandboxes, and the fastest-rising repo on the list."
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "title": "NBA",
+   "items": [
+    {
+     "title": "התקופה הקשה עשתה את שלה: אבדיה מחוץ לדירוג ה-MVP השבועי של ה-NBA",
+     "summary": "Deni Avdija dropped out of the NBA weekly MVP ladder after several weeks on it, following a rough stretch for Portland.",
+     "url": "https://www.ynet.co.il/sport/worldbasketball/article/hjznbdsg7x",
+     "source": "Ynet",
+     "lang": "he",
+     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/30/rJnKZ4zfXx/rJnKZ4zfXx_533_312_2389_1345_0_large.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZzdYWUQtQ2pramhVcUxPRjc2djk5Q0dHNGtxRF9oYngzMnpOTXFGb3hIa2hwSUxSUURxd1JNRmxjbThNdWFXLUw2eXpWR0U2VmpHRGQ1dzFmenI5SzQ2STdLNjRkblBoblJzaXRuNFo?oc=5"
+    },
+    {
+     "title": "Trail Blazers have an interesting problem with Ja Morant and Deni Avdija",
+     "summary": "Yahoo Sports looks at how Morant and Avdija fit together in Portland. Last Word On Sports argues their dynamic is not the team's problem.",
+     "url": "https://sports.yahoo.com/nba/articles/trail-blazers-interesting-problem-ja-202105282.html",
+     "source": "Yahoo Sports",
+     "lang": "en",
+     "image": "https://s.yimg.com/lo/mysterio/api/3f78e2b55a5b8d0b706076d13ad4c955ef645e98bc8a6079ea4f6b856a352f31/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_portland_trail_blazers_434%2Fb9bb046d7ab55f92baccb024ef461634.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGJkZnB6aXg3N2Y3QVRfd1BQemxZelVmX2pGTTVYcVdtMl9iMkI0N3hiZmU3dmQtQ19TWDVuOUdWM3N2SGFFSnpOYXhqMTlmbTE0R0dYMDdOZkd0aGpxYlpSNDItMERqTlR3RUxkbUZiczNwbmY2ajR2N2xoM0JFektBV2lUd2lPTkpmRGY5T3VLLU0?oc=5"
+    },
+    {
+     "title": "\"קבוצות עוקבות אחרי ההתפתחויות לגבי דני אבדיה\"",
+     "summary": "Sport5 reports that other teams are following developments around Avdija amid trade talk.",
+     "url": "https://nba.sport5.co.il/articles.aspx?FolderID=403&docID=575566",
+     "source": "Sport5",
+     "lang": "he",
+     "image": "https://www.sport5.co.il/Sip_Storage/FILES/2/size624x514/1829612.jpg",
+     "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVjRhUWh5VzZfVW1GS0pvclNMSzdaTW1rZHZwdzR5M2J3SExWWnlUUUVBbjhKbFJVdTRiZVRtQkJXWHl6TnpSOUVUWkRjX3dDQnQ5TnB5X1VibjIwbGtDWW1PeFNZOVdiVUlmSXMxeHRJdw?oc=5"
+    },
+    {
+     "title": "Celtics at Trail Blazers, January 2",
+     "summary": "Boston, on a road win streak, visits Portland on Friday.",
+     "url": "https://www.foxsports.com/articles/nba/boston-puts-road-win-streak-on-the-line-against-portland",
+     "source": "FOX Sports",
+     "lang": "en",
+     "image": "https://a57.foxsports.com/statics.foxsports.com/static/orion/images/defaults/1294/728/story-card.jpg?ve=1&tl=1",
+     "gnews_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTgxdGdYbm9MX3NoVEhWamVQTVFnTndZOEt4Z0dHRGNXSkI2eUtXZnFPRHQya25YQU55SHVrQWM0LTczU3R3R2QtTGc3RlVEWGNza3UxdWUxT2NUc002SUp5ZzZuQnU2WXhTMmJPVkNOWXp4cEVLTmMzTTJwNkx4c0hTTlJ2OEtIMjNEWFo1bzZDQUljNTJOMDB6OA?oc=5"
+    },
+    {
+     "title": "Rockets have fallen way below standard, Durant says, after fourth straight loss",
+     "summary": "Houston lost 114-104 at home to a short-handed Dallas team missing Cooper Flagg, and Kevin Durant said he hates where the team is right now.",
+     "url": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4",
+     "source": "ESPN",
+     "lang": "en",
+     "image": null,
+     "gnews_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam9Hc0J0S0pxRnFBU2k1dllDVzRMMkxXTHF6YlI2cGw0NklQR2UtOWc1OFMxMmlqTzJxbFlidjlUR2xsRl93dF9PSm43Y2FvdXFHbkhnVnk2NVllaXlvSXhIZ21ZbVluRkI3S3ZpX0Q3ZlhFZ25uNGFaZExRemg3SkdlUFlpbEI1YjBDNjlfaHlFSFJJcVhEV1V6Y2ZOaWc?oc=5"
+    }
+   ],
+   "games": [
+    {
+     "team": "HOU",
+     "status": "Final",
+     "final": true,
+     "away": {
+      "abbr": "DAL",
+      "score": "114",
+      "winner": true
+     },
+     "home": {
+      "abbr": "HOU",
+      "score": "104",
+      "winner": false
+     },
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910239",
+     "player_line": null
+    }
+   ]
+  },
+  {
+   "key": "stocks",
+   "title": "Markets",
+   "items": [
+    {
+     "title": "US stocks post slim gains in worst year since 2022",
+     "summary": "The Financial Times reports US equities finished 2026 with slim gains in their weakest year since 2022.",
+     "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "image": null,
+     "why": "Sets a cautious baseline for the S&P 500 and the AI-heavy names on your watchlist going into January.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5"
+    },
+    {
+     "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
+     "summary": "The Economic Times reports that markets expect further Fed hikes early in 2027 as higher oil feeds inflation worries. Global stocks slid as oil surged on fresh war worries.",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
+     "source": "The Economic Times",
+     "lang": "en",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-220714,resizemode-75,msid-137217031/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns.jpg",
+     "why": "Higher rates pressure long-duration tech such as NVDA and AVGO, while oil strength may favour energy and power names such as CEG and NEE.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
+    },
+    {
+     "title": "Wall Street week ahead: jobs data could jolt US stocks",
+     "summary": "The December jobs report is due Friday and is expected to shape the Fed outlook. Market moves follow a 6,000-job drop reported for November.",
+     "url": "https://www.brecorder.com/news/40456397/wall-street-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks",
+     "source": "Business Recorder",
+     "lang": "en",
+     "image": "https://i.brecorder.com/large/2026/02/1020270447552e2.webp",
+     "why": "A weak or strong print would move rate expectations and the broad index.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUV1dTc0al9jMHp0c1RNbXZvZVhPQ0UzZnlTMVFCbXZ0aTUtNDJIYkZoWXlrV0JIb2FmT205Tnk4YlVqcTZEaDg2N3BLcmNDUk1OMWZVOU45aHdQXzJ5YkNzcTVxaGJaN2g0UVAxcEhjT19MVmRqVnpWbW5JUXZoN3JEZEd3TGRmMHM0VzBJLUgyVmRmZ2NEalZXbFk0MkRUYlBqbjJrSVplTEVfeTZkbXhuUVNDMUXSAVZBVV95cUxPanNFRGNIRTJpOHgzVVdhQTFxQUZhdFUzWVlYLXctQzJZRDVEbW10TS1iS3lWWTA5Zk5sbjhsNDFUeHRZMTkyb0FORkdnbUc2alhnaDNZdw?oc=5"
+    },
+    {
+     "title": "No Santa and a death cross: 2027 trading starts on tough footing",
+     "summary": "CNBC notes the year starts without a year-end rally and with a death cross technical signal on the index.",
+     "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+     "source": "CNBC",
+     "lang": "en",
+     "image": "https://image.cnbcfm.com/api/v1/image/108579599-1798731210337-gettyimages-2312405574-anotherday54819164_vrecgilf.jpeg?v=1798731292&w=1920&h=1080",
+     "why": "Technical weakness raises the risk of further pullbacks across large-cap tech on your watchlist.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1CRTN0bzdkZGRfcU9xWUM5Y1BacndzN19VS0hGOTZuSnhUYmktb3JQakFMdTBPNWJQZ2Z2RVlYU0EtcnZOcGg2VWg3bUxnNk50ZkRlSHNaYlEyakJ4emRiNVJMXzNwWHk2aWtvZkF0VXd3ejVDQmhPd3gyekVQdElYX1hrQUhLZ0RfVg?oc=5"
+    },
+    {
+     "title": "2027 semiconductor equipment forecast: $59 billion surge before memory slowdown",
+     "summary": "24/7 Wall St. forecasts a $59 billion rise in semiconductor equipment spending before a memory slowdown.",
+     "url": "https://247wallst.com/investing/2026/12/31/my-2027-semiconductor-equipment-forecast-the-59-billion-surge-before-the-memory-slowdown/",
+     "source": "24/7 Wall St.",
+     "lang": "en",
+     "image": "https://247wallst.com/wp-content/uploads/2019/09/imageforentry4-ubk.jpg",
+     "why": "Signals continued AI capex support for chip demand, with memory as the later risk.",
+     "gnews_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUc0UnZ1THdFOVNWMlJUZ293M2R0UHFCS0I1d2RwclhNOTktVEZGc2M4VHk0SmJ2TFNrY043aFZ2MHRnZmdSSFk3VTlaU3lfZ3ByQnF6UWpGNjBMTHZOcVRJcWQ0LUdWNXRLdGtrSTZIaWdqMmEyMU94NmdlQnVoS2JObDBPQmhaaDFEMXF2QVcwUDlTMll3SGF3bXNmMHZIalBiRHhLaTY4djJ0c1Y0Tjg0dUtXcTI1Vk9zM0xGajhLNTNGRXRQQmZZMlI?oc=5"
+    }
+   ],
+   "quotes": [
+    {
+     "symbol": "S&P 500",
+     "price": 7265.61,
+     "change_pct": -0.9,
+     "currency": "USD"
+    },
+    {
+     "symbol": "TA-125",
+     "price": 4094.89,
+     "change_pct": 0.1,
+     "currency": "ILS"
+    },
+    {
+     "symbol": "NVDA",
+     "price": 134.85,
+     "change_pct": -1.33,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AVGO",
+     "price": 386.85,
+     "change_pct": -1.74,
+     "currency": "USD"
+    },
+    {
+     "symbol": "GOOG",
+     "price": 277.68,
+     "change_pct": -0.26,
+     "currency": "USD"
+    },
+    {
+     "symbol": "AMZN",
+     "price": 270.02,
+     "change_pct": -0.67,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NVO",
+     "price": 39.7,
+     "change_pct": -0.33,
+     "currency": "USD"
+    },
+    {
+     "symbol": "POWL",
+     "price": 153.31,
+     "change_pct": -2.47,
+     "currency": "USD"
+    },
+    {
+     "symbol": "NEE",
+     "price": 82.25,
+     "change_pct": -1.05,
+     "currency": "USD"
+    },
+    {
+     "symbol": "CEG",
+     "price": 267.2,
+     "change_pct": -1.4,
+     "currency": "USD"
+    }
+   ]
+  }
+ ]
+}
